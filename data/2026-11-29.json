@@ -1,0 +1,286 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "13:21",
+ "ai": true,
+ "une": [
+  {
+   "titre": "L'affaire Nvidia et le contrôle des puces d'IA",
+   "resume": "Les auditions du patron de Nvidia, Jensen Huang, par le Congrès américain mettent en lumière les risques de fuites technologiques vers la Chine. Les législateurs s'interrogent sur la nature des informations partagées avec Alice Huang et sur les failles permettant de contourner les embargos. Parallèlement, des discussions fiscales ciblent les privilèges financiers des milliardaires de la tech.",
+   "sources": [
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html"
+    },
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+    }
+   ]
+  },
+  {
+   "titre": "Élections législatives historiques en Espagne",
+   "resume": "L'Espagne a voté lors d'un scrutin législatif anticipé marqué par une participation record en milieu de journée. Cette élection oppose le premier ministre socialiste sortant Pedro Sánchez à une droite menée par le Parti populaire, qui pourrait s'allier à l'extrême droite de Vox. Ce tournant potentiel est suivi de près à l'échelle européenne.",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-une-participation-record-a-18-heures-a-67-71_6816331_3210.html"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-en-espagne-un-niveau-de-participation-record-%C3%A0-la-mi-journ%C3%A9e"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2303821/espagne-sanchez-elections-vox-extreme-droite"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  },
+  {
+   "titre": "Mouvements dans la tech et régulations européennes",
+   "resume": "Les acteurs technologiques font face à des changements réglementaires majeurs, illustrés par le départ forcé de Binance de l'Union européenne faute d'agrément MiCA. En parallèle, les rédactions et plateformes intègrent de nouvelles solutions d'intelligence artificielle tout en gérant les risques croissants liés à la cybersécurité.",
+   "sources": [
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/cyberguerre/2386913-claude-ship-valide-le-code-a-la-place-de-vos-collegues-quad9-quitte-la-france-1password-se-fait-pirater-via-un-simple-compte-github-on-vous-raconte-la-semaine-cyberguerre.html"
+    },
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Modèle de fondation (Foundation Model)",
+  "explication": "Un modèle de fondation est un grand modèle d'intelligence artificielle entraîné sur un volume massif de données hétérogènes, servant de base universelle pour diverses tâches en aval. Il fonctionne généralement à l'aide d'architectures de type réseau de neurones profond capables d'apprendre des représentations génériques. On en parle aujourd'hui car des startups cherchent à développer des alternatives locales et souveraines pour s'affranchir des dépendances technologiques étrangères.",
+  "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "source": "TechCrunch AI"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "James Gray présente Paper Tiger",
+  "texte": "Le réalisateur américain James Gray revient sur ses inspirations et la dimension sensorielle intemporelle du septième art à l'occasion de son nouveau polar familial, Paper Tiger. Situé dans le Queens des années 1980, le film met en scène des acteurs de premier plan au sein d'un foyer sous tension économique.",
+  "link": "https://www.lemonde.fr/culture/article/2026/11/28/james-gray-realisateur-de-paper-tiger-la-dimension-sensorielle-du-cinema-est-primordiale-c-est-ce-qui-resiste-le-mieux-au-temps_6816108_3246.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 2012,
+  "titre": "Reconnaissance de la Palestine à l'ONU",
+  "texte": "En 2012, l'Assemblée générale des Nations unies adopte la résolution accordant à la Palestine le statut d'État observateur non-membre. Cet événement diplomatique majeur a offert une reconnaissance institutionnelle accrue sur la scène internationale.",
+  "link": "https://fr.wikipedia.org/wiki/R%C3%A9solution_67%2F19_de_l'Assembl%C3%A9e_g%C3%A9n%C3%A9rale_des_Nations_unies",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Espagne",
+  "capitale": "Madrid",
+  "texte": "L'Espagne est un État transcontinental d'Europe du Sud-Ouest occupant l'essentiel de la péninsule Ibérique, bordé par la France, le Portugal et la mer Méditerranée. Le pays est actuellement le théâtre d'élections législatives anticipées décisives pour l'avenir politique du gouvernement socialiste en place.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/EU-Spain.svg/langfr-330px-EU-Spain.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Espagne",
+  "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-une-participation-record-a-18-heures-a-67-71_6816331_3210.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les restrictions sur les exportations de puces d'IA se durcissent face aux contournements en Asie. Pendant ce temps, le secteur automobile intègre des véhicules connectés aux options avancées mais aux dépendances réseau marquées.",
+   "items": [
+    {
+     "title": "Claude Ship valide le code à la place de vos collègues, Quad9 quitte la France, 1Password se fait pirater via un simple compte GitHub : on vous raconte la semaine Cyberguerre",
+     "titre": "Numerama quitte la France et autres actualités de la semaine",
+     "link": "https://www.numerama.com/cyberguerre/2386913-claude-ship-valide-le-code-a-la-place-de-vos-collegues-quad9-quitte-la-france-1password-se-fait-pirater-via-un-simple-compte-github-on-vous-raconte-la-semaine-cyberguerre.html",
+     "source": "Numerama",
+     "resume": "Numerama revient sur les faits marquants de la semaine en cybersécurité, incluant le départ de Quad9 et un piratage de 1Password via GitHub. Ces événements soulignent la volatilité et les risques constants pesant sur les infrastructures et les comptes numériques.",
+     "full": true
+    },
+    {
+     "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+     "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+     "link": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "L'administration américaine renforce ses restrictions sur les exportations de puces d'IA suite à des contournements par des intermédiaires en Asie du Sud-Est. Cette situation accentue la rivalité technologique et les tensions commerciales entre Washington et Pékin.",
+     "full": true
+    },
+    {
+     "title": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
+     "titre": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
+     "link": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html",
+     "source": "Le Monde Pixels",
+     "resume": "Un colloque récent à la Cour de cassation s'est penché sur les règles de remboursement des victimes d'escroqueries financières selon le statut des opérations. La distinction repose sur le consentement de l'utilisateur, ce qui oblige les banques à rembourser immédiatement les cas de spoofing non autorisés.",
+     "full": true
+    },
+    {
+     "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+     "titre": "Le Cadillac Vistiq est une bonne affaire, mais peut-être pas pour longtemps",
+     "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+     "source": "TechCrunch",
+     "resume": "Le nouveau SUV électrique de Cadillac propose un habitacle luxueux et un système de conduite semi-autonome Super Cruise performant. Cependant, une dépendance marquée à la connexion Internet et l'absence de CarPlay posent des difficultés en cas de panne réseau.",
+     "full": true
+    },
+    {
+     "title": "How GoPro built a better action camera at the exact right time",
+     "titre": "Comment GoPro a construit une meilleure caméra d'action au moment exact",
+     "link": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
+     "source": "The Verge",
+     "resume": "Un podcast spécialisé retrace l'ascension fulgurante de GoPro, portée par la popularité naissante d'Internet et des réseaux sociaux. L'entreprise a su exploiter une niche pour redéfinir la manière dont les utilisateurs capturent leurs activités sportives et personnelles.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les entreprises technologiques adaptent leurs structures aux gains de productivité de l'intelligence artificielle, entraînant restructurations et développements de modèles souverains locaux pour sécuriser les données sensibles.",
+   "items": [
+    {
+     "title": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
+     "titre": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
+     "link": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
+     "source": "ActuIA",
+     "resume": "Porté par des gains de productivité liés à l'intelligence artificielle, l'éditeur SAP envisage de supprimer au moins 10 000 emplois mondiaux. Cette restructuration intervient alors que les investisseurs redoutent l'impact de l'IA sur le modèle économique de l'entreprise.",
+     "full": true
+    },
+    {
+     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+     "titre": "Le PDG de Sakana AI affirme que ses modèles maison ne visent pas seulement la sécurité nationale du Japon",
+     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "source": "TechCrunch AI",
+     "resume": "La startup japonaise Sakana AI développe son propre modèle de fondation, Sawara, pour répondre aux besoins industriels et sécuritaires locaux. Ce projet vise à réduire la dépendance technologique vis-à-vis des États-Unis et de la Chine pour les applications sensibles.",
+     "full": true
+    },
+    {
+     "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+     "titre": "Samsung teste une fonction qui modifie l'angle des photos déjà prises",
+     "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+     "source": "The Verge AI",
+     "resume": "La bêta de One UI 9.5 intègre un outil de recomposition en 3D basé sur une carte de profondeur et de l'intelligence artificielle générative. Cette fonction permettra de modifier la perspective d'un cliché et de reconstituer les arrière-plans manquants.",
+     "full": true
+    },
+    {
+     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+     "titre": "Les illustrations par IA pilotées par le code sont plus utiles que les images des modèles dédiés",
+     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "source": "Simon Willison",
+     "resume": "Les grands modèles de langage récents excellent dans la génération d'actifs visuels et de graphiques via du code informatique, comme le SVG. Contrairement aux images matricielles classiques, ces créations entièrement éditables facilitent grandement les modifications.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "De vastes violations de données personnelles touchent de nombreux prestataires et entreprises au Japon, incitant les organisations à renforcer leurs outils de détection des identités compromises sur le dark web.",
+   "items": [
+    {
+     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+     "titre": "New Balance Japan victime d'une violation exposant 3,7 millions de dossiers clients",
+     "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+     "source": "BleepingComputer",
+     "resume": "Un incident de sécurité chez le prestataire KARTE a compromis les données de 3,74 millions de clients de la boutique en ligne de New Balance Japan. L'attaque touche de nombreuses entreprises japonaises et expose des informations personnelles, à l'exception des mots de passe et des cartes bancaires.",
+     "full": true
+    },
+    {
+     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+     "titre": "Webz.io lance des API en libre-service sur le dark web avec des crédits mensuels gratuits",
+     "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+     "source": "BleepingComputer",
+     "resume": "Webz.io propose de nouvelles API de cybersécurité pour aider les entreprises à détecter les informations d'identification compromises et les sessions volées. Ces outils automatisent la recherche de fuites de données et la surveillance d'activités suspectes sur le dark web.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Le Sénat adopte le volet recettes du budget dans un contexte de récession, tandis que la Suisse refuse une hausse de la TVA pour financer sa nouvelle pension de retraite.",
+   "items": [
+    {
+     "title": "Budget 2027: le Sénat adopte la partie \"recettes\" du projet de loi de finances après l'avoir modifiée",
+     "titre": "Budget 2027 : le Sénat adopte la partie 'recettes' du projet de loi de finances après l'avoir modifiée",
+     "link": "https://www.bfmtv.com/economie/economie-social/finances-publiques/budget-2027-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances-apres-l-avoir-modifie_AD-202611290362.html",
+     "source": "BFM Business",
+     "resume": "Le Sénat a adopté la première partie du budget 2027 visant un déficit à 5 % du PIB, dans un contexte de récession économique. Ce vote offre un répit au gouvernement, à l'approche de négociations politiques délicates pour trouver des compromis à l'Assemblée.",
+     "full": true
+    },
+    {
+     "title": "Les retraités suisses vont percevoir pour la première fois un 13e mois de pension: les électeurs votent contre une hausse de la TVA pour financer la mesure à plus de 4 milliards d'euros par an",
+     "titre": "Les retraités suisses vont percevoir un 13e mois de pension : les électeurs votent contre une hausse de la TVA",
+     "link": "https://www.bfmtv.com/economie/international/les-retraites-suisses-vont-percevoir-pour-la-premiere-fois-un-13e-mois-de-pension-les-electeurs-votent-contre-une-hausse-de-la-tva-pour-financer-la-mesure-a-plus-de-4-milliards-d-euros-par-an_AN-202611290266.html",
+     "source": "BFM Business",
+     "resume": "Les électeurs suisses ont rejeté par referundum une hausse de la TVA destinée à financer la nouvelle rente de retraite. L'État devra donc trouver de nouveaux leviers pour couvrir ce coût estimé à plus de 4 milliards d'euros par an.",
+     "full": true
+    },
+    {
+     "title": "Fraude sur Airbnb : enquête sur les milliers d’annonces illégales que la plateforme laisse prospérer",
+     "titre": "Fraude sur Airbnb : enquête sur les milliers d’annonces illégales que la plateforme laisse prospérer",
+     "link": "https://www.lemonde.fr/societe/video/2026/11/29/fraude-sur-airbnb-enquete-sur-les-milliers-d-annonces-illegales-que-la-plateforme-laisse-prosperer_6816241_3224.html",
+     "source": "Le Monde Économie",
+     "resume": "Une enquête menée à Paris met en évidence des milliers d'annonces dépassant illégalement le plafond de location de quatre-vingt-dix jours par an. Cette situation perdure en raison de la facilité avec laquelle les utilisateurs peuvent contourner la réglementation sur la plateforme.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les autorités philippines font face à la justice internationale pour leur politique antidrogue, alors que des tensions diplomatiques émergent autour des restrictions de voyage de responsables onusiens.",
+   "items": [
+    {
+     "title": "EN DIRECT, élections en Espagne : une participation record à 18 heures, à 67,71 %",
+     "titre": "Élections en Espagne : une participation record à 18 heures, à 67,71 %",
+     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-une-participation-record-a-18-heures-a-67-71_6816331_3210.html",
+     "source": "Le Monde International",
+     "resume": "L'Espagne organise des élections législatives anticipées cruciales pour le premier ministre Pedro Sánchez, confronté à la percée de la droite et de l'extrême droite. Le scrutin a enregistré des taux de participation historiquement élevés tout au long de la journée.",
+     "full": true
+    },
+    {
+     "title": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
+     "titre": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
+     "source": "Le Monde International",
+     "resume": "Le procès historique de l'ancien président philippin Rodrigo Duterte s'ouvre devant la Cour pénale internationale pour crimes contre la humanité. Des familles de victimes de la violente politique antidrogue témoignent des difficultés endurées face à l'impunité passée.",
+     "full": true
+    },
+    {
+     "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+     "titre": "Le Costa Rica interdit l'entrée au pays à la rapporteuse de l'ONU sur les territoires palestiniens",
+     "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+     "source": "The Guardian World",
+     "resume": "Francesca Albanese s'est vu refuser l'entrée au Costa Rica pour des motifs de sécurité nationale liés à des alertes de terrorisme. Cette décision, saluée par Israël, a suscité de vives inquiétudes auprès du Haut-Commissariat aux droits de l'homme de l'ONU.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Le Parlement entame des négociations budgétaires cruciales pour l'exécutif sous la menace d'une censure, tandis que l'avenir du service d'écoute téléphonique pour l'enfance en danger soulève des inquiétudes.",
+   "items": [
+    {
+     "title": "Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante à l’aube d’une semaine de négociations cruciales",
+     "titre": "Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante",
+     "link": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Le Sénat a validé le volet recettes du projet de loi de finances pour 2027 afin de ramener le déficit à 5 % du PIB. Le premier ministre doit désormais négocier avec les groupes politiques pour éviter une motion de censure lors de l'utilisation d'outils constitutionnels.",
+     "full": true
+    },
+    {
+     "title": "Le 119, numéro d’écoute national consacré à l’enfance en danger, dans la tourmente",
+     "titre": "Le 119, numéro d’écoute national consacré à l’enfance en danger, dans la tourmente",
+     "link": "https://www.lemonde.fr/societe/article/2026/11/29/le-119-numero-d-ecoute-national-consacre-a-l-enfance-en-danger-dans-la-tourmente_6816364_3224.html",
+     "source": "Le Monde Politique",
+     "resume": "Un amendement surprise prévoit le transfert du service national d'urgence pour l'enfance en danger à l'État d'ici janvier 2028. Cette disposition surprise suscite l'inquiétude des associations et des élus à l'approche de la commission mixte paritaire.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
