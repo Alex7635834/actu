@@ -1,0 +1,322 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Espagne : victoire de la droite et de l'extrême droite aux législatives",
+   "resume": "Le Parti populaire conservateur et le parti d'extrême droite Vox ont remporté dimanche la majorité parlementaire en Espagne, mettant fin à huit ans de pouvoir socialiste. Le Premier ministre sortant Pedro Sánchez a concédé sa défaite. Pour la première fois depuis la fin de la dictature de Franco il y a cinquante ans, l'extrême droite s'apprête à gouverner. Les dépêches disponibles restent toutefois succinctes et ne précisent ni le détail des sièges ni l'accord de coalition.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261130-espagne-la-droite-et-l-extr%C3%AAme-droite-remportent-les-%C3%A9lections-l%C3%A9gislatives"
+    }
+   ]
+  },
+  {
+   "titre": "Ouverture du procès de Rodrigo Duterte devant la CPI",
+   "resume": "L'ex-président philippin Rodrigo Duterte, 81 ans, a plaidé non coupable de crimes contre l'humanité devant la CPI pour sa « guerre contre la drogue ». Les bilans divergent fortement : la police recense environ 6 250 morts, contre jusqu'à 30 000 selon des ONG, tandis que les médias évoquent 76 ou plus de 80 meurtres examinés par la cour. Sa défense conteste la compétence de la CPI, fragilisée par des sanctions américaines, et l'issue reste incertaine avant 2028.",
+   "sources": [
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "titre": "L'essor de l'IA en Europe entre consommation énergétique et gains incertains",
+   "resume": "L'Institut Paris Région prévoit que la puissance électrique des data centers en Île-de-France pourrait sextupler d'ici 2035, alimentant des contestations locales comme à Fouju. Côté usages, la BCE note que 44 % des actifs de la zone euro utilisent déjà l'IA chaque semaine, un rythme comparable aux États-Unis. Toutefois, les gains de productivité restent incertains à cause du temps de vérification, et le retard d'investissement européen (12 % contre 40 %) accroît la dépendance technologique.",
+   "sources": [
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html"
+    },
+    {
+     "source": "Next",
+     "link": "https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Hachage salé (Salted Hash)",
+  "explication": "Le hachage salé est une technique de sécurité protégeant les mots de passe stockés dans une base de données. Avant d'appliquer la fonction de hachage cryptographique comme SHA-256, le système ajoute une chaîne aléatoire unique à chaque utilisateur, appelée « sel ». Cela garantit que deux mots de passe identiques produisent des empreintes différentes et neutralise les attaques par tables précalculées. On en parle aujourd'hui car la fuite chez easyDNS expose 28 941 empreintes SHA-256 non salées, facilitant leur cassage.",
+  "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+  "source": "BleepingComputer"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Sam Heughan rejoint « The Hunt for Gollum »",
+  "texte": "L'acteur écossais Sam Heughan, star d'« Outlander », rejoint la distribution de « The Lord of the Rings: The Hunt for Gollum », réalisé par Andy Serkis. Il incarne Berric aux côtés d'Ian McKellen, Elijah Wood, Kate Winslet et Jamie Dornan, alors que le tournage vient de s'achever. Prévu au cinéma le 17 décembre 2027, ce film suit la traque de Gollum par Strider entre les deux trilogies de Peter Jackson.",
+  "link": "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 1939,
+  "titre": "Début de la guerre d'Hiver",
+  "texte": "Le 30 novembre 1939, trois mois après le début de la Seconde Guerre mondiale, l'Union soviétique envahit la Finlande, déclenchant la guerre d'Hiver. Malgré une supériorité militaire sur tous les plans, l'URSS subit de lourdes pertes et n'obtient que des résultats inférieurs à ses attentes. Le conflit s'achève trois mois et demi plus tard par la signature du traité de paix de Moscou, le 13 mars 1940.",
+  "link": "https://fr.wikipedia.org/wiki/Guerre_d'Hiver",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Philippines",
+  "capitale": "Manille",
+  "texte": "Situées en Asie du Sud-Est, les Philippines forment un vaste archipel de 7 641 îles, dont onze concentrent plus de 90 % des terres émergées. Seules un peu plus de 2 000 d'entre elles sont habitées, tandis qu'environ 2 400 n'ont jamais été nommées. Le pays est aujourd'hui au cœur de l'actualité internationale avec l'ouverture à La Haye du procès de l'ex-président Rodrigo Duterte devant la CPI. Accusé de crimes contre l'humanité pour sa meurtrière guerre contre la drogue, il a plaidé non coupable.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/PHL_orthographic.svg/langfr-330px-PHL_orthographic.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Philippines",
+  "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+  "source": "The Guardian World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Astrobase lève 75 millions de dollars pour des fusées réutilisables, tandis que la crise de la RAM devrait durer jusqu'en 2028. Linux Mint 27 bêta adopte Ubuntu 26.04 et Wayland, un tribunal américain revient au papier après une cyberattaque et un billet examine l'unicité au sudoku.",
+   "items": [
+    {
+     "title": "US county court is now paper-only following cybersecurity incident",
+     "titre": "Un tribunal de comté américain passe au tout-papier après un incident de cybersécurité",
+     "link": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+     "source": "The Verge",
+     "resume": "Le greffe du tribunal du comté de Cook traite manuellement tous les dossiers depuis le 30 novembre après une cyberattaque sur son portail le jour de Thanksgiving. Aucune donnée personnelle n'a été compromise et les audiences se poursuivent, mais des retards sont attendus.",
+     "full": true
+    },
+    {
+     "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+     "titre": "L'indien Astrobase lève 75 millions de dollars pour construire des fusées réutilisables de type SpaceX",
+     "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+     "source": "TechCrunch",
+     "resume": "Valorisée près de 500 millions de dollars, la start-up indienne Astrobase a levé 75 millions en série A pour son lanceur réutilisable à moteur Everest imprimé à 80 % en 3D. Visant un vol orbital début 2029, elle concurrence SpaceX sur ce marché.",
+     "full": true
+    },
+    {
+     "title": "Linux Mint 27 bêta : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+     "titre": "Linux Mint 27 bêta : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+     "link": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
+     "source": "Next",
+     "resume": "Surnommée « Adrien », cette bêta inaugure une numérotation annuelle et passe sur Ubuntu 26.04 LTS avec un noyau Linux 7.0. Elle apporte Cinnamon 6.8, le support complet de Wayland, sept applications XApp et un gestionnaire Nemo doté d'un volet d'aperçu.",
+     "full": true
+    },
+    {
+     "title": "La RAM hors de prix pourrait durer jusqu’en 2028",
+     "titre": "La RAM hors de prix pourrait durer jusqu’en 2028",
+     "link": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/",
+     "source": "Next",
+     "resume": "Selon S&P Global, l'offre de DRAM ne rattrapera la demande qu'en 2028, voire 2030 selon SK hynix, malgré des capacités en hausse de 82 % d'ici 2030. L'appétit des datacenters IA en HBM et DDR5 maintient la pression sur l'électronique grand public.",
+     "full": true
+    },
+    {
+     "title": "Sudoku's Hidden Rule",
+     "titre": "La règle cachée du sudoku",
+     "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+     "source": "Hacker News",
+     "resume": "L'hypothèse qu'une grille valide n'a qu'une seule solution permet d'utiliser des techniques d'élimination comme les « rectangles uniques » ou le « Bivalue Universal Grave ». Bien que contestée par certains puristes, cette déduction par l'unicité offre un raccourci logique aux joueurs.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les experts s'interrogent sur notre capacité à comprendre les réseaux neuronaux profonds et sur l'évolution du métier d'ingénieur à l'ère des agents de codage. Pendant ce temps, Simon Willison met à jour sqlite-utils, alors que la start-up indienne de vibe-coding Rocket ferme ses portes fin décembre.",
+   "items": [
+    {
+     "title": "AI learns from us. How can we learn from AI?",
+     "titre": "L'IA apprend de nous. Comment pouvons-nous apprendre de l'IA ?",
+     "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+     "source": "MIT Technology Review",
+     "resume": "Des chercheurs comme Mario Krenn et Been Kim travaillent sur l'interprétabilité des réseaux neuronaux profonds pour comprendre leurs découvertes scientifiques. Sans outils traduisant ces raisonnements étrangers à notre logique, les physiciens risquent d'obtenir des solutions justes mais incompréhensibles.",
+     "full": true
+    },
+    {
+     "title": "sqlite-utils 4.2.2",
+     "titre": "sqlite-utils 4.2.2",
+     "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+     "source": "Simon Willison",
+     "resume": "Simon Willison a publié le 29 novembre 2026 la version 4.2.2 de sqlite-utils, une mise à jour corrective importante intégrant les contributions d'une dizaine de développeurs. Cette sortie vise à stabiliser et corriger de nombreux bogues de l'outil.",
+     "full": true
+    },
+    {
+     "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+     "titre": "Lenny's Podcast : Le codage est résolu — et maintenant, que faisons-nous ? - Simon Willison",
+     "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+     "source": "Simon Willison",
+     "resume": "Invité de Lenny Rachitsky, Simon Willison analyse l'impact des agents de codage sur l'ingénierie logicielle au cours des douze derniers mois. Si l'écriture manuelle du code s'efface, l'expertise technique reste indispensable pour définir l'architecture, la performance, la sécurité et les compromis produits.",
+     "full": true
+    },
+    {
+     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+     "titre": "Rocket, un rival indien de Lovable et Replit, ferme ses portes",
+     "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+     "source": "TechCrunch AI",
+     "resume": "La start-up d'IA Rocket fermera le 31 décembre après l'annulation d'une levée de fonds suite aux graves ennuis de santé de son PDG Vishal Virani. Elle intervient aussi après des allégations d'écarts de revenus lors d'un audit, contestées par la société.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les fuites de données frappent l'éditeur de RuneScape Jagex et le registraire easyDNS, exposant des mots de passe hachés dont certains non salés et des clés AWS. En parallèle, RubyGems a corrigé une faille critique YAML/regexp, et un nouveau malware Android nommé Godfather Tech utilise l'IA pour cibler 182 banques.",
+   "items": [
+    {
+     "title": "RuneScape dev discloses breach, warns players to change passwords",
+     "titre": "Le développeur de RuneScape révèle une brèche et avertit les joueurs de changer leurs mots de passe",
+     "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+     "source": "BleepingComputer",
+     "resume": "Jagex a subi une intrusion exposant des e-mails, jetons d'authentification et mots de passe hachés, sans affecter les paiements. Le studio a réinitialisé les jetons et exhorte les joueurs à modifier leurs accès par crainte de phishing.",
+     "full": true
+    },
+    {
+     "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+     "titre": "Une faille critique dans RubyGems aurait pu permettre à tout éditeur de gem d'exécuter du code sur le registre",
+     "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+     "source": "The Hacker News",
+     "resume": "Corrigée par RubyGems.org, la faille GHSA-7h7w-m82c-x2xg (CVSS 9.0) permettait d'injecter une expression régulière via le tag YAML !ruby/regexp avant vérification. Chaînée à un bogue mémoire, elle menait à une exécution de code sans preuve d'exploitation connue.",
+     "full": true
+    },
+    {
+     "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+     "titre": "Un malware Android cible 182 banques et utilise l'IA pour trouver les victimes les plus riches",
+     "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+     "source": "The Hacker News",
+     "resume": "Découvert par CloudSEK et basé sur le kit Flying Eagle, le trojan commercial Godfather Tech usurpe 182 banques dans 56 pays et 38 applications crypto via de fausses fenêtres superposées. Il intègre un profilage financier par IA pour cibler les comptes les mieux garnis.",
+     "full": true
+    },
+    {
+     "title": "easyDNS data breach exposes customer personal info, AWS keys",
+     "titre": "Une fuite de données chez easyDNS expose des informations personnelles de clients et des clés AWS",
+     "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+     "source": "BleepingComputer",
+     "resume": "Un pirate a compromis un outil de supervision interne d'easyDNS pour dérober les données de 100 000 clients, des clés AWS et 28 941 empreintes SHA256 non salées d'easyMail. Le registraire force la réinitialisation des mots de passe et demande de renouveler les clés AWS.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "En France, le relèvement annoncé du Livret A vise à stopper une décollecte record, alors qu'Atlantic ouvre une troisième usine de pompes à chaleur. Au Canada, l'engouement des jeunes épargnants pousse le marché des ETF près des 1 000 milliards de dollars.",
+   "items": [
+    {
+     "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
+     "titre": "L'extrême droite espagnole obtient la possibilité de gouverner après la défaite de Sánchez",
+     "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Le Parti populaire conservateur et le parti populiste Vox ont remporté une majorité parlementaire face au Premier ministre sortant Pedro Sánchez. Ce résultat met fin à huit années de pouvoir socialiste et ouvre la voie à un gouvernement incluant l'extrême droite.",
+     "full": false
+    },
+    {
+     "title": "Son taux pourrait passer de 1,7% à 2,5% au 1er février: délaissé par les Français, le Livret A va-t-il redevenir intéressant en 2027?",
+     "titre": "Son taux pourrait passer de 1,7% à 2,5% au 1er février: délaissé par les Français, le Livret A va-t-il redevenir intéressant en 2027?",
+     "link": "https://www.bfmtv.com/economie/patrimoine/placements-epargne/son-taux-pourrait-passer-de-1-7-a-2-5-au-1er-fevrier-delaisse-par-les-francais-le-livret-a-va-t-il-redevenir-interessant-en-2027_AV-202611300387.html",
+     "source": "BFM Business",
+     "resume": "Après 9,54 milliards d'euros de décollecte nette face à l'inflation, le taux du Livret A pourrait passer de 1,7 % à 2,5 % au 1er février. Le gouvernement prévoit également de relever son plafond entre 25 000 et 30 000 euros.",
+     "full": true
+    },
+    {
+     "title": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
+     "titre": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
+     "link": "https://www.lemonde.fr/economie/article/2026/11/30/avec-une-nouvelle-usine-de-pompes-a-chaleur-en-france-atlantic-mise-sur-la-tendance-de-fond-de-l-electrification_6816620_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Atlantic inaugure le 30 novembre à Virey-le-Grand sa troisième usine française de pompes à chaleur, qui emploiera 300 salariés à terme. Ce marché pèse déjà 26 % de ses 2,8 milliards d'euros de revenus et vise à sécuriser ses composants clés.",
+     "full": true
+    },
+    {
+     "title": "Hot with younger investors, ETF industry nears $1T in net assets in Canada",
+     "titre": "Prisé par les jeunes investisseurs, le secteur des ETF approche les 1 000 milliards de dollars d'actifs nets au Canada",
+     "link": "https://www.cbc.ca/news/business/etfs-1trillion-canada-young-investors-9.7439258?cmp=rss",
+     "source": "CBC Business",
+     "resume": "Porté par les jeunes investisseurs autonomes, le marché canadien des ETF a dépassé 941 milliards de dollars et devrait atteindre 1 000 milliards début 2027. Croissant à 24 % l'an contre 8 % pour les fonds communs, ils bousculent le conseil traditionnel.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Kim Jong Un se rend en Chine avant le sommet Xi-Trump au G20. Au Canada, Margaret Atwood s'oppose à une tour de trading menaçant les oiseaux migrateurs, et le Chili arrête quatorze coureurs français pour profanation présumée d'un site archéologique.",
+   "items": [
+    {
+     "title": "Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’",
+     "titre": "Ouverture du procès de Rodrigo Duterte pour les meurtres de la « guerre contre la drogue » aux Philippines",
+     "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+     "source": "The Guardian World",
+     "resume": "L'ex-président philippin Rodrigo Duterte, 81 ans, a plaidé non coupable de crimes contre l'humanité devant la CPI pour sa guerre contre la drogue meurtrière. Premier dirigeant asiatique ainsi jugé, il affronte un long procès testant la cour sous sanctions américaines.",
+     "full": true
+    },
+    {
+     "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+     "titre": "Margaret Atwood rejoint la lutte contre la construction d'une « tour à sushis d'oiseaux » sur une île canadienne",
+     "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+     "source": "The Guardian World",
+     "resume": "Margaret Atwood s'oppose au projet de la firme DRW d'ériger une tour de 183 mètres sur l'île Pelée, étape migratoire de 200 espèces d'oiseaux. Destinée au trading haute fréquence américain, l'infrastructure risque de désorienter ou tuer ces oiseaux déjà en déclin.",
+     "full": true
+    },
+    {
+     "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+     "titre": "Le Chili arrête 14 athlètes français pour profanation présumée d'un site archéologique",
+     "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Quatorze coureurs français du Shinzo Run Club ont été interpellés au Chili après la diffusion d'images les montrant agiter un drapeau sur le site protégé du Géant d'Atacama. La marque Shinzo Paris reconnaît une erreur, tandis que le Conseil des monuments nationaux porte plainte.",
+     "full": true
+    },
+    {
+     "title": "Kim Jong Un to visit China, says state media",
+     "titre": "Kim Jong Un va se rendre en Chine, selon les médias d'État",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Kim Jong Un effectue sa première visite d'État en Chine sur invitation de Xi Jinping, deux semaines avant la rencontre Xi-Trump au G20. Ce voyage permet à Pékin et Pyongyang de coordonner leur position face à Washington sur le dossier nucléaire.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "L'Estonie ferme sa frontière russe face aux craintes de sabotage. En France, Olivier Faure brandit la censure sur le budget 2027, Rima Hassan écope de six mois avec sursis pour apologie du terrorisme et Jordan Bardella fait campagne aux Antilles.",
+   "items": [
+    {
+     "title": "L’Estonie ferme sa frontière avec la Russie sur fond de tensions croissantes",
+     "titre": "L’Estonie ferme sa frontière avec la Russie sur fond de tensions croissantes",
+     "link": "https://ici.radio-canada.ca/article/info/2303923/estonie-fermer-frontiere-russie",
+     "source": "Radio-Canada",
+     "resume": "À partir du 1er décembre, l'Estonie ferme pour au moins six mois ses postes-frontières avec la Russie après une tentative présumée de sabotage contre une usine de drones. Moscou dénonce un nouveau rideau de fer, tandis que les habitants de Narva redoutent des séparations familiales.",
+     "full": true
+    },
+    {
+     "title": "Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »",
+     "titre": "Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »",
+     "link": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Avant une rencontre à Matignon le 30 novembre, Olivier Faure menace de censurer le budget 2027 s'il n'intègre pas davantage de justice fiscale, comme la taxe Zucman. Il réaffirme aussi son soutien à Raphaël Glucksmann tout en critiquant l'ambiguïté de François Hollande.",
+     "full": true
+    },
+    {
+     "title": "Rima Hassan condamnée à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme",
+     "titre": "Rima Hassan condamnée à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme",
+     "link": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html",
+     "source": "Le Monde Politique",
+     "resume": "L'eurodéputée LFI Rima Hassan a été condamnée à six mois de prison avec sursis, sans inéligibilité, pour un post sur X citant un auteur de l'attentat de Tel-Aviv de 1972. Le tribunal a prononcé une peine moindre que les deux ans d'inéligibilité requis.",
+     "full": true
+    },
+    {
+     "title": "Jordan Bardella attendu aux Antilles pour défendre le programme présidentiel du RN",
+     "titre": "Jordan Bardella attendu aux Antilles pour défendre le programme présidentiel du RN",
+     "link": "https://www.franceinfo.fr/politique/front-national/jordan-bardella-attendu-aux-antilles-pour-defendre-le-programme-presidentiel-du-rn_8306631.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Jordan Bardella se rend en Martinique et en Guadeloupe, territoires où Marine Le Pen avait dominé le second tour en 2022. Sans grand meeting, il axera ce déplacement sur la vie chère, la sécurité, l'eau potable et le développement économique local.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
