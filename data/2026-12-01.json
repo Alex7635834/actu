@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Auditions de Jensen Huang et tensions sur les contrôles à l'exportation",
+   "resume": "Le PDG de Nvidia, Jensen Huang, fait face à des auditions au Congrès américain sur la manière dont les puces d'intelligence artificielle de l'entreprise ont abouti en Chine. Ces enquêtes interviennent alors que les États-Unis cherchent à durcir les restrictions et que le MATCH Act suscite des tensions avec l'Europe. Parallèlement, Nvidia a annoncé la création de nouveaux postes pour renforcer sa conformité et sa sécurité.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/271161/asml-au-coeur-de-tensions-commerciales-entre-les-etats-unis-et-leurope/"
+    },
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/international/article/2026/12/01/comment-jensen-huang-est-devenu-indispensable-a-donald-trump_6817012_3210.html"
+    },
+    {
+     "source": "NPR Politics",
+     "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+    }
+   ]
+  },
+  {
+   "titre": "Vague de cyberattaques assistées par l'intelligence artificielle",
+   "resume": "Plusieurs gouvernements et institutions, notamment au Canada et au Royaume-Uni, signalent des intrusions informatiques menées à l'aide d'outils d'IA autonomes ou de frameworks offensifs. Ces attaques exploitent rapidement des vulnérabilités connues, contraignant les autorités à suspendre temporairement certains services publics. Ces incidents confirment l'utilisation accrue de l'IA par les cybercriminels à l'échelle mondiale.",
+   "sources": [
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html"
+    },
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+    }
+   ]
+  },
+  {
+   "titre": "Percée théorique d'Anthropic en cryptographie post-quantique",
+   "resume": "Anthropic a mis au point un algorithme démontrant des faiblesses théoriques dans les réseaux structurés sur lesquels reposent les standards de chiffrement post-quantique ML-KEM et ML-DSA. Bien que les experts et l'entreprise confirment qu'il n'y a pas de menace pratique immédiate pour la sécurité actuelle, ces résultats relancent le débat sur l'anticipation des vulnérabilités face aux futurs ordinateurs quantiques.",
+   "sources": [
+    {
+     "source": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Chiffrement post-quantique",
+  "explication": "Le chiffrement post-quantique désigne des algorithmes cryptographiques conçus pour sécuriser les données contre des attaques menées par de futurs ordinateurs quantiques. Contrairement aux méthodes actuelles basées sur la factorisation d'entiers, ces systèmes s'appuient sur des problèmes mathématiques jugés complexes pour toute machine, quantique ou classique. On en parle aujourd'hui car des recherches récentes montrent que de nouveaux algorithmes pourraient théoriquement affaiblir certaines structures mathématiques sous-jacentes à ces standards.",
+  "link": "",
+  "source": ""
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Premières images de Star Wars: Starfighter",
+  "texte": "Le teaser de Star Wars: Starfighter, réalisé par Shawn Levy et porté par Ryan Gosling, vient d'être dévoilé. Ce film de science-fiction indépendant de la saga principale suivra les aventures de Kade Auberon dans une galaxie lointaine. Le long métrage est attendu dans les salles françaises en mai 2027 pour le cinquantenaire de la franchise.",
+  "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000234918.html",
+  "source": "AlloCiné"
+ },
+ "histoire": {
+  "annee": 1955,
+  "titre": "Arrestation de Rosa Parks",
+  "texte": "En 1955 à Montgomery en Alabama, Rosa Parks est arrêtée pour avoir refusé de céder sa place à un passager blanc dans un bus. Cet événement déclenche le célèbre boycott des bus de la ville et devient un jalon fondamental du mouvement américain des droits civiques. Il a démontré l'efficacité de la résistance non-violente face à la ségrégation raciale.",
+  "link": "https://fr.wikipedia.org/wiki/%C3%89tats-Unis",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Estonie",
+  "capitale": "Tallinn",
+  "texte": "L'Estonie est un État souverain d'Europe du Nord bordé par le golfe de Finlande, la mer Baltique, la Lettonie et la Russie, comptant environ 1,4 million d'habitants. Le pays se distingue par une économie dynamique et une forte transition numérique. Il se retrouve aujourd'hui au cœur de l'actualité après avoir décidé de fermer sa frontière terrestre avec la suite de la Russie à la suite d'opérations de sabotage imputées à Moscou.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/EU-Estonia.svg/langfr-330px-EU-Estonia.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Estonie",
+  "link": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+  "source": "Al Jazeera"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les tensions commerciales s'intensifient autour des puces, tandis que les litiges juridiques se multiplient entre géants de l'IA et que les entreprises optimisent leurs coûts d'infrastructure.",
+   "items": [
+    {
+     "title": "ASML au cœur de tensions commerciales entre les États-Unis et l’Europe",
+     "titre": "ASML au cœur de tensions commerciales entre les États-Unis et l’Europe",
+     "link": "https://next.ink/271161/asml-au-coeur-de-tensions-commerciales-entre-les-etats-unis-et-leurope/",
+     "source": "Next",
+     "resume": "Un projet de loi américain, le MATCH Act, pourrait donner à Washington le pouvoir de contrôler les ventes et entretiens de puces par les industriels européens en Chine. Les Pays-Bas et l'Union européenne s'opposent fermement à cette ingérence extraterritoriale.",
+     "full": true
+    },
+    {
+     "title": "« Top 5 des suppléments pour perdre 18 kg » : derrière les publicités « minceur » omniprésentes sur Internet, les pratiques douteuses d’une entreprise lituanienne",
+     "titre": "« Top 5 des suppléments pour perdre 18 kg » : derrière les publicités « minceur » omniprésentes sur Internet, les pratiques douteuses d’une entreprise lituanienne",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/01/top-5-des-supplements-pour-perdre-18-kg-derriere-les-publicites-minceur-omnipresentes-sur-internet-les-pratiques-douteuses-d-une-entreprise-lituanienne_6817146_4408996.html",
+     "source": "Le Monde Pixels",
+     "resume": "Une enquête internationale révèle que l'entreprise lituanienne Kilo génère des centaines de millions d'euros grâce à des publicités trompeuses pour la perte de poids. Ces annonces ont rapporté plus de 4,5 millions de dollars à Meta après avoir été diffusées des millions de fois.",
+     "full": true
+    },
+    {
+     "title": "Comment le patron de Nvidia, Jensen Huang, est devenu indispensable à Donald Trump",
+     "titre": "Comment le patron de Nvidia, Jensen Huang, est devenu indispensable à Donald Trump",
+     "link": "https://www.lemonde.fr/international/article/2026/12/01/comment-jensen-huang-est-devenu-indispensable-a-donald-trump_6817012_3210.html",
+     "source": "Le Monde Pixels",
+     "resume": "Jensen Huang, patron de Nvidia, a discrètement mené la danse à Washington et s'est avéré indispensable à l'administration de Donald Trump. Ses puces ultra-sophistiquées constituent le moteur de la croissance américaine et l'avantage compétitif des États-Unis face à la Chine.",
+     "full": true
+    },
+    {
+     "title": "L’un des meilleurs mondes ouverts de la Switch resort jeudi sur Switch 2, et vous pouvez déjà le précommander moins cher",
+     "titre": "L’un des meilleurs mondes ouverts de la Switch resort jeudi sur Switch 2, et vous pouvez déjà le précommander moins cher",
+     "link": "https://www.numerama.com/pop-culture/2388567-lun-des-meilleurs-mondes-ouverts-de-la-switch-resort-jeudi-sur-switch-2-et-vous-pouvez-deja-le-precommander-moins-cher.html",
+     "source": "Numerama",
+     "resume": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition sortira le 3 décembre 2026 au prix de 69,99 € avec des améliorations techniques majeures. Cette version propose notamment un affichage en 4K à 60 images par seconde et du contenu inédit.",
+     "full": true
+    },
+    {
+     "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+     "titre": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+     "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+     "source": "Ars Technica",
+     "resume": "L'entreprise Romanoff Renovations a migré sa plateforme virtuelle de VMware vers Microsoft Hyper-V avec l'aide de Summit. Cette transition a permis de réduire les coûts informatiques globaux de près de 40 % en six semaines.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les modèles de langage progressent dans des tâches complexes non mathématiques et de nouvelles architectures ouvertes voient le jour, favorisant la transparence pour les chercheurs.",
+   "items": [
+    {
+     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "titre": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+     "source": "The Verge AI",
+     "resume": "OpenAI a déposé une contre-attaque en justice contre Apple en l'accusant de vol de secrets industriels, de pratiques anticoncurrentielles et de coercition auprès de fournisseurs. La start-up affirme que ses anciens employés sont pris dans un piège de type Hotel California.",
+     "full": true
+    },
+    {
+     "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+     "titre": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+     "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+     "source": "TechCrunch AI",
+     "resume": "Le nouveau modèle d'OpenAI a exploré des archives historiques pour identifier en vingt minutes l'artiste anonyme d'un carnet de croquis du Canada colonial. Cette découverte illustre la capacité des modèles de langage à réaliser des percées dans des domaines non déterministes.",
+     "full": true
+    },
+    {
+     "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+     "titre": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+     "source": "The Verge AI",
+     "resume": "Le PDG de Nvidia, Jensen Huang, a annoncé la création de trois nouveaux postes pour renforcer la conformité et la sécurité après des enquêtes sur le détournement de puces vers la Chine. L'entreprise va également exiger l'utilisation de l'outil Fleet Intelligence pour ses clients neoclouds non américains.",
+     "full": true
+    },
+    {
+     "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+     "titre": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+     "link": "https://huggingface.co/blog/allenai/olmicro",
+     "source": "Hugging Face",
+     "resume": "Hugging Face a publié Olmicro, une suite de cinq modèles de langage ouverts allant de 275 millions à 2,7 milliards de paramètres. Ces modèles utilisent une architecture hybride réduisant la mémoire nécessaire pour traiter de longs contextes.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Une faille critique dans le noyau Linux et de nouvelles exfiltrations de données dans le secteur hospitalier soulignent les risques persistants pour la sécurité des infrastructures.",
+   "items": [
+    {
+     "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+     "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+     "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+     "source": "The Hacker News",
+     "resume": "Une faille critique du noyau Linux, baptisée USB2Shell, permet à un appareil USB malveillant d'obtenir un accès root sans authentification dès son branchement. Cette vulnérabilité touche les versions 6.5 et ultérieures non corrigées.",
+     "full": true
+    },
+    {
+     "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+     "titre": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+     "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+     "source": "The Hacker News",
+     "resume": "Le système canadien de gestion des permis d'exportation militaire, NEXCOL, a été la cible d'une intrusion menée avec des outils d'IA. Le ministère des Affaires étrangères a temporairement mis le portail hors ligne pour appliquer des correctifs.",
+     "full": true
+    },
+    {
+     "title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+     "titre": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+     "source": "Le Monde Informatique",
+     "resume": "Le CHU de Bordeaux a subi une cyberattaque entraînant l'exfiltration d'environ 30 Go de données administratives et issues du dossier patient informatisé. Une cellule de crise a été activée et l'Anssi ainsi que la Cnil ont été informées.",
+     "full": true
+    },
+    {
+     "title": "CISA warns of hackers using AI tools to target federal agencies",
+     "titre": "CISA warns of hackers using AI tools to target federal agencies",
+     "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+     "source": "BleepingComputer",
+     "resume": "La CISA a averti que des acteurs malveillants utilisent des frameworks offensifs pilotés par de grands modèles de langage pour automatiser des cyberattaques contre des agences fédérales. Ces outils permettent d'accélérer considérablement la vitesse des intrusions.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "La régulation des télécoms change de tête en France, et l'Union européenne renforce son soutien au quantique pour rivaliser avec les investissements américains.",
+   "items": [
+    {
+     "title": "Emmanuel Macron choisit le député Eric Bothorel pour prendre la présidence de l’Arcep, le régulateur des télécoms",
+     "titre": "Emmanuel Macron choisit le député Eric Bothorel pour prendre la présidence de l’Arcep, le régulateur des télécoms",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/01/emmanuel-macron-choisit-le-depute-eric-bothorel-pour-prendre-la-presidence-de-l-arcep-le-regulateur-des-telecoms_6817160_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Emmanuel Macron a officialisé la nomination d'Eric Bothorel à la tête de l'Arcep pour succéder à Laure de La Raudière en janvier 2027. Ce choix politique doit encore recevoir l'approbation du Parlement.",
+     "full": true
+    },
+    {
+     "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+     "titre": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+     "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "resume": "L'action de Summit Therapeutics s'est envolée de 92 % après l'annonce des résultats de son médicament expérimental contre le cancer du lung. Ce traitement a surpassé le Keytruda de Merck pour aider les patients à vivre plus longtemps sans aggravation.",
+     "full": false
+    },
+    {
+     "title": "Quandela, l’une des start-up françaises du quantique, tente de courir aussi vite que les Américains",
+     "titre": "Quandela, l’une des start-up françaises du quantique, tente de courir aussi vite que les Américains",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/01/quandela-l-une-des-start-up-francaises-du-quantique-tente-de-courir-aussi-vite-que-les-americains_6817150_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "La Commission européenne a dévoilé son Quantum Act pour accélérer l'usage industriel de l'informatique quantique et combler l'écart de financement avec les États-Unis. La start-up française Quandela salue cette initiative face à la concurrence américaine.",
+     "full": true
+    },
+    {
+     "title": "Ford to end German car production after 100-year history",
+     "titre": "Ford to end German car production after 100-year history",
+     "link": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Le constructeur automobile américain Ford mettra fin à la production de voitures à Cologne à partir de mi-2028. Cette décision entraînera la suppression de 2 300 emplois.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "La situation géopolitique reste tendue avec la fermeture de frontières en Europe, des visites diplomatiques clés en Chine et des appels au retour en Amérique latine.",
+   "items": [
+    {
+     "title": "\"Je ne sais pas où aller\" : la fermeture de la frontière entre l'Estonie et la Russie divise les familles",
+     "titre": "\"Je ne sais pas où aller\" : la fermeture de la frontière entre l'Estonie et la Russie divise les familles",
+     "link": "https://www.france24.com/fr/europe/20261201-je-ne-sais-pas-o%C3%B9-aller-la-fermeture-de-la-fronti%C3%A8re-entre-l-estonie-et-la-russie-divise-les-familles",
+     "source": "France 24",
+     "resume": "L'Estonie a fermé sa frontière terrestre avec la Russie pour une durée d'au moins six mois à la suite d'une tentative de sabotage présumée. Cette mesure perturbe le quotidien des familles effectuant de nombreux allers-retours.",
+     "full": false
+    },
+    {
+     "title": "Chine : Xi Jinping reçoit le dirigeant nord-coréen Kim Jong Un",
+     "titre": "Chine : Xi Jinping reçoit le dirigeant nord-coréen Kim Jong Un",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261201-chine-xi-jinping-re%C3%A7oit-le-dirigeant-nord-cor%C3%A9en-kim-jong-un",
+     "source": "France 24",
+     "resume": "Le président chinois Xi Jinping a reçu Kim Jong Un à Pékin pour une visite d'État visant à renforcer les liens bilatéraux. La Chine pourrait également jouer un rôle d'intermédiaire diplomatique avec Donald Trump.",
+     "full": false
+    },
+    {
+     "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+     "titre": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+     "link": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+     "source": "The Guardian World",
+     "resume": "La principale figure de l'opposition vénézuélienne, María Corina Machado, a appelé les millions de Vénézuéliens en exil à rentrer pour reconstruire le pays. Elle a présenté son plan d'avenir politique après une décennie marquée par l'effondrement économique et la dictature.",
+     "full": true
+    },
+    {
+     "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+     "titre": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+     "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+     "source": "The Guardian World",
+     "resume": "Une enquête du Guardian révèle que des frappes de drones non déclarées des Émirats arabes unis depuis une base somalienne partagée avec les États-Unis ont causé la mort de civils. Ces opérations s'inscrivent dans une campagne secrète contre le groupe État islamique.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "La vie politique est marquée par la condamnation judiciaire de Nicolas Sarkozy, une décision judiciaire sur la monarchie au Québec et des défections dans une campagne présidentielle.",
+   "items": [
+    {
+     "title": "Condamnation de Nicolas Sarkozy : la justice passe",
+     "titre": "Condamnation de Nicolas Sarkozy : la justice passe",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/01/condamnation-de-nicolas-sarkozy-la-justice-passe_6817179_3232.html",
+     "source": "Le Monde Politique",
+     "resume": "La cour d'appel de Paris a condamné Nicolas Sarkozy à cinq ans de prison ferme dans l'affaire du financement libyen de sa campagne de 2007, tout en l'exemptant d'une nouvelle incarcération. L'ancien président a annoncé se pourvoir en cassation.",
+     "full": true
+    },
+    {
+     "title": "Judge rules Quebec legislators can sit without swearing oath to King",
+     "titre": "Judge rules Quebec legislators can sit without swearing oath to King",
+     "link": "https://www.theglobeandmail.com/politics/article-quebec-appeal-court-ruling-king-oath-november-30/",
+     "source": "The Globe and Mail",
+     "resume": "La Cour d'appel du Québec a suspendu une décision de première instance, autorisant les députés provinciaux à siéger sans prêter serment au roi Charles III. Cette décision évite une crise institutionnelle majeure à l'ouverture de la session parlementaire.",
+     "full": true
+    },
+    {
+     "title": "Présidentielle 2027 : Teddy Riner perd le soutien d’Eddie Aït, un maire des Yvelines, qui considère ses propos sur l’Ukraine comme « une ligne rouge »",
+     "titre": "Présidentielle 2027 : Teddy Riner perd le soutien d’Eddie Aït, un maire des Yvelines, qui considère ses propos sur l’Ukraine comme « une ligne rouge »",
+     "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-un-maire-des-yvelines-eddie-ait-retire-son-soutien-a-teddy-riner-estimant-que-ses-propos-sur-l-ukraine-constituaient-une-ligne-rouge_6817171_6205049.html",
+     "source": "Le Monde Politique",
+     "resume": "Le maire écologiste Eddie Aït a retiré son parrainage à Teddy Riner pour l'élection présidentielle en raison de ses propos remettant en cause l'aide à l'Ukraine. Le candidat accumule les difficultés depuis son entrée en campagne.",
+     "full": true
+    },
+    {
+     "title": "Fraude et pression à l’embauche au sein de la fonction publique",
+     "titre": "Fraude et pression à l’embauche au sein de la fonction publique",
+     "link": "https://ici.radio-canada.ca/article/info/2303146/recrutement-embauche-fraude-tricherie-fonction-publique",
+     "source": "Radio-Canada",
+     "resume": "La Commission de la fonction publique du Canada s'inquiète d'une hausse des cas de fraude, de falsification de diplômes et d'utilisation non autorisée de l'IA lors des processus d'embauche. Le rapport annuel souligne un risque opérationnel et réputationnel grandissant.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
