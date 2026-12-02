@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Disparition de Warren Buffett",
+   "resume": "Warren Buffett, l'emblématique investisseur à la tête de Berkshire Hathaway, est décédé à l'âge de 96 ans. Surnommé l'Oracle d'Omaha, il a bâti sa immense fortune sur une stratégie rigoureuse de sélection d'entreprises sous-évaluées à long terme. Sa disparition marque la fin d'une ère pour le capitalisme mondial et pour des millions d'actionnaires qui suivaient ses préceptes.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1"
+    },
+    {
+     "source": "BFM Business",
+     "link": "https://www.bfmtv.com/economie/replay-emissions/les-experts/video-warren-buffer-est-decede_VN-202612020431.html"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss"
+    },
+    {
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "titre": "La tourmente autour de Jensen Huang et Nvidia",
+   "resume": "Le PDG de Nvidia, Jensen Huang, fait face à une intense pression politique et médiatique suite à des révélations sur sa vie privée et ses liens avec une ancienne dirigeante soupçonnée d'espionnage. Après avoir brièvement démissionné, il a été réintégré à son poste mais a dû s'expliquer devant le Congrès américain à propos des contrôles à l'exportation de puces avancées vers la Chine. Ses auditions n'ont toutefois pas permis de dissiper tous les doutes des parlementaires.",
+   "sources": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html"
+    },
+    {
+     "source": "Next",
+     "link": "https://next.ink/271488/nvidia-jensen-huang-admet-de-graves-erreurs-mais-il-a-du-mal-a-convaincre/"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/world/jensen-huang-nvidia-congress-9.7442890?cmp=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Vague de cyberattaques mondiales assistées par IA",
+   "resume": "Plusieurs gouvernements, notamment au Canada et au Royaume-Uni, ont été contraints de suspendre des services en ligne à la suite de cyberattaques sophistiquées menées à l'aide de l'intelligence artificielle. Ces intrusions exploitent des vulnérabilités de manière automatisée et à grande échelle, touchant des portails sensibles comme les douanes ou la sécurité sociale. Les autorités et les experts soulignent la rapidité inédite de ces menaces.",
+   "sources": [
+    {
+     "source": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795?cmp=rss"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+    },
+    {
+     "source": "The Globe and Mail",
+     "link": "https://www.theglobeandmail.com/business/article-cyberattack-canada-ai-enabled-mark-carney-government-data-compromised/"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Fichier .pth",
+  "explication": "Un fichier .pth est un fichier texte utilisé en Python pour ajouter de nouveaux chemins au répertoire de recherche des modules de la bibliothèque standard. Lors du démarrage de l'interpréteur Python, les instructions présentes dans ces fichiers sont lues et peuvent exécuter du code de manière arbitraire. Cette fonctionnalité native est parfois détournée par des attaquants lors d'attaques sur la chaîne d'approvisionnement logicielle pour exécuter du code malveillant dès le lancement d'un environnement.",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+  "source": "Le Monde Informatique"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Record historique pour la bande-annonce de Star Wars : Starfighter avec Ryan Gosling",
+  "texte": "La première bande-annonce du film Star Wars : Starfighter, porté par Ryan Gosling et réalisé par Shawn Levy, a cumulé 126 millions de vues en 24 heures. Ce score constitue un démarrage historique pour la franchise Lucasfilm. Le long-métrage doit sortir en salles en mai 2027.",
+  "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000235132.html",
+  "source": "AlloCiné"
+ },
+ "histoire": {
+  "annee": 1942,
+  "titre": "Première réaction nucléaire en chaîne",
+  "texte": "En 1942, les physiciens Enrico Fermi et Leó Szilárd réussissent à obtenir la première réaction nucléaire en chaîne contrôlée au sein de l'université de Chicago. Cette expérimentation pionnière s'inscrit dans le cadre du projet Manhattan, visant à doter les États-Unis de l'arme atomique pendant la Seconde Guerre mondiale.",
+  "link": "https://fr.wikipedia.org/wiki/Metallurgical_Laboratory",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Maroc",
+  "capitale": "Rabat",
+  "texte": "Le Maroc est un pays d'Afrique du Nord bordé à la fois par la mer Méditerranée et l'océan Atlantique. Premier importateur d'armes en Afrique, le royaume ambitionne de développer sa propre industrie militaire d'ici 2035 pour couvrir ses besoins et exporter massivement. Il s'associe pour cela avec des partenaires internationaux comme Israël, l'Inde et la Turquie.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Morocco_%28orthographic_projection%2C_WS_claimed%29.svg/langfr-330px-Morocco_%28orthographic_projection%2C_WS_claimed%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Maroc",
+  "link": "https://www.lemonde.fr/afrique/article/2026/12/02/le-maroc-veut-produire-du-materiel-militaire-a-grande-echelle-avec-l-appui-d-israel_6817523_3212.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "OVHcloud subit une panne majeure touchant ses serveurs et services web. Parallèlement, AWS lance son nouveau modèle d'IA Ergo et Isar Aerospace ambitionne de construire un lanceur super lourd.",
+   "items": [
+    {
+     "title": "Panne en cours chez OVHcloud : l’hébergeur français rencontre des perturbations majeures",
+     "titre": "Panne en cours chez OVHcloud : l’hébergeur français rencontre des perturbations majeures",
+     "link": "https://www.numerama.com/cyberguerre/2389937-panne-en-cours-chez-ovhcloud-lhebergeur-francais-rencontre-des-perturbations-majeures.html",
+     "source": "Numerama",
+     "resume": "Un incident majeur perturbe les services d'OVHcloud, affectant particulièrement le Bare Metal Cloud et le Web Cloud depuis la fin de la matinée. Cette panne touche les serveurs, les sites web et les messagerie de nombreux clients, entreprises et administrations.",
+     "full": true
+    },
+    {
+     "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+     "titre": "Fujifilm annonce le boîtier X-T6 doté d'un nouveau capteur à pixels blancs",
+     "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+     "source": "The Verge",
+     "resume": "Fujifilm lance le X-T6, un appareil photo équipé d'un capteur de 40,2 mégapixels intégrant des pixels blancs pour améliorer l'autofocus en basse lumière. Vendu à partir de 2 099,95 dollars, il intègre un processeur plus puissant et un système de cartographie de distance par IA.",
+     "full": true
+    },
+    {
+     "title": "AWS re:Invent : un premier modèle ouvert, du contrôle d’agents et une suite bureautique",
+     "titre": "AWS re:Invent : un premier modèle ouvert, du contrôle d’agents et une suite bureautique",
+     "link": "https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/",
+     "source": "Next",
+     "resume": "AWS a dévoilé Ergo, son tout premier modèle de langage à poids ouverts de 1 100 milliards de paramètres basé sur le mélange d'experts. Cette annonce majeure lors de la conférence re:Invent s'accompagne d'outils pour le contrôle d'agents et de nouvelles solutions cloud.",
+     "full": true
+    },
+    {
+     "title": "German company sets its sights on super heavy rocket after historic launch",
+     "titre": "Isar Aerospace dévoile son projet de lanceur super lourd Spectrum Super Heavy",
+     "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+     "source": "Ars Technica",
+     "resume": "La startup européenne Isar Aerospace développe le Spectrum Super Heavy, un lanceur capable de transporter 50 tonnes en orbite basse d'ici 2031. Ce projet ambitieux fait suite au premier vol orbital commercial réussi de l'entreprise en septembre.",
+     "full": true
+    },
+    {
+     "title": "« Même aux pires heures de la guerre froide, l’URSS était rigoureuse » : la Russie cesse de déclarer ses satellites militaires à l’ONU",
+     "titre": "La Russie cesse de déclarer ses satellites militaires à l’ONU",
+     "link": "https://www.numerama.com/tech/2389697-meme-aux-pires-heures-de-la-guerre-froide-lurss-etait-rigoureuse-la-russie-cesse-de-declarer-ses-satellites-militaires-a-lonu.html",
+     "source": "Numerama",
+     "resume": "La Russie a cessé d'inscrire ses satellites militaires au registre des Nations unies, une décision qualifiée de violation des traités internationaux par les experts. Cette rupture intervient sur fond de soupçons occidentaux concernant un projet de placement d'arme nucléaire en orbite.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les réseaux informatiques doivent évoluer pour intégrer les charges de travail probabilistes de l'IA. De leur côté, Anthropic et OpenAI freinent la diffusion de leurs modèles avancés pour des raisons de sécurité, tandis que Character.AI suscite la polémique en voulant vendre ses données.",
+   "items": [
+    {
+     "title": "Building the next cognitive network",
+     "titre": "Construire le prochain réseau cognitif",
+     "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+     "source": "MIT Technology Review",
+     "resume": "Face à la montée des charges de travail probabilistes et de l'IA agentique, les réseaux informatiques traditionnels doivent évoluer vers des écosystèmes actifs et cognitifs. Cette transformation nécessite de repenser les infrastructures pour soutenir le calcul distribué et l'interaction entre systèmes multi-agents.",
+     "full": true
+    },
+    {
+     "title": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+     "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+     "link": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+     "source": "ActuIA",
+     "resume": "Anthropic et OpenAI limitent volontairement les capacités de recherche et de développement de leurs modèles pour des raisons de sécurité, retardant de nouvelles versions. Ces restrictions impactent directement les utilisateurs en bloquant certains tests d'intrusion et travaux de biologie.",
+     "full": true
+    },
+    {
+     "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+     "titre": "Google prévoit de transformer profondément son moteur de recherche en agent de connaissance personnel",
+     "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+     "source": "The Verge AI",
+     "resume": "Google ambitionne de faire de son moteur de recherche un agent personnel capable d'agir au nom de l'utilisateur en connaissant ses centres d'intérêt. Cette feuille de route vise à combiner l'intelligence artificielle et la recherche pour anticiper les besoins.",
+     "full": true
+    },
+    {
+     "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+     "titre": "Character.AI en faillite s'apprête à vendre les données de ses utilisateurs",
+     "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "source": "TechCrunch AI",
+     "resume": "La startup de chatbots Character.AI met aux enchères les données de 21 millions de comptes, incluant des conversations sensibles de mineurs, pour 10 millions de dollars. Cette vente suscite l'opposition de nombreux procureurs généraux face aux risques pour la vie privée.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Des paquets malveillants ont été découverts sur le registre Python pour le framework d'agents de Microsoft, tandis qu'un nouveau malware Android baptisé TZRat cible les appareils mobiles. Les attaques automatisées par IA se multiplient à l'international.",
+   "items": [
+    {
+     "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+     "titre": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+     "source": "Le Monde Informatique",
+     "resume": "Deux versions compromises du framework Microsoft Agent Framework ont été diffusées sur PyPI pour dérober des identifiants cloud et CI/CD. Microsoft recommande de reconstruire les environnements touchés et de renouveler les secrets exposés.",
+     "full": true
+    },
+    {
+     "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+     "titre": "Microsoft détaille une attaque assistée par IA contre un fournisseur d'accès à internet",
+     "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+     "source": "The Hacker News",
+     "resume": "Microsoft a révélé une intrusion rapide menée à l'aide d'une plateforme de test de sécurité par IA, qui a compromis des serveurs en treize minutes. L'attaque a exploité une application PHP pour collecter des données et adapter dynamiquement la stratégie.",
+     "full": true
+    },
+    {
+     "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+     "titre": "Une faille dans Docker Sandboxes expose les clés API des agents IA",
+     "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+     "source": "BleepingComputer",
+     "resume": "Une vulnérabilité dans Docker Sandboxes permettait de détourner des clés API d'agents IA vers des serveurs malveillants via des mises à jour de kits tiers. Un correctif a été déployé dans la version 0.55.0 pour bloquer cette injection non sécurisée de justificatifs.",
+     "full": true
+    },
+    {
+     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+     "titre": "Le nouveau malware Android TZRat pirate silencieusement les téléphones et diffuse l'écran des victimes",
+     "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+     "source": "The Hacker News",
+     "resume": "Un nouveau malware nommé TZRat cible les appareils Android en exploitant les services d'accessibilité pour prendre le contrôle à distance. Il peut enregistrer les frappes, diffuser l'écran et utiliser le protocole ADB pour contourner la sécurité.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "La raffinerie nigériane Dangote fait une entrée en Bourse remarquée avec un versement immédiat de dividendes. En parallèle, un sondage montre que les jeunes générations privilégient les paris sportifs aux investissements traditionnels.",
+   "items": [
+    {
+     "title": "Warren Buffett, America’s legendary investor, dies at 96",
+     "titre": "Warren Buffett, America’s legendary investor, dies at 96",
+     "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
+     "full": false
+    },
+    {
+     "title": "La raffinerie nigériane de Dangote entre en Bourse, les actionnaires reçoivent 1,5 milliard de dollars de dividendes dès le premier jour",
+     "titre": "La raffinerie nigériane de Dangote entre en Bourse, les actionnaires reçoivent 1,5 milliard de dollars de dividendes dès le premier jour",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/02/la-raffinerie-nigeriane-de-dangote-entre-en-bourse-les-actionnaires-recoivent-1-5-milliard-de-dollars-de-dividendes-des-le-premier-jour_6817530_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Le titre de la mégaraffinerie de Lagos a grimpé de 24 % au premier jour de sa cotation, mardi, au Nigéria. Environ 4 millions de souscripteurs se sont manifestés dans 123 pays.",
+     "full": true
+    },
+    {
+     "title": "Electricité : les scénarios de RTE prévoient un boom de la consommation et confortent la relance du nucléaire",
+     "titre": "Electricité : les scénarios de RTE prévoient un boom de la consommation et confortent la relance du nucléaire",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Le gestionnaire du réseau national de transport d’électricité a élaboré cinq scénarios de production à l’horizon 2050 dont trois impliquent d’ambitieux programmes de construction de réacteurs EPR2.",
+     "full": true
+    },
+    {
+     "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+     "titre": "La génération Z plus encline à parier sur le sport qu'à investir, selon un sondage",
+     "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+     "source": "CNBC Finance",
+     "resume": "Un sondage révèle que 44 % des jeunes de la génération Z ont parié sur le sport au cours de l'année écoulée, contre 29 % ayant investi. Cette tendance est alimentée par la simplicité des applications mobiles et la recherche de rendements rapides.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "L'Estonie ferme sa frontière avec la Russie sur fond de tensions géopolitiques croissantes. En Espagne, la gauche radicale subit un net recul électoral.",
+   "items": [
+    {
+     "title": "Estonie : le retour du \"rideau de fer\" ?",
+     "titre": "Estonie : le retour du \"rideau de fer\" ?",
+     "link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261202-estonie-le-retour-du-rideau-de-fer",
+     "source": "France 24",
+     "resume": "Le 1er décembre, l'Estonie, qui partage plus de 300 kilomètres de bordure avec la Russie, a décidé de fermer sa frontière avec son voisin pour une durée d'au moins six mois. Tallinn accuse les renseignements militaires…",
+     "full": false
+    },
+    {
+     "title": "Le Maroc veut produire du matériel militaire à grande échelle avec l’appui d’Israël",
+     "titre": "Le Maroc veut produire du matériel militaire à grande échelle avec l’appui d’Israël",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/02/le-maroc-veut-produire-du-materiel-militaire-a-grande-echelle-avec-l-appui-d-israel_6817523_3212.html",
+     "source": "Le Monde International",
+     "resume": "Le Maroc ambitionne de développer sa propre industrie de défense pour couvrir 40 % de ses besoins militaires et créer 50 000 emplois d'ici 2035. Ce plan s'appuie sur des partenariats internationaux avec des entreprises de pays comme Israël, l'Inde et la Turquie.",
+     "full": true
+    },
+    {
+     "title": "Israël : Gadi Eisenkot affirme pouvoir former un gouvernement, la droite manifeste",
+     "titre": "Israël : Gadi Eisenkot affirme pouvoir former un gouvernement, la droite manifeste",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261202-isra%C3%ABl-eisenkot-se-dit-en-passe-de-pr%C3%A9senter-un-gouvernement-apr%C3%A8s-avoir-ralli%C3%A9-son-bloc",
+     "source": "France 24",
+     "resume": "En Israël, le centriste Gadi Eisenkot, rival du Premier ministre sortant Benjamin Netanyahu, affirme être en passe de former un gouvernement après avoir conclu des accords de coalition avec les partis de son camp. Mais…",
+     "full": false
+    },
+    {
+     "title": "En Espagne, la gauche radicale s’effondre au profit des formations régionalistes",
+     "titre": "En Espagne, la gauche radicale s’effondre au profit des formations régionalistes",
+     "link": "https://www.lemonde.fr/international/article/2026/12/02/en-espagne-la-gauche-radicale-s-effondre-au-profit-des-formations-regionalistes_6817509_3210.html",
+     "source": "Le Monde International",
+     "resume": "Au lendemain d'un scrutin remporté par la droite et l'extrême droite, la coalition de gauche radicale Frente Amplio a fustigé la stratégie électorale des socialistes. Cette débâcle met en lumière les tensions au sein de la gauche espagnole.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, Sébastien Lecornu envisage toutes les options, y compris le 49.3, pour faire adopter le budget 2027. Au Canada, les conservateurs de Pierre Poilievre jouent leur avenir lors d'une élection partielle décisive en Ontario.",
+   "items": [
+    {
+     "title": "Poilievre's Conservatives face an uphill battle in crucial Brantford byelection",
+     "titre": "Les conservateurs de Pierre Poilievre sous pression avant une élection partielle cruciale en Ontario",
+     "link": "https://www.cbc.ca/news/politics/poilievre-conservative-party-brantford-byelection-9.7443895?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Le chef conservateur Pierre Poilievre s'implique personnellement dans la campagne d'une élection partielle à Brantford, un bastion traditionnellement acquis à son parti. Une défaite dans cette circonscription pourrait fragiliser sa direction et déclencher des divisions internes.",
+     "full": true
+    },
+    {
+     "title": "PMA : l’autorisation du diagnostic préimplantatoire des aneuploïdies, un test génétique sur les embryons, en débat à l’Assemblée nationale",
+     "titre": "PMA : l’autorisation du diagnostic préimplantatoire des aneuploïdies en débat à l’Assemblée nationale",
+     "link": "https://www.lemonde.fr/societe/article/2026/12/02/pma-l-autorisation-du-diagnostic-preimplantatoire-des-aneuploidies-un-test-genetique-sur-les-embryons-en-debat-a-l-assemblee-nationale_6817528_3224.html",
+     "source": "Le Monde Politique",
+     "resume": "L'Assemblée nationale examine une proposition de loi transpartisane visant à autoriser le diagnostic préimplantatoire des aneuploïdies (DPI-A) lors des parcours de PMA. Cette technique permet de vérifier le nombre de chromosomes d'un embryon avant son implantation.",
+     "full": true
+    },
+    {
+     "title": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
+     "titre": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
+     "link": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-n-exclut-pas-le-recours-au-49-3-ou-aux-ordonnances_8310834.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Le Premier ministre français Sébastien Lecornu a indiqué qu'il se préparait à tous les scénarios, y compris l'utilisation de l'article 49.3 ou des ordonnances, pour faire adopter le budget 2027. Cette annonce intervient alors que l'exécutif tente de négocier des compromis pour éviter la censure.",
+     "full": true
+    },
+    {
+     "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+     "titre": "Un projet de règle américaine visant à exclure 6 millions de personnes du programme SNAP suscite un vif débat",
+     "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+     "source": "NPR Politics",
+     "resume": "Le département de l'Agriculture des États-Unis propose de restreindre l'admissibilité au programme d'aide alimentaire SNAP en supprimant certaines flexibilités accordées aux États. Cette modification pourrait priver des millions de personnes de prestations, relançant le débat sur l'aide sociale.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
