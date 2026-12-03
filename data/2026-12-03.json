@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Alerte cryptographique liée à l'IA : accélération post-quantique",
+   "resume": "La NSA, la CISA et huit géants de la tech appellent à accélérer la migration vers les standards post-quantiques du NIST après des percées mathématiques d'IA. Sans menace immédiate, la collecte de données pour un déchiffrement futur impose d'agir. Les algorithmes touchés et les auteurs des découvertes restent secrets. Tandis qu'Anthropic évoque une attaque quantique purement théorique, des cryptographes soupçonnent plutôt une faille classique affectant certaines courbes elliptiques de 256 bits.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    },
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"
+    },
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
+    {
+     "source": "The Record",
+     "link": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    }
+   ]
+  },
+  {
+   "titre": "Nvidia sous le feu du Congrès sur la Chine et le cas Alice Huang",
+   "resume": "Réintégré fin novembre, Jensen Huang témoigne au Sénat après de tendues auditions à la Chambre avec le juriste de Nvidia, Tim Teter. Les élus enquêtent sur le détournement de puces vers la Chine via Megaspeed et la liaison de Huang avec Alice Huang, soupçonnée d'espionnage. Alors que le PDG invoque des oublis, Teter l'a contredit sur une demande d'emploi. L'accès éventuel à ses appareils reste incertain, mais les élus critiquent la naïveté du groupe.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+    },
+    {
+     "source": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
+    },
+    {
+     "source": "NPR Politics",
+     "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+    }
+   ]
+  },
+  {
+   "titre": "Décès de Warren Buffett, légende de l'investissement",
+   "resume": "Warren Buffett, bâtisseur de Berkshire Hathaway (1 200 milliards de dollars de valorisation), est décédé mardi à 96 ans. Il avait cédé la direction à Greg Abel fin 2025 et la présidence à son fils Howard en 2026. Estimée entre 160 et 163 milliards de dollars selon les médias, sa fortune restante revient à quatre fondations familiales devant distribuer 8 milliards annuels. Ses dons passés oscillent, selon les bilans, entre 60 et 66 milliards de dollars.",
+   "sources": [
+    {
+     "source": "CNBC Finance",
+     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss"
+    },
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "eBPF (extended Berkeley Packet Filter)",
+  "explication": "eBPF est une technologie du noyau Linux permettant d'exécuter des programmes isolés dans l'espace noyau sans modifier son code ni charger de modules classiques. Ces programmes passent par un vérificateur garantissant leur sûreté, puis s'attachent à des points du système pour observer ou filtrer son comportement. Ce mécanisme combine hautes performances et maîtrise des risques de plantage. On l'évoque aujourd'hui car l'anti-triche de Fortnite sur Linux s'appuie sur eBPF via les crochets de sécurité BPF LSM.",
+  "link": "https://next.ink/271838/fortnite-debarque-officiellement-sur-linux/",
+  "source": "Next"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Premiers avis contrastés pour « Dune: Part Three »",
+  "texte": "Présenté en avant-première à Los Angeles le 2 décembre avant sa sortie américaine le 18 décembre, « Dune: Part Three » clôt la trilogie de science-fiction de Denis Villeneuve. Inspiré du roman « Dune: Messiah », le film séduit quasi unanimement par ses images IMAX spectaculaires. Toutefois, le saut temporel de vingt ans et une moralité plus sombre divisent les critiques, alors que le réalisateur s'attaquera ensuite au prochain James Bond.",
+  "link": "https://www.indiewire.com/news/general-news/dune-part-three-first-reactions-1235232557/",
+  "source": "IndieWire"
+ },
+ "histoire": {
+  "annee": 1971,
+  "titre": "Début de la troisième guerre indo-pakistanaise",
+  "texte": "En décembre 1971 éclate la troisième guerre indo-pakistanaise, conséquence directe de la guerre de libération du Bangladesh au Pakistan oriental. Ce conflit marque un troisième affrontement entre les deux États issus de la partition de l'Inde, après ceux de 1947-1948 et de 1965 au sujet du Cachemire. Il a abouti à une transformation majeure de la région avec l'indépendance du Pakistan oriental sous le nom de Bangladesh.",
+  "link": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_guerre_indo-pakistanaise",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Pakistan",
+  "capitale": "Islamabad",
+  "texte": "Situé en Asie du Sud entre l'Iran, l'Afghanistan, la Chine, l'Inde et la mer d'Oman, le Pakistan est une république islamique née en 1947 et dotée de l'arme nucléaire. L'agriculture, la sylviculture et la pêche emploient 35 % de sa main-d'œuvre et génèrent près d'un quart de son économie. Le pays fait l'actualité après un rapport de Human Rights Watch révélant que nombre d'ouvriers agricoles travaillent sans contrat écrit et restent exclus des lois du travail.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/PAK_orthographic.svg/langfr-330px-PAK_orthographic.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Pakistan",
+  "link": "https://www.aljazeera.com/news/2026/12/3/where-do-you-go-pakistans-farm-workers-hold-economy-up-without-rights?traffic_source=rss",
+  "source": "Al Jazeera"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Entre espace, jeu vidéo et hygiène numérique, l'infrastructure reste au cœur des enjeux techniques. Amazon confie à Blue Origin 120 vols pour sa constellation, tandis qu'Epic porte Fortnite sur Linux avec un anti-triche restrictif et que Xerox remplace des codes QR piégés par un domaine expiré.",
+   "items": [
+    {
+     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+     "titre": "Anthropic, OpenAI et d'autres appellent à une mise à niveau urgente vers un chiffrement avancé",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "source": "The Verge",
+     "resume": "Huit géants américains de la tech soutiennent l'appel de la NSA et de la CISA à adopter les standards post-quantiques du NIST, après des percées mathématiques d'IA. Sans menace immédiate généralisée, les organisations doivent toutefois accélérer la mise à niveau de leurs systèmes.",
+     "full": true
+    },
+    {
+     "title": "Amazon just broke its own record for the largest launch contract in history",
+     "titre": "Amazon vient de battre son propre record du plus gros contrat de lancement de l'histoire",
+     "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+     "source": "Ars Technica",
+     "resume": "Amazon a commandé à Blue Origin 120 lancements de fusées New Glenn dès 2029 pour déployer plus de 5 000 satellites Amazon Leo de deuxième génération. Ce méga-contrat fait de Blue Origin son principal fournisseur devant United Launch Alliance après l'échec d'une fusée Vulcan.",
+     "full": true
+    },
+    {
+     "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+     "titre": "Le directeur juridique de Nvidia vient de mettre Jensen Huang encore plus en difficulté",
+     "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+     "source": "The Verge",
+     "resume": "Auditionné neuf heures par le Congrès, le directeur juridique Tim Teter a contredit certains oublis du PDG Jensen Huang sur les ventes à Megaspeed. Ses aveux, dont une demande d'emploi d'Alice Huang, alimentent les doutes sur la rigueur de Nvidia face à la sécurité nationale.",
+     "full": true
+    },
+    {
+     "title": "Fortnite débarque officiellement sur Linux",
+     "titre": "Fortnite débarque officiellement sur Linux",
+     "link": "https://next.ink/271838/fortnite-debarque-officiellement-sur-linux/",
+     "source": "Next",
+     "resume": "Epic Games permet depuis le 2 décembre de jouer à Fortnite sur Linux via la couche Proton de Steam grâce à l'anti-triche EAC v2. Ses exigences strictes, dont Secure Boot et TPM 2.0, excluent toutefois les appareils SteamOS de Valve et les tournois officiels.",
+     "full": true
+    },
+    {
+     "title": "Des codes QR sur des imprimantes Xerox redirigent vers un site porno",
+     "titre": "Des codes QR sur des imprimantes Xerox redirigent vers un site porno",
+     "link": "https://next.ink/271799/des-codes-qr-sur-des-imprimantes-xerox-redirigent-vers-un-site-porno/",
+     "source": "Next",
+     "resume": "Au Royaume-Uni, des codes QR de maintenance collés sur des imprimantes Xerox mènent à un site pornographique chinois après le rachat d'un domaine expiré d'Arena Group. Xerox dément toute intrusion informatique et lance le remplacement de ces étiquettes chez ses clients.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "L'IA s'intègre davantage aux usages quotidiens et sensibles tout en ravivant le débat sur son contrôle. Google accélère Gemini 4 Live, OpenAI abaisse le prix de ses agents Dots et AWS déploie Claude sur site, tandis que Bernie Sanders réclame au Sénat un moratoire sur l'IA avancée.",
+   "items": [
+    {
+     "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+     "titre": "Google affirme que son nouveau modèle vocal Gemini 4 est plus rapide — et peut parler avant vous",
+     "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "source": "The Verge AI",
+     "resume": "Google lance Gemini 4 Live, un modèle vocal trois fois plus rapide doté d'une option vidéo proactive pour analyser un flux caméra en temps réel. Prévue avant le lancement de ses lunettes connectées le 10 décembre, cette mise à jour réduit aussi le délai de traduction.",
+     "full": true
+    },
+    {
+     "title": "OpenAI just dropped the cost of Dots by $80 a month",
+     "titre": "OpenAI vient de réduire le coût de Dots de 80 dollars par mois",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "source": "The Verge AI",
+     "resume": "OpenAI étend ses agents personnels Dots aux abonnés ChatGPT Plus à 20 dollars mensuels, contre 100 dollars auparavant via l'offre Pro, et les déploie en Europe. L'application mobile est repensée et intégrera bientôt un suivi d'activité ainsi que des adresses e-mail dédiées.",
+     "full": true
+    },
+    {
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "titre": "AWS rend Anthropic Claude disponible sur site pour la première fois",
+     "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "source": "TechCrunch AI",
+     "resume": "AWS et Anthropic permettent désormais de déployer Claude dans les centres de données des entreprises via AI Factories et Bedrock. Grâce à la puce Nitro v7 isolant les traitements, ni Amazon ni Anthropic n'accèdent aux données sensibles des clients très régulés.",
+     "full": true
+    },
+    {
+     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+     "titre": "Bernie Sanders déclare l'IA « urgence nationale » et appelle le Congrès à « prévenir une catastrophe pour l'humanité »",
+     "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+     "source": "TechCrunch AI",
+     "resume": "Le sénateur Bernie Sanders a qualifié l'IA d'urgence nationale et annoncé une initiative législative pour suspendre l'IA avancée et interdire la superintelligence. Il s'appuie sur les alertes de pionniers du secteur et les rejets locaux de centres de données pour encadrer son essor.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Au-delà de l'alerte cryptographique fédérale, la sécurité des pipelines de développement exige une vigilance immédiate. JetBrains a corrigé une faille critique dans TeamCity On-Premises permettant de détourner des agents de build sans authentification pour voler des secrets et altérer des artefacts.",
+   "items": [
+    {
+     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+     "titre": "La NSA appelle à une migration post-quantique immédiate après des découvertes cryptographiques non divulguées liées à l'IA",
+     "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+     "source": "The Hacker News",
+     "resume": "La NSA somme les opérateurs de systèmes sensibles d'accélérer leur transition vers la cryptographie post-quantique après des découvertes privées d'entreprises d'IA. Bien que l'impact pratique reste nul aujourd'hui selon des experts, il faut protéger dès maintenant les données interceptables pour un déchiffrement futur.",
+     "full": true
+    },
+    {
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "titre": "Une faille critique dans JetBrains TeamCity permet à des attaquants de détourner des agents de build sans authentification",
+     "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+     "source": "The Hacker News",
+     "resume": "JetBrains a corrigé une faille critique (CVE-2026-136858, score CVSS 9,1) permettant à un attaquant non authentifié de prendre le contrôle d'agents de build TeamCity On-Premises. Les administrateurs doivent mettre à jour ou appliquer le correctif pour éviter le vol de secrets et l'altération d'artefacts.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "L'industrie automobile et le financement des retraites cristallisent les tensions économiques. Ford rappelle 800 000 SUV après des fuites mortelles de monoxyde de carbone et Stellantis négocie le partage d'une usine allemande avec des constructeurs chinois, pendant que France Assureurs pousse pour généraliser la retraite par capitalisation aux salariés.",
+   "items": [
+    {
+     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+     "titre": "Warren Buffett, le milliardaire sage de l'investissement, meurt à l'âge de 96 ans",
+     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+     "source": "CNBC Finance",
+     "resume": "L'investisseur américain et philanthrope Warren Buffett est décédé mardi à 96 ans, laissant une fortune d'environ 160 milliards de dollars promise presque entièrement à des fondations. Sous sa direction, Berkshire Hathaway a atteint 1 200 milliards de dollars de valorisation, désormais dirigée par Greg Abel.",
+     "full": true
+    },
+    {
+     "title": "Ford recalls 800,000 SUVs after deaths linked to leaking exhaust part",
+     "titre": "Ford rappelle 800 000 SUV après des décès liés à une pièce d'échappement défectueuse",
+     "link": "https://www.cbc.ca/news/world/ford-recall-bronco-sport-escape-suv-exhaust-leak-deaths-9.7445531?cmp=rss",
+     "source": "CBC Business",
+     "resume": "Ford rappelle près de 800 000 Bronco Sport et Escape dans le monde en raison de fissures d'échappement libérant du monoxyde de carbone, potentiellement liées à deux décès. Cet incident alourdit le bilan du constructeur, responsable de 44 % des rappels automobiles cette année.",
+     "full": true
+    },
+    {
+     "title": "La retraite par capitalisation obligatoire pour tous les salariés: les assureurs poussent pour prélever une partie des salaires et de l'intéressement",
+     "titre": "La retraite par capitalisation obligatoire pour tous les salariés: les assureurs poussent pour prélever une partie des salaires et de l'intéressement",
+     "link": "https://www.bfmtv.com/economie/patrimoine/retraite/la-retraite-par-capitalisation-obligatoire-pour-tous-les-salaries-les-assureurs-poussent-pour-prelever-une-partie-des-salaires-et-de-l-interessement_AD-202612030416.html",
+     "source": "BFM Business",
+     "resume": "France Assureurs propose d'étendre le plan d'épargne retraite d'entreprise aux 12 millions de salariés qui en sont privés, via des prélèvements sur salaires et intéressement. Cette offensive rejoint des propositions politiques de droite et d'extrême droite en faveur d'un pilier obligatoire par capitalisation.",
+     "full": true
+    },
+    {
+     "title": "Stellantis prêt à partager une usine allemande en difficulté avec un constructeur chinois",
+     "titre": "Stellantis prêt à partager une usine allemande en difficulté avec un constructeur chinois",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/03/stellantis-pret-a-partager-une-usine-allemande-en-difficulte-avec-un-constructeur-chinois_6817825_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Après la France et l'Espagne, Stellantis envisage d'ouvrir son usine Opel d'Eisenach, en Allemagne, à un constructeur chinois comme GAC, qui a déjà visité le site quatre fois. Ces partenariats visent à optimiser les capacités de production européennes et amortir les coûts fixes.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les tensions politiques et identitaires bousculent plusieurs équilibres institutionnels. Tandis que la Cour suprême valide la loi québécoise sur la laïcité et que la Norvège écarte le président du comité Nobel, les Émirats quittent le Quad sur le Soudan pour l'ONU et la Papouasie indonésienne s'embrase dans des violences meurtrières.",
+   "items": [
+    {
+     "title": "Loi québécoise sur la laïcité de l’Etat : « Le Québec s’est inspiré du modèle français »",
+     "titre": "Loi québécoise sur la laïcité de l’Etat : « Le Québec s’est inspiré du modèle français »",
+     "link": "https://www.lemonde.fr/international/article/2026/12/03/loi-quebecoise-sur-la-laicite-de-l-etat-le-quebec-s-est-inspire-du-modele-francais_6817857_3210.html",
+     "source": "Le Monde International",
+     "resume": "La Cour suprême du Canada a validé le 27 novembre la quasi-totalité de la loi 21 québécoise interdisant les signes religieux aux agents publics en position d'autorité. Cette décision clôt un long bras de fer judiciaire tout en ravivant les tensions politiques canadiennes.",
+     "full": true
+    },
+    {
+     "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+     "titre": "Les Émirats arabes unis quittent une alliance sur le Soudan dans l'espoir que le Royaume-Uni lève son veto sur leur candidate à l'ONU",
+     "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+     "source": "The Guardian World",
+     "resume": "Les Émirats arabes unis se retirent du Quad sur le Soudan en promettant une action purement humanitaire, afin d'apaiser Londres qui bloque la candidature de Lana Nusseibeh à la tête de l'ONU. Des diplomates doutent toutefois d'un réel désengagement émirati sur le terrain.",
+     "full": true
+    },
+    {
+     "title": "Norway ousts Nobel Peace Prize chair in rare move",
+     "titre": "La Norvège évince le président du comité Nobel de la paix, une décision rare",
+     "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Le Parti travailliste norvégien remplace Jørgen Watne Frydnes à la tête du comité Nobel de la paix par Sturla Johan Stålsett dès 2027, une éviction inédite en 125 ans. Ce choix alimente les craintes d'ingérence politique face aux critiques américaines et chinoises.",
+     "full": true
+    },
+    {
+     "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+     "titre": "Au moins 17 morts en Papouasie indonésienne dans des violences liées aux manifestations pour l'anniversaire de l'indépendance",
+     "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+     "source": "The Guardian World",
+     "resume": "Des violences autour de l'anniversaire de la déclaration d'indépendance de 1961 ont fait au moins 17 morts et des dizaines de blessés en Papouasie indonésienne. Des séparatistes revendiquent des représailles contre des migrants indonésiens après la mort d'étudiants papous et d'autres affrontements.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Entre France et Canada, les dirigeants cherchent à réorienter l'action publique et les alliances. À Paris, Karim Bouamrane rallie Raphaël Glucksmann pour 2027, pendant qu'au Canada, Ottawa est pressé d'encadrer les paris en ligne, que le projet C-39 divise et que Québec promet de réformer la bureaucratie.",
+   "items": [
+    {
+     "title": "Discours d’ouverture du premier ministre | Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
+     "titre": "Discours d’ouverture du premier ministre | Un État « efficace » et centré sur « l’essentiel », promet St-Pierre Plamondon",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "En ouverture de la session parlementaire mercredi, le premier ministre Paul St-Pierre Plamondon a promis de réformer la bureaucratie et de soutenir les contribuables face à une économie en panne. Son discours vise à recentrer l'action publique sur l'essentiel.",
+     "full": false
+    },
+    {
+     "title": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
+     "titre": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
+     "link": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Karim Bouamrane renonce à sa candidature à la présidentielle de 2027 et rallie Raphaël Glucksmann, jugé mieux placé pour faire gagner la social-démocratie. Ce retrait, motivé par un faible décollage dans les sondages, renforce le rassemblement de la gauche non mélenchoniste.",
+     "full": true
+    },
+    {
+     "title": "Hajdu recalls stepson’s suicide in ‘deeply personal’ pitch to restrict online gambling",
+     "titre": "Hajdu évoque le suicide de son beau-fils dans un plaidoyer « profondément personnel » pour restreindre les jeux d'argent en ligne",
+     "link": "https://www.theglobeandmail.com/politics/article-hajdu-stepson-suicide-online-gambling/",
+     "source": "The Globe and Mail",
+     "resume": "La ministre canadienne Patty Hajdu soutient le projet de loi S-211 pour encadrer la publicité des paris en ligne, après le suicide de son beau-fils lié au trading d'options. Ce témoignage renforce la pression politique face à la croissance rapide de ces plateformes.",
+     "full": true
+    },
+    {
+     "title": "Carney government showing 'degree of arrogance' with lack of sunset clause in C-39: senator",
+     "titre": "Le gouvernement Carney fait preuve d'un « certain degré d'arrogance » en supprimant la clause de temporisation du projet de loi C-39, selon un sénateur",
+     "link": "https://www.cbc.ca/news/politics/liberals-c-39-vote-caucus-9.7445292?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Le sénateur Hassan Yussuff critique la suppression de la clause expirant en 2030 dans le projet de loi C-39 sur les grands projets et le Code du travail. Avant le vote final aux Communes, ce recul fragilise le soutien de certains députés libéraux.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
