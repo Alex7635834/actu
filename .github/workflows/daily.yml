@@ -43,7 +43,7 @@ jobs:
           if [ "$EVENT" = "workflow_dispatch" ] && [ "$SI_ABSENT" != "true" ]; then
             go=true; raison="lancement manuel"
           elif [ "$heure" -lt 0545 ]; then
-            go=false; raison="trop tôt (avant 05:50 à Toronto)"
+            go=false; raison="trop tôt (avant 05:45 à Toronto)"
           elif [ -f "data/$jour.json" ]; then
             go=false; raison="digest du $jour déjà publié"
           else
@@ -67,17 +67,33 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Générer le digest
+        id: build
         run: python build.py
         env:
+          PYTHONUNBUFFERED: "1"   # logs dans l'ordre réel (sinon print() n'apparaît qu'à la fin)
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ACTU_MODELS: ${{ vars.ACTU_MODELS }}   # variable de dépôt facultative : modèles séparés par des virgules
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # build.py met publie=false quand l'IA est indisponible tôt le matin : on s'arrête là,
+      # sans rien marquer comme publié, et le déclenchement suivant réessaie.
+      - if: steps.build.outputs.publie == 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.build.outputs.publie == 'true'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # deploy-pages cherche parfois l'artefact une fraction de seconde trop tôt et ne le trouve
+      # pas (« No artifacts named github-pages ») : on réessaie après une pause.
       - id: deploy
+        if: steps.build.outputs.publie == 'true'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Envoyer le mail
+        if: steps.build.outputs.publie == 'true'
         run: python sendmail.py
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
@@ -86,6 +102,7 @@ jobs:
       # En dernier : le fichier data/<jour>.json poussé ici est ce qui marque le digest comme
       # publié. Si le déploiement ou le mail a échoué, il n'est pas poussé et le cron suivant réessaie.
       - name: Enregistrer l'historique
+        if: steps.build.outputs.publie == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

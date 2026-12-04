@@ -34,6 +34,12 @@ SEEN_DAYS = 3           # un article déjà publié ces N derniers jours n'est p
 MODELS = (os.environ.get("ACTU_MODELS") or "gemini-4-hydrogen,gemini-3.8-flash,gemini-3.5-flash-lite").split(",")
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 UA = "Mozilla/5.0 (compatible; actu-digest/1.0)"
+AI_TIMEOUT = 180        # secondes d'attente max d'une réponse Gemini
+AI_ROUNDS = 3           # tours complets de MODELS quand tous les modèles sont saturés (503)…
+AI_ROUND_WAIT = 300     # …séparés par cette pause (secondes)
+# Sans IA, on ne publie pas avant cette heure (Toronto) : le déclenchement suivant réessaie.
+# Passé cette heure, on publie un digest dégradé (extraits RSS) plutôt que rien.
+NO_AI_DEADLINE_H = 11
 
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
@@ -130,7 +136,7 @@ def call_gemini(key: str, model: str, system: str, prompt: str, schema: dict) ->
     }).encode()
     req = urllib.request.Request(API_URL.format(model=model), data=body, headers={
         "x-goog-api-key": key, "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=300) as resp:
+    with urllib.request.urlopen(req, timeout=AI_TIMEOUT) as resp:
         data = json.loads(resp.read())
     parts = data["candidates"][0]["content"]["parts"]
     result = json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
@@ -143,22 +149,28 @@ def call_gemini(key: str, model: str, system: str, prompt: str, schema: dict) ->
 
 
 def ask_gemini(key: str, system: str, prompt: str, schema: dict) -> dict | None:
-    """Essaie chaque modèle de MODELS dans l'ordre, deux fois chacun. None si tout échoue."""
-    for model in MODELS:
-        for attempt in range(2):
-            try:
-                return call_gemini(key, model, system, prompt, schema)
-            except urllib.error.HTTPError as exc:
-                detail = exc.read().decode(errors="replace")[:300]
-                print(f"  ! IA ({model}) : HTTP {exc.code} {detail}", file=sys.stderr)
-                if exc.code in (401, 403):
-                    return None  # clé invalide : aucun modèle ne marchera
-                if exc.code != 429 and exc.code < 500:
-                    break        # requête refusée par ce modèle : on passe au suivant
-            except (urllib.error.URLError, TimeoutError, ValueError, KeyError, IndexError) as exc:
-                print(f"  ! IA ({model}) : {type(exc).__name__} {exc}", file=sys.stderr)
-            if attempt == 0:
-                time.sleep(30)
+    """Essaie chaque modèle de MODELS dans l'ordre, deux fois chacun. Si tous sont saturés,
+    recommence après une pause (jusqu'à AI_ROUNDS tours). None si tout échoue."""
+    for rnd in range(AI_ROUNDS):
+        if rnd:
+            print(f"  Tous les modèles ont échoué : nouvel essai dans {AI_ROUND_WAIT // 60} min",
+                  file=sys.stderr)
+            time.sleep(AI_ROUND_WAIT)
+        for model in MODELS:
+            for attempt in range(2):
+                try:
+                    return call_gemini(key, model, system, prompt, schema)
+                except urllib.error.HTTPError as exc:
+                    detail = exc.read().decode(errors="replace")[:300]
+                    print(f"  ! IA ({model}) : HTTP {exc.code} {detail}", file=sys.stderr)
+                    if exc.code in (401, 403):
+                        return None  # clé invalide : aucun modèle ne marchera
+                    if exc.code != 429 and exc.code < 500:
+                        break        # requête refusée par ce modèle : on passe au suivant
+                except (urllib.error.URLError, TimeoutError, ValueError, KeyError, IndexError) as exc:
+                    print(f"  ! IA ({model}) : {type(exc).__name__} {exc}", file=sys.stderr)
+                if attempt == 0:
+                    time.sleep(30)
     return None
 
 
@@ -725,6 +737,14 @@ def render_site() -> None:
 
 # ---------- main ----------
 
+def gh_output(name: str, value: str) -> None:
+    """Transmet une valeur aux étapes suivantes du workflow GitHub Actions (sans effet en local)."""
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a") as fh:
+            fh.write(f"{name}={value}\n")
+
+
 def main() -> None:
     config = tomllib.loads((ROOT / "sources.toml").read_text())
     categories = config["category"]
@@ -767,6 +787,13 @@ def main() -> None:
             print("Rédaction…")
             written = write(key, categories, sel, events, country,
                             recent(today, "concept", "terme"))
+    if key and not written and now.hour < NO_AI_DEADLINE_H:
+        # IA indisponible (souvent Gemini saturé vers 6 h) : on ne publie rien plutôt qu'un digest
+        # dégradé, pour que le prochain déclenchement réessaie.
+        print(f"IA indisponible avant {NO_AI_DEADLINE_H} h : rien n'est publié, "
+              "le prochain déclenchement réessaiera.")
+        gh_output("publie", "false")
+        return
     w = written or {"articles": {}, "une": {}, "bref": {}}
 
     def entry(item: dict) -> dict:
@@ -785,6 +812,7 @@ def main() -> None:
                            "items": [entry(i) for i in picks[c["id"]]]} for c in categories]}
     (DATA / f"{today}.json").write_text(json.dumps(day, ensure_ascii=False, indent=1))
     render_site()
+    gh_output("publie", "true")
     blocks = [b for b in ("concept", "art", "histoire", "pays") if day[b]]
     print(f"OK : {sum(len(c['items']) for c in day['categories'])} articles, "
           f"{len(day['une'])} sujets à la une, blocs : {', '.join(blocks) or 'aucun'} "
