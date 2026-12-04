@@ -1,252 +1,328 @@
 {
  "date": "2026-12-04",
- "generated_at": "05:50",
- "ai": false,
- "une": [],
- "concept": null,
- "art": null,
- "histoire": null,
- "pays": null,
+ "generated_at": "10:27",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Auditions musclées de Jensen Huang au Congrès américain",
+   "resume": "Le PDG de Nvidia, Jensen Huang, a comparu devant le Congrès américain pour s'expliquer sur la contrebande de puces IA vers la Chine et sur sa relation personnelle avec une ancienne dirigeante liée aux services de renseignement chinois. Les législateurs des deux bords ont sévèrement critiqué sa gestion et mis en doute sa crédibilité, certains sénateurs évoquant même de possibles poursuites judiciaires pour faux témoignage. Malgré ces tensions, la Maison-Blanche maintient pour l'instant son soutien tout en laissant planer le doute sur la suite.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+    },
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+     "source": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Vagues de cyberattaques massives contre les infrastructures de santé",
+   "resume": "Deux grands acteurs de la santé, le CHU de Bordeaux et le laboratoire AstraZeneca, ont fait l'objet de revendications de cyberattaques par de nouveaux groupes criminels. Des volumes massifs de données personnelles et médicales de millions de patients ont été exposés sur le dark Net. Ces incidents soulignent la vulnérabilité persistante du secteur de la santé, érigé en cible prioritaire pour la revente de données sensibles.",
+   "sources": [
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/04/le-chu-de-bordeaux-vise-par-une-cyberattaque-les-donnees-personnes-de-4-millions-de-patients-divulguees_6818243_4408996.html"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients"
+    }
+   ]
+  },
+  {
+   "titre": "Alerte générale sur les menaces de l'IA envers la cryptographie",
+   "resume": "La NSA et les géants de la tech ont conjointement exhorté les organisations à accélérer leur transition vers la cryptographie post-quantique. Cette mobilisation fait suite à des découvertes menées par des laboratoires d'IA qui menacent les systèmes cryptographiques actuels. En parallèle, la NSA aurait demandé à OpenAI et Anthropic de suspendre certaines de leurs recherches sur les mathématiques liées au chiffrement.",
+   "sources": [
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html"
+    },
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062?cmp=rss"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Modèle Mixture-of-Experts (MoE)",
+  "explication": "Un modèle de type Mixture-of-Experts est une architecture d'intelligence artificielle où le réseau de neurones est divisé en plusieurs sous-réseaux spécialisés appelés experts. Un routeur dynamique analyse chaque token d'entrée pour n'activer que les experts les plus pertinents pour cette tâche précise. Cette approche permet d'accroître considérablement la capacité totale du modèle tout en limitant le nombre de paramètres actifs par calcul, réduisant ainsi les coûts d'inférence.",
+  "link": "https://huggingface.co/blog/qwen4",
+  "source": "Hugging Face"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Sortie de la bande originale du film The Debut",
+  "texte": "A24 Music a publié un premier single extrait du film The Debut, une comédie dramatique réalisée par Jesse Eisenberg se déroulant dans le milieu du théâtre amateur. Les chansons originales du projet sont composées par le réalisateur et interprétées notamment par Julianne Moore et d'autres acteurs de la distribution.",
+  "link": "https://variety.com/2026/artisans/news/the-debut-song-jesse-eisenberg-julianne-moore-1236965697/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 1926,
+  "titre": "Inauguration du bâtiment du Bauhaus à Dessau",
+  "texte": "Le nouveau complexe architectural conçu par Walter Gropius a ouvert ses portes en 1926 pour abriter l'école d'art et de design du Bauhaus. Ce déménagement depuis Weimar a marqué un tournant dans l'affirmation du mouvement moderne en architecture et en design. Le bâtiment est aujourd'hui inscrit au patrimoine mondial de l'humanité.",
+  "link": "https://fr.wikipedia.org/wiki/B%C3%A2timent_du_Bauhaus",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Venezuela",
+  "capitale": "Caracas",
+  "texte": "Le Venezuela est une république fédérale située à l'extrême nord de l'Amérique du Sud, bordée par la mer des Caraïbes et frontalière de la Colombie, du Brésil et du Guyana. Le pays dispose de vastes ressources pétrolières qui pèsent lourdement dans son économie et ses relations diplomatiques. Il se trouve aujourd'hui au centre de l'actualité avec le retour d'exil de l'opposant Edmundo González après une période de grave crise politique.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Venezuela_Orthographic_Map.svg/langfr-330px-Venezuela_Orthographic_Map.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Venezuela",
+  "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+  "source": "The Guardian World"
+ },
  "categories": [
   {
    "id": "tech",
    "name": "Tech",
-   "bref": "",
+   "bref": "L'État détaille une enveloppe de 200 millions d'euros pour renforcer la cybersécurité via l'IA et la transition post-quantique, tandis que le protocole AT introduit des espaces de discussion privés sans chiffrement de bout en bout.",
    "items": [
     {
-     "title": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
-     "titre": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
-     "link": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+     "title": "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 millions de patients exposées",
+     "titre": "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 millions de patients exposées",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/04/le-chu-de-bordeaux-vise-par-une-cyberattaque-les-donnees-personnes-de-4-millions-de-patients-divulguees_6818243_4408996.html",
      "source": "Le Monde Pixels",
-     "resume": "Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une…",
-     "full": null
+     "resume": "Une cyberattaque contre le CHU de Bordeaux a conduit à la publication sur le dark Net de données de santé concernant près de 4 millions de patients. Cet incident survient alors que les hôpitaux français font face à une recrudescence d'intrusions informatiques.",
+     "full": true
     },
     {
-     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-     "titre": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-     "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-     "source": "TechCrunch",
-     "resume": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
-     "full": null
+     "title": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
+     "titre": "La planète finance bousculée par les cyberattaques dopées à l’IA",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "Les progrès fulgurants de l'intelligence artificielle menacent la confidentialité des données et la résistance des systèmes de chiffrement bancaires. Les régulateurs exhortent les institutions financières à accélérer leur transition vers la cryptographie post-quantique.",
+     "full": true
     },
     {
-     "title": "En Moldavie, l’ingérence russe passe aussi par les IPTV et les VPN",
-     "titre": "En Moldavie, l’ingérence russe passe aussi par les IPTV et les VPN",
-     "link": "https://next.ink/270680/en-moldavie-lingerence-russe-passe-aussi-par-les-iptv-et-les-vpn/",
+     "title": "☕️ Cybersécurité : sept mois après l’annonce, l’État précise la répartition des 200 millions",
+     "titre": "Cybersécurité : sept mois après l’annonce, l’État précise la répartition des 200 millions",
+     "link": "https://next.ink/brief-article/cybersecurite-sept-mois-apres-lannonce-letat-precise-la-repartition-des-200-millions/",
      "source": "Next",
-     "resume": "Au-delà des réseaux sociaux, l’ingérence russe peut passer par d’autres outils numériques. En Moldavie, les chercheurs Kevin Limonier et Maxime Audinet ont pu constater l’utilisation de boîtiers IPTV pour contourner le…",
-     "full": null
+     "resume": "Le gouvernement détaille enfin l'enveloppe de 200 millions d'euros de France 2030 pour la cybersécurité, répartie entre l'IA pour la cyberdéfense et la transition post-quantique. Ces fonds viseront notamment à développer des centres d'opérations automatisés et à sécuriser les réseaux télécoms.",
+     "full": true
     },
     {
-     "title": "Twitch’s new CEO says gaming prepared him to become an executive",
-     "titre": "Twitch’s new CEO says gaming prepared him to become an executive",
-     "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-     "source": "The Verge",
-     "resume": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down.…",
-     "full": null
+     "title": "Bluesky & co : le protocole AT a maintenant ses Spaces privés",
+     "titre": "Bluesky & co : le protocole AT a maintenant ses Spaces privés",
+     "link": "https://next.ink/272308/bluesky-co-le-protocole-at-a-maintenant-ses-spaces-prives/",
+     "source": "Next",
+     "resume": "Le protocole décentralisé atproto intègre en bêta des Spaces permettant de publier des contenus réservés à un cercle choisi. Ces espaces filtrent l'accès mais ne chiffrent pas les données stockées sur les serveurs personnels.",
+     "full": true
     },
     {
-     "title": "Google gives Googlebook OS some much-needed attention in big December update",
-     "titre": "Google gives Googlebook OS some much-needed attention in big December update",
-     "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+     "title": "An unprecedented El Niño is making a bad climate situation worse",
+     "titre": "Un phénomène El Niño sans précédent aggrave une situation climatique déjà difficile",
+     "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
      "source": "Ars Technica",
-     "resume": "Google is addressing several notable pain points in its new laptop OS.",
-     "full": null
+     "resume": "L'Organisation météorologique mondiale indique qu'un super El Niño persistera jusqu'en mai 2027, accentuant sécheresses et inondations mondiales. Cette situation pourrait aggraver l'insécurité alimentaire pour près de 50 millions de personnes supplémentaires.",
+     "full": true
     }
    ]
   },
   {
    "id": "ia",
    "name": "IA",
-   "bref": "",
+   "bref": "L'écosystème de l'intelligence artificielle progresse avec de nouvelles fonctionnalités d'API permettant d'ajuster les instructions en cours de session et le lancement de modèles multimodaux open source dotés de contextes étendus.",
    "items": [
     {
-     "title": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
-     "titre": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
-     "link": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
-     "source": "ActuIA",
-     "resume": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par…",
-     "full": null
-    },
-    {
-     "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-     "titre": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-     "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-     "source": "Ars Technica AI",
-     "resume": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-     "full": null
-    },
-    {
-     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-     "titre": "OpenAI slapped with a human rights complaint over its climate pollution",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-     "source": "The Verge AI",
-     "resume": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint…",
-     "full": null
+     "title": "Rethinking governance for AI at scale",
+     "titre": "Repenser la gouvernance de l'IA à grande échelle",
+     "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+     "source": "MIT Technology Review",
+     "resume": "Une étude menée auprès de 250 dirigeants montre que la gouvernance de l'IA doit être intégrée comme un socle structurel plutôt qu'ajoutée en surface. L'industrie financière sert de modèle pour réussir cette supervision approfondie face aux risques croissants.",
+     "full": true
     },
     {
      "title": "Introducing mid-conversation instructions in the Gemini API",
-     "titre": "Introducing mid-conversation instructions in the Gemini API",
+     "titre": "Introduction des instructions en cours de conversation dans l'API Gemini",
      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
      "source": "Google AI",
-     "resume": "Mid-conversation instruction and tool changes preview",
-     "full": null
+     "resume": "Les développeurs peuvent désormais mettre à jour les instructions système ou les outils en plein milieu d'une session via l'API Interactions. Cette méthode permet aux agents de s'adapter sans invalider le cache de l'invite ni augmenter les coûts.",
+     "full": true
+    },
+    {
+     "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+     "titre": "Création de tables et saisie de données dans Datasette",
+     "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+     "source": "Simon Willison",
+     "resume": "Une nouvelle vidéo montre comment créer des tables, insérer des données et configurer des relations dans Datasette. L'utilisation de la commande uvx permet de lancer directement l'outil sans installation préalable.",
+     "full": true
+    },
+    {
+     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "titre": "Bienvenue à Qwen 4 : une intelligence de pointe sur les appareils",
+     "link": "https://huggingface.co/blog/qwen4",
+     "source": "Hugging Face",
+     "resume": "L'équipe Qwen d'Alibaba lance Qwen4-35B-A3B, un modèle multimodal natif hybride combinant architecture Mixture-of-Experts et tables d'embedding par couche. Ce modèle intègre une fenêtre de contexte d'un million de tokens et bénéficie d'un support étendu dès son premier jour.",
+     "full": true
     }
    ]
   },
   {
    "id": "cyber",
    "name": "Cybersécurité",
-   "bref": "",
+   "bref": "Les autorités alertent sur la prolifération rapide d'outils de pentesting pilotés par IA tandis que les régions françaises se mobilisent pour préparer les entreprises aux obligations de la directive NIS 2.",
    "items": [
     {
-     "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-     "titre": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-     "source": "Le Monde Informatique",
-     "resume": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement…",
-     "full": null
-    },
-    {
-     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-     "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-     "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-     "source": "BleepingComputer",
-     "resume": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with…",
-     "full": null
-    },
-    {
-     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-     "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-     "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+     "titre": "Une faille critique vieille de 21 ans dans le noyau Linux permet de contourner les pare-feu",
+     "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
      "source": "The Hacker News",
-     "resume": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive…",
-     "full": null
+     "resume": "Une vulnérabilité de suivi des connexions Netfilter dans le noyau Linux permet à un attaquant distant de contourner les pare-feu à l'aide de paquets IPv6 fragmentés. Des correctifs sont en cours de déploiement pour corriger ce bogue présent depuis 2006.",
+     "full": true
     },
     {
-     "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-     "titre": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-     "link": "https://therecord.media/france-cyberattack-bred-breach",
-     "source": "The Record",
-     "resume": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
-     "full": null
+     "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+     "titre": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+     "source": "Le Monde Informatique",
+     "resume": "Bretagne Cyber Alliance lance une série de rendez-vous pour aider les 1.700 établissements concernés à se conformer à la directive NIS 2. Cette initiative vise à préparer les entreprises aux nouvelles obligations de notification d'incidents et de gestion des risques.",
+     "full": true
+    },
+    {
+     "title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+     "titre": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
+     "source": "Le Monde Informatique",
+     "resume": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données chez AstraZeneca, incluant des dossiers médicaux de patients et des recherches cliniques. Le laboratoire n'a pas confirmé l'incident, dont l'échéance de divulgation est fixée au 5 décembre.",
+     "full": true
+    },
+    {
+     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+     "titre": "ARTEX a été supprimé mais 7 596 nouvelles consoles sont tout de même apparues",
+     "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+     "source": "The Hacker News",
+     "resume": "Malgré la suppression du dépôt GitHub du framework de test d'intrusion ARTEX, des milliers de nouvelles consoles exposées ont été recensées. Cette prolifération illustre la propagation rapide des outils de piratage pilotés par IA et la nécessité de se concentrer sur les comportements plutôt que sur les indicateurs de compromission.",
+     "full": true
     }
    ]
   },
   {
    "id": "finance",
    "name": "Finance",
-   "bref": "",
+   "bref": "Les indicateurs économiques révèlent des tendances contrastées avec une contraction ponctuelle de l'emploi aux États-Unis et une reprise au Canada, alors que la transition énergétique progresse dans le secteur ferroviaire.",
    "items": [
     {
-     "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-     "titre": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-     "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "title": "US economy unexpectedly loses 6,000 jobs in November",
+     "titre": "L'économie américaine perd de manière inattendue 6 000 emplois en novembre",
+     "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
      "source": "Financial Times",
-     "resume": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-     "full": null
+     "resume": "Le rapport sur l'emploi américain indique une baisse inattendue de 6.000 postes pour le mois de novembre. Cette publication précède la prochaine réunion de la Réserve fédérale.",
+     "full": false
     },
     {
-     "title": "La croissance plus forte que prévu en Europe, aux États-Unis, en Chine, en Inde et dans le monde... mais pas en France: dans les prévisions de l'OCDE, l'Hexagone est l'exception",
-     "titre": "La croissance plus forte que prévu en Europe, aux États-Unis, en Chine, en Inde et dans le monde... mais pas en France: dans les prévisions de l'OCDE, l'Hexagone est l'exception",
-     "link": "https://www.bfmtv.com/economie/economie-social/france/la-croissance-plus-forte-que-prevue-en-europe-aux-etats-unis-en-chine-en-inde-et-dans-le-monde-mais-pas-en-france-dans-les-previons-de-l-ocde-l-hexagone-est-l-exception_AD-202612040425.html",
-     "source": "BFM Business",
-     "resume": "L'organisation ne table plus que sur une croissance française de 0,2% cette année, soit 0,2 point de moins que lors des dernières estimations. Au contraire, le PIB mondial progresserait de 3,2%, soit 0,3 point de plus…",
-     "full": null
-    },
-    {
-     "title": "Il avait détrôné Bill Gates il y a 11 ans: à 90 ans, le fondateur de Zara redevient l'homme le plus riche d'Europe",
-     "titre": "Il avait détrôné Bill Gates il y a 11 ans: à 90 ans, le fondateur de Zara redevient l'homme le plus riche d'Europe",
-     "link": "https://www.bfmtv.com/economie/patrimoine/il-avait-detrone-bill-gates-il-y-a-11-ans-a-90-ans-le-fondateur-de-zara-redevient-l-homme-le-plus-riche-d-europe_AV-202612040420.html",
-     "source": "BFM Business",
-     "resume": "La fortune d'Amancio Ortega dépasserait désormais celle de Bernard Arnault, d'après Bloomberg, spécialisé sur ces questions. Le fondateur de Zara émargerait désormais à environ 135 millions de dollars, faisant de lui…",
-     "full": null
-    },
-    {
-     "title": "Liquidation de NovAsco, ex-Ascometal : 466 licenciés réclament à leur ex-actionnaire entre 20 000 et 40 000 euros de préjudice",
-     "titre": "Liquidation de NovAsco, ex-Ascometal : 466 licenciés réclament à leur ex-actionnaire entre 20 000 et 40 000 euros de préjudice",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/04/liquidation-de-novasco-ex-ascometal-466-licencies-reclament-a-leur-ex-actionnaire-entre-20-000-et-40-000-euros-de-prejudice_6818207_3234.html",
+     "title": "Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense",
+     "titre": "Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/04/les-entreprises-de-l-arriere-profitent-de-la-montee-en-cadence-de-l-industrie-de-la-defense_6818258_3234.html",
      "source": "Le Monde Économie",
-     "resume": "Licenciés il y a un an, 466 salariés de l’entreprise assignent en justice le fonds britannique qui les a abandonnés pour promesses non tenues, dans une démarche collective inédite. Ils espèrent que le jugement fera…",
-     "full": null
+     "resume": "L'augmentation du budget militaire français profite aux PME et sous-traitants de la base industrielle et technologique de défense. Des distributeurs constatent ainsi une forte croissance de leur chiffre d'affaires auprès des grands donneurs d'ordres.",
+     "full": true
+    },
+    {
+     "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
+     "titre": "Le taux de chômage baisse à 6,4 % alors que l'économie canadienne crée 24 000 emplois en novembre",
+     "link": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
+     "source": "CBC Business",
+     "resume": "L'économie canadienne a renoué avec les créations d'emplois en novembre, réduisant le taux de chômage à 6,4 %. Cette embellie renforce les attentes d'une hausse des taux d'intérêt par la Banque du Canada.",
+     "full": true
+    },
+    {
+     "title": "CPKC doubles down on hydrogen locomotives with manufacturing growth in Alberta",
+     "titre": "CPKC mise doublement sur les locomotives à hydrogène avec un développement de la fabrication en Alberta",
+     "link": "https://www.cbc.ca/news/canada/calgary/bakx-cpkc-hydrogen-ballard-bilton-csx-alberta-9.7446999?cmp=rss",
+     "source": "CBC Business",
+     "resume": "La compagnie ferroviaire CPKC poursuit le déploiement de ses locomotives fonctionnant à l'hydrogène et prévoit d'étendre sa flotte dans l'Ouest canadien. Cette technologie permet de réduire nettement les coûts d'exploitation et les émissions polluantes par rapport au diesel.",
+     "full": true
     }
    ]
   },
   {
    "id": "monde",
    "name": "International",
-   "bref": "",
+   "bref": "L'opposant vénézuélien Edmundo González est rentré d'exil après l'intervention américaine, tandis que la France a restitué des restes humains autochtones et qu'un accident mortel a eu lieu dans un centre nucléaire russe.",
    "items": [
     {
-     "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-     "titre": "Five dead in serious incident at Russian nuclear centre, officials say",
+     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+     "titre": "L'opposant vénézuélien Edmundo González rentre d'exil après avoir échappé à la répression de Maduro",
+     "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+     "source": "The Guardian World",
+     "resume": "Edmundo González, vainqueur reconnu de l'élection présidentielle de 2024, est rentré au Venezuela après deux ans d'exil en Espagne. Son retour intervient dans un contexte de transition politique amorcé après l'intervention américaine.",
+     "full": true
+    },
+    {
+     "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+     "titre": "« Un chapitre sombre de notre histoire » : la France restitue les restes de six Autochtones exposés dans un « zoo humain »",
+     "link": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+     "source": "The Guardian World",
+     "resume": "La France a restitué à la Guyane les restes de six membres des tribus Kali'na et Arawak décédés lors d'une exposition au Jardin d'Acclimatation en 1892. Emmanuel Macron a qualifié cette restitution d'acte de vérité face à ce passé colonial.",
+     "full": true
+    },
+    {
+     "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+     "titre": "Cinq morts dans un accident d'explosifs dans un centre nucléaire russe, selon les autorités",
      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "resume": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
-     "full": null
-    },
-    {
-     "title": "Un cerveau des attaques chimiques de 2013 en Syrie placé en détention en France",
-     "titre": "Un cerveau des attaques chimiques de 2013 en Syrie placé en détention en France",
-     "link": "https://www.lemonde.fr/international/article/2026/12/04/un-cerveau-des-attaques-chimiques-de-2013-en-syrie-place-en-detention-en-france_6818218_3210.html",
-     "source": "Le Monde International",
-     "resume": "Le général syrien Bassam Al-Hassan a été mis en examen et placé en détention provisoire, jeudi. Il est le plus haut responsable jamais poursuivi pour les attaques à l’arme chimique du régime de l’ex-président Bachar…",
-     "full": null
-    },
-    {
-     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-     "titre": "Exiled opposition leader Edmundo González returns to Venezuela",
-     "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "resume": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-     "full": null
-    },
-    {
-     "title": "Ukraine : frappes russes dans le quartier des ambassades de Kiev",
-     "titre": "Ukraine : frappes russes dans le quartier des ambassades de Kiev",
-     "link": "https://www.france24.com/fr/vid%C3%A9o/20261204-ukraine-frappes-russes-dans-le-quartier-des-ambassades-de-kiev",
-     "source": "France 24",
-     "resume": "L'Allemagne a convoqué jeudi l'ambassadeur russe à Berlin et annoncé la fourniture \"rapide\" à l'Ukraine de missiles de défense aérienne issus de ses propres stocks, après l'attaque russe de drones à Kiev qui a endommagé…",
-     "full": null
+     "resume": "Cinq personnes ont péri dans une explosion survenue lors de travaux de maintenance dans un site de production de munitions conventionnelles du centre nucléaire de Sarov. Les autorités ont assuré qu'il n'y avait aucun risque pour l'environnement ni menace pour les matières fissiles.",
+     "full": true
     }
    ]
   },
   {
    "id": "politique",
    "name": "Politique",
-   "bref": "",
+   "bref": "La vie politique française est marquée par des débats tendus autour du projet de budget 2027, des hommages aux victimes de l'attentat de Trappes et des tensions lors de déplacements d'actualité en outre-mer.",
    "items": [
     {
-     "title": "Digital tax is ‘peanuts’ for Big Tech, EU competition chief says",
-     "titre": "Digital tax is ‘peanuts’ for Big Tech, EU competition chief says",
-     "link": "https://www.politico.eu/article/tech-tax-is-peanuts-for-big-tech-eu-competition-chief-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "source": "Politico Europe",
-     "resume": "\"Let’s not blink,\" Teresa Ribera says as EU prepares 3% tax on tech giants.",
-     "full": null
-    },
-    {
-     "title": "Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite",
-     "titre": "Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite",
-     "link": "https://www.lemonde.fr/politique/article/2026/12/04/statuettes-recues-en-cadeau-l-enquete-visant-dominique-de-villepin-classee-sans-suite_6818219_823448.html",
+     "title": "Une marche contre le racisme et en hommage à Pengo Bossio Wangi s’est déroulé à Paris, après la cérémonie pour les victimes de l’attentat de Trappes et de La Verrière",
+     "titre": "Une marche contre le racisme et en hommage à Pengo Bossio Wangi s'est déroulée à Paris",
+     "link": "https://www.lemonde.fr/societe/live/2026/12/04/en-direct-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-une-marche-contre-le-racisme-et-en-hommage-a-pengo-bossio-wangi-se-deroule-a-paris-apres-la-ceremonie-aux-invalides_6818195_3224.html",
      "source": "Le Monde Politique",
-     "resume": "Une enquête avait été ouverte en mai par le Parquet national financier des chefs de recel de détournement de fonds publics au préjudice d’un Etat étranger et de détournement de biens publics au préjudice de l’Etat…",
-     "full": null
+     "resume": "Un hommage national a été rendu aux Invalides aux victimes de l'attentat raciste de Trappes survenu en octobre. Cet hommage intervient alors que la classe politique reste divisée sur la participation de certains partis et la gestion des discriminations.",
+     "full": true
     },
     {
-     "title": "Canada on track to cut emissions about 25% by 2030, short of Paris target, Carney says",
-     "titre": "Canada on track to cut emissions about 25% by 2030, short of Paris target, Carney says",
-     "link": "https://www.theglobeandmail.com/politics/article-canada-climate-plan-emissions-short-of-paris-target-mark-carney/",
-     "source": "The Globe and Mail",
-     "resume": "Climate plan emphasizes investment, electrification and energy efficiency over emissions targets",
-     "full": null
-    },
-    {
-     "title": "Frédéric Chatillon et Axel Loustau présentés à la justice à Paris dans le cadre de l'affaire des frais de campagne du Rassemblement national",
-     "titre": "Frédéric Chatillon et Axel Loustau présentés à la justice à Paris dans le cadre de l'affaire des frais de campagne du Rassemblement national",
-     "link": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-presentes-a-la-justice-a-paris-dans-le-cadre-de-l-affaire-des-frais-de-campagne-du-rassemblement-national_8314059.html#xtor=RSS-3-%5Bpolitique%5D",
+     "title": "Jordan Bardella envisage de porter plainte après avoir été encerclé par des militants en Guadeloupe",
+     "titre": "Jordan Bardella envisage de porter plainte après avoir été encerclé par des militants en Guadeloupe",
+     "link": "https://www.franceinfo.fr/politique/jordan-bardella/ce-n-est-pas-un-parti-comme-les-autres-jordan-bardella-envisage-de-porter-plainte-apres-avoir-ete-encercle-par-des-militants-en-guadeloupe_8314533.html#xtor=RSS-3-%5Bpolitique%5D",
      "source": "Franceinfo Politique",
-     "resume": "Ces deux anciens proches de Marine Le Pen sont présentés vendredi au juge d'instruction à l'issue de leurs gardes à vue.",
-     "full": null
+     "resume": "En déplacement en Guadeloupe, le président du Rassemblement national a vu son convoi bloqué par des manifestants à Pointe-à-Pitre. Il dénonce un guet-apens imputé à La France insoumise et annonce son intention de déposer plainte.",
+     "full": true
+    },
+    {
+     "title": "Budget 2027 : David Amiel affirme qu’une loi spéciale serait « une catastrophe économique, sociale et financière »",
+     "titre": "Budget 2027 : David Amiel affirme qu’une loi spéciale serait « une catastrophe économique, sociale et financière »",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/04/budget-2027-david-amiel-affirme-qu-une-loi-speciale-serait-une-catastrophe-economique-sociale-et-financiere_6818246_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Le ministre des comptes publics met en garde contre l'adoption d'une loi spéciale pour le budget 2027 qui paralyserait des dizaines de milliards d'euros d'engagements. Il plaide pour un compromis parlementaire centré sur la jeunesse afin d'éviter une crise majeure.",
+     "full": true
+    },
+    {
+     "title": "Carney's key major projects bill passes House despite heavy criticism",
+     "titre": "Le projet de loi sur les grands projets de Carney adopté par la Chambre malgré de vives critiques",
+     "link": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Le gouvernement canadien a fait passer à la Chambre des communes un projet de loi visant à accélérer les approbations pour les grands projets industriels. Cette législation suscite de fortes critiques de la part des oppositions et des groupes environnementaux.",
+     "full": true
     }
    ]
   }
