@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "05:50",
+ "ai": false,
+ "une": [],
+ "concept": null,
+ "art": null,
+ "histoire": null,
+ "pays": null,
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "",
+   "items": [
+    {
+     "title": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+     "titre": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+     "link": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+     "source": "Le Monde Pixels",
+     "resume": "Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une…",
+     "full": null
+    },
+    {
+     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+     "titre": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+     "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+     "source": "TechCrunch",
+     "resume": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+     "full": null
+    },
+    {
+     "title": "En Moldavie, l’ingérence russe passe aussi par les IPTV et les VPN",
+     "titre": "En Moldavie, l’ingérence russe passe aussi par les IPTV et les VPN",
+     "link": "https://next.ink/270680/en-moldavie-lingerence-russe-passe-aussi-par-les-iptv-et-les-vpn/",
+     "source": "Next",
+     "resume": "Au-delà des réseaux sociaux, l’ingérence russe peut passer par d’autres outils numériques. En Moldavie, les chercheurs Kevin Limonier et Maxime Audinet ont pu constater l’utilisation de boîtiers IPTV pour contourner le…",
+     "full": null
+    },
+    {
+     "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+     "titre": "Twitch’s new CEO says gaming prepared him to become an executive",
+     "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+     "source": "The Verge",
+     "resume": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down.…",
+     "full": null
+    },
+    {
+     "title": "Google gives Googlebook OS some much-needed attention in big December update",
+     "titre": "Google gives Googlebook OS some much-needed attention in big December update",
+     "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+     "source": "Ars Technica",
+     "resume": "Google is addressing several notable pain points in its new laptop OS.",
+     "full": null
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "",
+   "items": [
+    {
+     "title": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+     "titre": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+     "link": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+     "source": "ActuIA",
+     "resume": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par…",
+     "full": null
+    },
+    {
+     "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+     "titre": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+     "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+     "source": "Ars Technica AI",
+     "resume": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+     "full": null
+    },
+    {
+     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+     "titre": "OpenAI slapped with a human rights complaint over its climate pollution",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+     "source": "The Verge AI",
+     "resume": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint…",
+     "full": null
+    },
+    {
+     "title": "Introducing mid-conversation instructions in the Gemini API",
+     "titre": "Introducing mid-conversation instructions in the Gemini API",
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "source": "Google AI",
+     "resume": "Mid-conversation instruction and tool changes preview",
+     "full": null
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "",
+   "items": [
+    {
+     "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+     "titre": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+     "source": "Le Monde Informatique",
+     "resume": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement…",
+     "full": null
+    },
+    {
+     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+     "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+     "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+     "source": "BleepingComputer",
+     "resume": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with…",
+     "full": null
+    },
+    {
+     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+     "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+     "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+     "source": "The Hacker News",
+     "resume": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive…",
+     "full": null
+    },
+    {
+     "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+     "titre": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+     "link": "https://therecord.media/france-cyberattack-bred-breach",
+     "source": "The Record",
+     "resume": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+     "full": null
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "",
+   "items": [
+    {
+     "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+     "titre": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+     "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+     "full": null
+    },
+    {
+     "title": "La croissance plus forte que prévu en Europe, aux États-Unis, en Chine, en Inde et dans le monde... mais pas en France: dans les prévisions de l'OCDE, l'Hexagone est l'exception",
+     "titre": "La croissance plus forte que prévu en Europe, aux États-Unis, en Chine, en Inde et dans le monde... mais pas en France: dans les prévisions de l'OCDE, l'Hexagone est l'exception",
+     "link": "https://www.bfmtv.com/economie/economie-social/france/la-croissance-plus-forte-que-prevue-en-europe-aux-etats-unis-en-chine-en-inde-et-dans-le-monde-mais-pas-en-france-dans-les-previons-de-l-ocde-l-hexagone-est-l-exception_AD-202612040425.html",
+     "source": "BFM Business",
+     "resume": "L'organisation ne table plus que sur une croissance française de 0,2% cette année, soit 0,2 point de moins que lors des dernières estimations. Au contraire, le PIB mondial progresserait de 3,2%, soit 0,3 point de plus…",
+     "full": null
+    },
+    {
+     "title": "Il avait détrôné Bill Gates il y a 11 ans: à 90 ans, le fondateur de Zara redevient l'homme le plus riche d'Europe",
+     "titre": "Il avait détrôné Bill Gates il y a 11 ans: à 90 ans, le fondateur de Zara redevient l'homme le plus riche d'Europe",
+     "link": "https://www.bfmtv.com/economie/patrimoine/il-avait-detrone-bill-gates-il-y-a-11-ans-a-90-ans-le-fondateur-de-zara-redevient-l-homme-le-plus-riche-d-europe_AV-202612040420.html",
+     "source": "BFM Business",
+     "resume": "La fortune d'Amancio Ortega dépasserait désormais celle de Bernard Arnault, d'après Bloomberg, spécialisé sur ces questions. Le fondateur de Zara émargerait désormais à environ 135 millions de dollars, faisant de lui…",
+     "full": null
+    },
+    {
+     "title": "Liquidation de NovAsco, ex-Ascometal : 466 licenciés réclament à leur ex-actionnaire entre 20 000 et 40 000 euros de préjudice",
+     "titre": "Liquidation de NovAsco, ex-Ascometal : 466 licenciés réclament à leur ex-actionnaire entre 20 000 et 40 000 euros de préjudice",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/04/liquidation-de-novasco-ex-ascometal-466-licencies-reclament-a-leur-ex-actionnaire-entre-20-000-et-40-000-euros-de-prejudice_6818207_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Licenciés il y a un an, 466 salariés de l’entreprise assignent en justice le fonds britannique qui les a abandonnés pour promesses non tenues, dans une démarche collective inédite. Ils espèrent que le jugement fera…",
+     "full": null
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "",
+   "items": [
+    {
+     "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+     "titre": "Five dead in serious incident at Russian nuclear centre, officials say",
+     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+     "full": null
+    },
+    {
+     "title": "Un cerveau des attaques chimiques de 2013 en Syrie placé en détention en France",
+     "titre": "Un cerveau des attaques chimiques de 2013 en Syrie placé en détention en France",
+     "link": "https://www.lemonde.fr/international/article/2026/12/04/un-cerveau-des-attaques-chimiques-de-2013-en-syrie-place-en-detention-en-france_6818218_3210.html",
+     "source": "Le Monde International",
+     "resume": "Le général syrien Bassam Al-Hassan a été mis en examen et placé en détention provisoire, jeudi. Il est le plus haut responsable jamais poursuivi pour les attaques à l’arme chimique du régime de l’ex-président Bachar…",
+     "full": null
+    },
+    {
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "titre": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+     "full": null
+    },
+    {
+     "title": "Ukraine : frappes russes dans le quartier des ambassades de Kiev",
+     "titre": "Ukraine : frappes russes dans le quartier des ambassades de Kiev",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261204-ukraine-frappes-russes-dans-le-quartier-des-ambassades-de-kiev",
+     "source": "France 24",
+     "resume": "L'Allemagne a convoqué jeudi l'ambassadeur russe à Berlin et annoncé la fourniture \"rapide\" à l'Ukraine de missiles de défense aérienne issus de ses propres stocks, après l'attaque russe de drones à Kiev qui a endommagé…",
+     "full": null
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "",
+   "items": [
+    {
+     "title": "Digital tax is ‘peanuts’ for Big Tech, EU competition chief says",
+     "titre": "Digital tax is ‘peanuts’ for Big Tech, EU competition chief says",
+     "link": "https://www.politico.eu/article/tech-tax-is-peanuts-for-big-tech-eu-competition-chief-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "\"Let’s not blink,\" Teresa Ribera says as EU prepares 3% tax on tech giants.",
+     "full": null
+    },
+    {
+     "title": "Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite",
+     "titre": "Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/04/statuettes-recues-en-cadeau-l-enquete-visant-dominique-de-villepin-classee-sans-suite_6818219_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Une enquête avait été ouverte en mai par le Parquet national financier des chefs de recel de détournement de fonds publics au préjudice d’un Etat étranger et de détournement de biens publics au préjudice de l’Etat…",
+     "full": null
+    },
+    {
+     "title": "Canada on track to cut emissions about 25% by 2030, short of Paris target, Carney says",
+     "titre": "Canada on track to cut emissions about 25% by 2030, short of Paris target, Carney says",
+     "link": "https://www.theglobeandmail.com/politics/article-canada-climate-plan-emissions-short-of-paris-target-mark-carney/",
+     "source": "The Globe and Mail",
+     "resume": "Climate plan emphasizes investment, electrification and energy efficiency over emissions targets",
+     "full": null
+    },
+    {
+     "title": "Frédéric Chatillon et Axel Loustau présentés à la justice à Paris dans le cadre de l'affaire des frais de campagne du Rassemblement national",
+     "titre": "Frédéric Chatillon et Axel Loustau présentés à la justice à Paris dans le cadre de l'affaire des frais de campagne du Rassemblement national",
+     "link": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-presentes-a-la-justice-a-paris-dans-le-cadre-de-l-affaire-des-frais-de-campagne-du-rassemblement-national_8314059.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Ces deux anciens proches de Marine Le Pen sont présentés vendredi au juge d'instruction à l'issue de leurs gardes à vue.",
+     "full": null
+    }
+   ]
+  }
+ ]
+}
