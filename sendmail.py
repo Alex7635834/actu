@@ -19,7 +19,10 @@ from pathlib import Path
 
 from build import DATA, date_fr, footnote
 
-ACCENT = "#b4451f"
+# Mêmes couleurs que le site (build.py) ; styles en ligne car les messageries ignorent <style>.
+ENCRE, GRIS, FILET, BLEU, ROUGE, ENCADRE = "#1a1c20", "#5e6268", "#d9dbde", "#1d4e89", "#b5121b", "#f2f4f7"
+SERIF = "'Source Serif 4',Georgia,'Times New Roman',serif"
+SANS = "'Archivo','Arial Narrow',Arial,Helvetica,sans-serif"
 
 
 def a(href: str, text: str, style: str) -> str:
@@ -27,51 +30,50 @@ def a(href: str, text: str, style: str) -> str:
 
 
 def render(day: dict, site_url: str) -> tuple[str, str]:
-    """Renvoie (html, texte brut). Styles en ligne : les messageries ignorent souvent <style>."""
-    label = f"font-size:12px;letter-spacing:1px;color:{ACCENT};font-weight:bold"
-    serif = "font-family:Georgia,serif;font-weight:bold"
-    h = [f'<div style="max-width:640px;margin:0 auto;font-family:Arial,Helvetica,sans-serif;'
-         f'color:#1c1b19;font-size:15px;line-height:1.5">'
-         f'<h1 style="{serif};font-size:26px;margin:0">Actu du jour</h1>'
-         f'<p style="color:#6b6862;margin:2px 0 18px">{date_fr(day["date"])}</p>']
+    """Renvoie (html, texte brut)."""
+    rubrique = f"font-family:{SANS};font-size:14px;font-weight:bold;color:{BLEU};margin:0 0 4px"
+    ref_style = f"color:{BLEU};text-decoration:none;font-weight:bold"
+    refs_box = f"font-family:{SANS};font-size:13px;color:{GRIS};margin-top:6px"
+    h = [f'<div style="max-width:640px;margin:0 auto;padding:0 12px;font-family:{SERIF};'
+         f'color:{ENCRE};font-size:16px;line-height:1.55;background:#ffffff">'
+         f'<div style="text-align:center;padding-top:8px">'
+         f'<div style="font-family:{SERIF};font-size:38px;font-weight:bold;line-height:1.05;'
+         f'letter-spacing:-0.5px">Actu du jour</div>'
+         f'<div style="border-top:3px solid {ROUGE};margin-top:12px;padding:8px 0 10px;'
+         f'font-family:{SANS};font-size:14px;color:{GRIS}">{date_fr(day["date"]).capitalize()}</div>'
+         f'</div><div style="border-top:1px solid {ENCRE};margin-bottom:18px"></div>']
     t = [f"ACTU DU JOUR - {date_fr(day['date'])}", ""]
     if day.get("une"):
-        h.append(f'<div style="{label}">À LA UNE</div>')
+        h.append(f'<div style="font-family:{SANS};font-size:15px;font-weight:bold;color:{ROUGE};'
+                 f'margin-bottom:8px">À la une</div>')
         t += ["À LA UNE", ""]
-        for topic in day["une"]:
-            refs = " · ".join(a(s["link"], s["source"], f"color:{ACCENT};text-decoration:none")
-                              for s in topic["sources"])
-            h.append(f'<div style="border:1px solid #e4e1da;border-radius:8px;padding:12px 16px;'
-                     f'margin:8px 0"><div style="{serif};font-size:18px;line-height:1.3">'
-                     f'{esc(topic["titre"])}</div><div style="margin-top:5px">'
-                     f'{esc(topic["resume"])}</div><div style="font-size:13px;color:#6b6862;'
-                     f'margin-top:6px">Sources : {refs}</div></div>')
+        for n, topic in enumerate(day["une"]):
+            refs = ", ".join(a(s["link"], s["source"], ref_style) for s in topic["sources"])
+            size, sep = ("28px", "") if n == 0 else ("20px", f"border-top:1px solid {FILET};padding-top:14px;")
+            h.append(f'<div style="{sep}padding-bottom:16px"><div style="font-size:{size};'
+                     f'font-weight:bold;line-height:1.15">{esc(topic["titre"])}</div>'
+                     f'<div style="margin-top:6px">{esc(topic["resume"])}</div>'
+                     f'<div style="{refs_box}">Sources : {refs}</div></div>')
             t += [topic["titre"], topic["resume"]] + [s["link"] for s in topic["sources"]] + [""]
+        h.append(f'<div style="border-top:1px solid {ENCRE}"></div>')
     if day.get("essentiel"):  # ancien format
-        h.append(f'<div style="border-left:4px solid {ACCENT};background:#f7f6f3;padding:12px 16px">'
-                 f'<div style="{label}">L\'ESSENTIEL</div><ul style="margin:6px 0 0;padding-left:18px">'
+        h.append(f'<div style="background:{ENCADRE};padding:14px 16px;margin-top:16px">'
+                 f'<div style="{rubrique}">L\'essentiel</div><ul style="margin:6px 0 0;padding-left:18px">'
                  + "".join(f'<li style="margin:5px 0">{esc(s)}</li>' for s in day["essentiel"])
                  + "</ul></div>")
         t += ["L'ESSENTIEL"] + [f"- {s}" for s in day["essentiel"]] + [""]
-    concept = day.get("concept")
-    if concept:
-        ref = (f'<div style="font-size:13px;color:#6b6862;margin-top:6px">Vu dans : '
-               + a(concept["link"], concept["source"], f"color:{ACCENT};text-decoration:none")
-               + "</div>") if concept.get("link") else ""
-        h.append(f'<div style="border-left:4px solid {ACCENT};background:#f7f6f3;padding:12px 16px;'
-                 f'margin-top:16px"><div style="{label}">CONCEPT DU JOUR</div>'
-                 f'<div style="{serif};font-size:17px;margin:4px 0">{esc(concept["terme"])}</div>'
-                 f'<div>{esc(concept["explication"])}</div>{ref}</div>')
-        t += ["CONCEPT DU JOUR : " + concept["terme"], concept["explication"], ""]
-    def side(heading: str, title: str, text: str, refs: str) -> None:
-        h.append(f'<div style="border-left:4px solid {ACCENT};background:#f7f6f3;padding:12px 16px;'
-                 f'margin-top:16px"><div style="{label}">{esc(heading.upper())}</div>'
-                 f'<div style="{serif};font-size:17px;margin:4px 0">{esc(title)}</div>'
-                 f'<div>{esc(text)}</div><div style="font-size:13px;color:#6b6862;margin-top:6px">'
-                 f'{refs}</div></div>')
+
+    def side(heading: str, title: str, text: str, refs: str, extra: str = "") -> None:
+        h.append(f'<div style="background:{ENCADRE};padding:14px 16px;margin-top:18px;font-size:15px">'
+                 f'<div style="{rubrique}">{esc(heading)}</div>{extra}'
+                 f'<div style="font-size:18px;font-weight:bold;line-height:1.25;margin:2px 0 6px">'
+                 f'{esc(title)}</div><div>{esc(text)}</div><div style="{refs_box}">{refs}</div></div>')
         t.extend([f"{heading.upper()} : {title}", text, ""])
 
-    ref_style = f"color:{ACCENT};text-decoration:none"
+    concept = day.get("concept")
+    if concept:
+        ref = ("Vu dans " + a(concept["link"], concept["source"], ref_style)) if concept.get("link") else ""
+        side("Concept du jour", concept["terme"], concept["explication"], ref)
     art = day.get("art")
     if art:
         side(art["rubrique"], art["titre"], art["texte"],
@@ -79,34 +81,37 @@ def render(day: dict, site_url: str) -> tuple[str, str]:
     for cat in day["categories"]:
         if not cat["items"]:
             continue
-        h.append(f'<h2 style="{serif};font-size:20px;margin:28px 0 0;'
-                 f'padding-bottom:5px;border-bottom:2px solid #1c1b19">{esc(cat["name"])}</h2>')
+        h.append(f'<div style="border-top:3px solid {ENCRE};margin-top:30px;padding-top:6px;'
+                 f'font-family:{SANS};font-size:22px;font-weight:bold">{esc(cat["name"])}</div>')
         t += [cat["name"].upper(), ""]
         if cat.get("bref"):
-            h.append(f'<div style="background:#f7f6f3;border-radius:6px;padding:10px 14px;'
-                     f'margin-top:10px">{esc(cat["bref"])}</div>')
+            h.append(f'<div style="font-style:italic;font-size:17px;margin:8px 0 2px">{esc(cat["bref"])}</div>')
             t += [cat["bref"], ""]
-        for item in cat["items"]:
+        for n, item in enumerate(cat["items"]):
             titre = item.get("titre") or item["title"]
-            partial = " · d'après l'extrait" if item.get("full") is False else ""
-            h.append(f'<div style="padding:12px 0;border-bottom:1px solid #e4e1da">'
-                     f'<div style="font-size:11px;color:#6b6862;letter-spacing:.5px">'
-                     f'{esc(item["source"].upper())}{partial}</div>'
-                     + a(item["link"], titre, "color:#1c1b19;font-weight:bold;font-size:16px;"
+            partial = ", <i>d'après l'extrait</i>" if item.get("full") is False else ""
+            border = "" if n == len(cat["items"]) - 1 else f"border-bottom:1px solid {FILET};"
+            h.append(f'<div style="padding:12px 0;{border}">'
+                     f'<div style="font-family:{SANS};font-size:12px;font-weight:bold;color:{GRIS}">'
+                     f'{esc(item["source"])}{partial}</div>'
+                     + a(item["link"], titre, f"color:{ENCRE};font-weight:bold;font-size:"
+                                              f"{'19px' if n == 0 else '17px'};line-height:1.25;"
                                               "text-decoration:none")
-                     + f'<div style="margin-top:4px;color:#3a3936">{esc(item["resume"])}</div></div>')
+                     + f'<div style="margin-top:4px">{esc(item["resume"])}</div></div>')
             t += [f"{titre} ({item['source']})", item["resume"], item["link"], ""]
     hist, pays = day.get("histoire"), day.get("pays")
     if hist:
-        side(f"Ce jour-là · {hist['annee']}", hist["titre"], hist["texte"],
-             "Source : " + a(hist["link"], hist["source"], ref_style))
+        side("Ce jour-là", hist["titre"], hist["texte"],
+             "Source : " + a(hist["link"], hist["source"], ref_style),
+             f'<div style="font-size:30px;font-weight:300;line-height:1">{esc(str(hist["annee"]))}</div>')
     if pays:
         side("Le pays du jour", f"{pays['nom']} (capitale : {pays['capitale']})", pays["texte"],
-             a(pays["wiki"], "Wikipédia", ref_style) + " · Actualité : "
+             a(pays["wiki"], "Wikipédia", ref_style) + ", actualité : "
              + a(pays["link"], pays["source"], ref_style))
     note = footnote(day)
-    more = (" · " + a(site_url, "Voir sur le site", f"color:{ACCENT}")) if site_url else ""
-    h.append(f'<p style="color:#6b6862;font-size:12px;margin-top:24px">{esc(note)}{more}</p></div>')
+    more = (" " + a(site_url, "Voir sur le site", ref_style)) if site_url else ""
+    h.append(f'<p style="border-top:1px solid {ENCRE};margin-top:28px;padding-top:12px;'
+             f'font-family:{SANS};color:{GRIS};font-size:12px">{esc(note)}{more}</p></div>')
     t.append(note)
     return "".join(h), "\n".join(t)
 

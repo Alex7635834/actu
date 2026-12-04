@@ -556,61 +556,132 @@ def write(key, categories, sel, events, country, already):
 
 # ---------- rendu ----------
 
+FONTS = ROOT / "fonts"  # polices hébergées avec le site (licence SIL OFL)
+
 CSS = """
-:root{--bg:#f7f6f3;--card:#fff;--fg:#1c1b19;--muted:#6b6862;--line:#e4e1da;--accent:#b4451f}
-@media(prefers-color-scheme:dark){:root{--bg:#141413;--card:#1e1d1b;--fg:#ecebe7;--muted:#9b978f;--line:#2e2c29;--accent:#e8825c}}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:56px}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-header,footer,.wrap{max-width:720px;margin:0 auto;padding:0 16px}
-header{padding-top:28px}
-h1{font:700 1.9rem/1.15 Georgia,"Times New Roman",serif;margin:0}
-.date{color:var(--muted);margin:4px 0 0}
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
-nav div{max-width:720px;margin:0 auto;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none;font-size:.85rem;background:var(--card)}
-.label{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
-/* Téléphone : une seule colonne, les blocs s'intercalent dans le flux grâce à « order ». */
-.wrap{display:flex;flex-direction:column}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{
+  --papier:#fff;--encre:#1a1c20;--gris:#5e6268;--filet:#d9dbde;--bleu:#1d4e89;--rouge:#b5121b;--encadre:#f2f4f7;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Archivo","Arial Narrow",Arial,sans-serif;
+}
+@media(prefers-color-scheme:dark){:root{
+  --papier:#16181c;--encre:#e6e4df;--gris:#9ba0a8;--filet:#2e3238;--bleu:#93b6e6;--rouge:#e0565e;--encadre:#1e2126;
+}}
+*{box-sizing:border-box}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--encre);font:400 1.0625rem/1.6 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--bleu);outline-offset:2px;border-radius:1px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--encre);color:var(--papier);padding:8px 14px;font:600 .95rem var(--sans);z-index:9}
+.skip:focus{left:8px}
+
+/* Manchette */
+.manchette{max-width:1240px;margin:0 auto;padding:28px 20px 0;text-align:center}
+.manchette h1{margin:0;font:800 clamp(2.5rem,7vw,4.5rem)/1 var(--serif);font-variation-settings:"opsz" 60;letter-spacing:-.025em}
+.manchette h1 a{text-decoration:none}
+.manchette .date{margin:0;padding:10px 0 12px;border-top:3px solid var(--rouge);margin-top:16px;font:500 1rem/1.3 var(--sans);font-stretch:85%;color:var(--gris)}
+.manchette .date::first-letter{text-transform:uppercase}
+.manchette .date a{color:var(--bleu);font-weight:600;text-decoration:none}
+
+/* Rubriques */
+nav{position:sticky;top:0;z-index:5;background:var(--papier);border-top:1px solid var(--encre);border-bottom:1px solid var(--filet)}
+nav div{max-width:1240px;margin:0 auto;padding:0 12px;display:flex;overflow-x:auto;scrollbar-width:none}
+/* centré quand tout tient, mais sans couper le premier lien quand ça déborde */
+nav a:first-child{margin-left:auto}nav a:last-child{margin-right:auto}
+nav div::-webkit-scrollbar{display:none}
+nav a{flex:none;padding:12px 10px;font:600 .95rem/1 var(--sans);font-stretch:80%;text-decoration:none;color:var(--encre)}
+nav a:hover{color:var(--bleu);text-decoration:underline;text-underline-offset:4px}
+
+/* Téléphone : une colonne, les encadrés s'intercalent dans le flux grâce à « order ». */
+.wrap{max-width:680px;margin:0 auto;padding:0 20px;display:flex;flex-direction:column}
 .wrap>aside,.wrap>main{display:contents}
-.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin:14px 0 6px;font-size:.95rem}
-.box ul{margin:0;padding-left:18px}.box li{margin:6px 0}
-.box h3{font:700 1.1rem/1.3 Georgia,serif;margin:0 0 6px}.box p{margin:0}
-.box img{float:right;width:84px;height:auto;margin:0 0 6px 10px;border-radius:4px;background:#fff}
-.box .meta{color:var(--muted);font-size:.85rem;margin-bottom:4px}
-.une{margin-top:22px}
-.une article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0}
-.une h3{font:700 1.2rem/1.3 Georgia,serif;margin:0 0 6px}
+
+/* À la une */
+.une{padding:24px 0 8px}
+.une>h2{font:700 1.05rem/1 var(--sans);font-stretch:80%;color:var(--rouge);margin:0 0 14px}
+.une article{padding:0 0 18px}
+.une article+article{border-top:1px solid var(--filet);padding-top:16px}
+.une h3{margin:0 0 8px;font:700 1.35rem/1.2 var(--serif);letter-spacing:-.01em}
+.une .tete h3{font-size:clamp(1.75rem,4.6vw,2.6rem);line-height:1.08;font-weight:750;font-variation-settings:"opsz" 60;letter-spacing:-.02em}
+.une .tete p{font-size:1.125rem}
 .une p{margin:0}
-.refs{font-size:.85rem;color:var(--muted);margin-top:8px;clear:both}
-.refs a{color:var(--accent);text-decoration:none;font-weight:600}
-section h2{font:700 1.3rem Georgia,serif;margin:28px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--fg)}
-.bref{margin:10px 0 2px;padding:10px 14px;background:var(--card);border-radius:8px;border:1px solid var(--line)}
-.list article{padding:14px 0;border-bottom:1px solid var(--line)}
-.list article>a{color:var(--fg);text-decoration:none;font-weight:650;font-size:1.05rem;line-height:1.3;display:block}
-.list article>a:hover{color:var(--accent);text-decoration:underline}
-.list article p{margin:5px 0 0;opacity:.88}
-.src{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}
-.src span{text-transform:none;letter-spacing:0;font-style:italic}
-footer{color:var(--muted);font-size:.85rem;padding:28px 16px 40px}
-footer a{color:var(--accent)}
-.days{list-style:none;padding:0}.days li{padding:10px 0;border-bottom:1px solid var(--line)}
-.days a{color:var(--fg);font-weight:600;text-decoration:none}
-/* Ordinateur : flux au centre, deux blocs de chaque côté. */
+.refs{margin-top:8px;font:400 .875rem/1.45 var(--sans);font-stretch:90%;color:var(--gris)}
+.refs a{color:var(--bleu);font-weight:600;text-decoration:none}
+.refs a:hover{text-decoration:underline}
+
+/* Encadrés (concept, art, ce jour-là, pays) */
+.encadre{background:var(--encadre);padding:16px 18px;margin:18px 0 6px;font-size:.98rem;line-height:1.55}
+.encadre h2{margin:0 0 6px;font:700 .98rem/1.2 var(--sans);font-stretch:80%;color:var(--bleu)}
+.encadre h3{margin:0 0 6px;font:700 1.2rem/1.25 var(--serif)}
+.encadre p{margin:0}
+.encadre .annee{font:300 2.4rem/1 var(--serif);font-variation-settings:"opsz" 60;margin:2px 0 6px;color:var(--encre)}
+.encadre .capitale{font:500 .9rem/1.3 var(--sans);font-stretch:90%;color:var(--gris);margin-bottom:6px}
+.encadre img{float:right;width:88px;height:auto;margin:2px 0 8px 12px;border:1px solid var(--filet);background:#fff}
+.encadre ul{margin:0;padding-left:18px}.encadre li{margin:6px 0}
+.encadre .refs{clear:both}
+
+/* Rubriques d'articles */
+.rubrique h2{margin:34px 0 0;padding-top:8px;border-top:3px solid var(--encre);font:700 1.6rem/1.1 var(--sans);font-stretch:78%;letter-spacing:-.005em}
+.chapo{margin:10px 0 4px;font-style:italic;font-size:1.1rem;line-height:1.5;color:var(--encre)}
+.rubrique article{padding:14px 0 15px;border-bottom:1px solid var(--filet)}
+.rubrique article:last-child{border-bottom:0}
+.rubrique h3{margin:0;font:650 1.2rem/1.25 var(--serif);letter-spacing:-.005em}
+.rubrique article:first-of-type h3{font-size:1.45rem;line-height:1.18;font-weight:700}
+.rubrique h3 a,.une h3 a{text-decoration:none}
+.rubrique h3 a:hover{color:var(--bleu);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.rubrique article p{margin:6px 0 0}
+.src{margin:0 0 4px;font:600 .82rem/1.3 var(--sans);font-stretch:85%;color:var(--gris)}
+.src em{font-weight:400}
+
+/* Pied de page et archives */
+footer{max-width:1240px;margin:40px auto 0;padding:18px 20px 44px;border-top:1px solid var(--encre);font:400 .9rem/1.5 var(--sans);font-stretch:90%;color:var(--gris)}
+footer p{max-width:68ch;margin:0 0 8px}
+footer a{color:var(--bleu);font-weight:600}
+.jours{list-style:none;padding:0;margin:24px 0}
+.jours li{border-bottom:1px solid var(--filet)}
+.jours a{display:block;padding:12px 0;font:600 1.15rem var(--serif);text-decoration:none}
+.jours a:hover{color:var(--bleu)}
+.jours a::first-letter{text-transform:uppercase}
+
+/* Tablette : sujet principal en pleine largeur, les deux autres côte à côte dessous */
+@media(min-width:760px){
+.wrap{max-width:820px}
+.une{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px;align-content:start}
+.une>h2,.une .tete{grid-column:1/-1}
+.une .tete{border-bottom:1px solid var(--filet);margin-bottom:16px}
+.une .tete p{max-width:64ch}
+.une article+article{border-top:0;padding-top:0}
+.une .tete~article+article{border-left:1px solid var(--filet);padding-left:32px;margin-left:-1px}
+}
+
+/* Ordinateur : la une sur toute la largeur, puis le flux au centre et deux encadrés de chaque côté. */
 @media(min-width:1180px){
-.wrap{display:grid;grid-template-columns:270px minmax(0,720px) 270px;gap:32px;max-width:1360px;align-items:start;justify-content:center}
+.wrap{display:grid;grid-template-columns:240px minmax(0,680px) 240px;column-gap:40px;max-width:1240px;justify-content:center;align-items:start}
 .wrap>aside,.wrap>main{display:block}
-.wrap>aside{position:sticky;top:60px;max-height:calc(100vh - 72px);overflow-y:auto;padding-top:14px;scrollbar-width:thin}
-.wrap>.left{grid-column:1;grid-row:1}.wrap>main{grid-column:2;grid-row:1}.wrap>.right{grid-column:3;grid-row:1}
-.box{margin:8px 0 16px}
+.une{grid-column:1/-1;grid-row:1;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid var(--encre);margin-bottom:6px;padding-bottom:20px}
+.une .tete{grid-column:1;border-bottom:0;margin:0;padding-right:32px;border-right:1px solid var(--filet)}
+.une .tete~article+article{margin-left:0}
+.une .tete h3{font-size:2.6rem}
+.une .tete p{font-size:1.15rem;line-height:1.55}
+.wrap>.gauche{grid-column:1;grid-row:2;border-right:1px solid var(--filet);padding-right:24px;margin-right:-16px}
+.wrap>main{grid-column:2;grid-row:2}
+.wrap>.droite{grid-column:3;grid-row:2;border-left:1px solid var(--filet);padding-left:24px;margin-left:-16px}
+.encadre{background:none;padding:0 0 18px;margin:26px 0 0;border-bottom:1px solid var(--filet);font-size:.95rem}
+.encadre:last-child{border-bottom:0}
 }
 """
 
 ICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" '
-        'rx="96" fill="#b4451f"/><text x="256" y="350" font-family="Georgia,serif" font-size="300" '
-        'font-weight="700" text-anchor="middle" fill="#fff">A</text></svg>')
+        'fill="#1d4e89"/><rect y="440" width="512" height="28" fill="#b5121b"/><text x="256" y="360" '
+        'font-family="Georgia,serif" font-size="320" font-weight="700" text-anchor="middle" '
+        'fill="#fff">A</text></svg>')
 
 MANIFEST = {"name": "Actu du jour", "short_name": "Actu", "start_url": ".", "display": "standalone",
-            "background_color": "#f7f6f3", "theme_color": "#b4451f",
+            "background_color": "#ffffff", "theme_color": "#1d4e89",
             "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
 
 esc = html.escape
@@ -618,7 +689,8 @@ esc = html.escape
 
 def date_fr(iso: str) -> str:
     d = datetime.strptime(iso, "%Y-%m-%d")
-    return f"{JOURS[d.weekday()]} {d.day} {MOIS[d.month - 1]} {d.year}"
+    jour = "1er" if d.day == 1 else d.day
+    return f"{JOURS[d.weekday()]} {jour} {MOIS[d.month - 1]} {d.year}"
 
 
 def footnote(day: dict) -> str:
@@ -636,12 +708,16 @@ def page(title: str, body: str, nav: str = "") -> str:
     return f"""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#b4451f">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181c" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <title>{esc(title)}</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="icon.svg">
+<link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
 <style>{CSS}</style></head><body>
-{nav}{body}
+<a class="skip" href="#contenu">Aller aux articles</a>
+{body.replace("<!--nav-->", nav)}
 </body></html>"""
 
 
@@ -649,16 +725,23 @@ def link(href: str, text: str) -> str:
     return f'<a href="{esc(href)}" target="_blank" rel="noopener">{esc(text)}</a>'
 
 
+def masthead(day_iso: str | None, title: str = "Actu du jour", sub: str = "") -> str:
+    date = f'<p class="date">{date_fr(day_iso) if day_iso else sub}</p>'
+    return (f'<header class="manchette"><h1><a href="index.html">{esc(title)}</a></h1>'
+            f'{date}</header><!--nav-->')
+
+
 def side_blocks(day: dict) -> dict[str, str]:
-    """HTML des blocs annexes présents ce jour-là, par nom."""
-    def box(name, label, title, text, ref, order, before="", after=""):
-        return (f'<div class="box" id="{name}" style="order:{order}"><p class="label">{label}</p>'
-                f'{before}<h3>{esc(title)}</h3>{after}<p>{esc(text)}</p>'
-                f'<div class="refs">{ref}</div></div>')
+    """HTML des encadrés présents ce jour-là, par nom."""
+    def box(name, heading, title, text, ref, order, before="", after=""):
+        return (f'<section class="encadre" id="{name}" style="order:{order}" '
+                f'aria-labelledby="{name}-t"><h2 id="{name}-t">{heading}</h2>{before}'
+                f'<h3>{esc(title)}</h3>{after}<p>{esc(text)}</p>'
+                f'<p class="refs">{ref}</p></section>')
     out = {}
     c = day.get("concept")
     if c:
-        ref = f'Vu dans : {link(c["link"], c["source"])}' if c.get("link") else ""
+        ref = f'Vu dans {link(c["link"], c["source"])}' if c.get("link") else ""
         out["concept"] = box("concept", "Concept du jour", c["terme"], c["explication"], ref, 20)
     a = day.get("art")
     if a:
@@ -666,14 +749,15 @@ def side_blocks(day: dict) -> dict[str, str]:
                          f'Source : {link(a["link"], a["source"])}', 21)
     h = day.get("histoire")
     if h:
-        out["histoire"] = box("histoire", f'Ce jour-là · {esc(str(h["annee"]))}', h["titre"],
-                              h["texte"], f'Source : {link(h["link"], h["source"])}', 40)
+        out["histoire"] = box("histoire", "Ce jour-là", h["titre"], h["texte"],
+                              f'Source : {link(h["link"], h["source"])}', 40,
+                              f'<p class="annee">{esc(str(h["annee"]))}</p>')
     p = day.get("pays")
     if p:
         img = f'<img src="{esc(p["image"])}" alt="" loading="lazy">' if p.get("image") else ""
-        ref = f'{link(p["wiki"], "Wikipédia")} · Actualité : {link(p["link"], p["source"])}'
+        ref = f'{link(p["wiki"], "Wikipédia")}, actualité : {link(p["link"], p["source"])}'
         out["pays"] = box("pays", "Le pays du jour", p["nom"], p["texte"], ref, 41,
-                          img, f'<div class="meta">Capitale : {esc(p["capitale"])}</div>')
+                          img, f'<p class="capitale">Capitale : {esc(p["capitale"])}</p>')
     return out
 
 
@@ -681,39 +765,46 @@ def render_day(day: dict, prev: str | None) -> str:
     cats = [c for c in day["categories"] if c["items"]]
     une, blocks = day.get("une") or [], side_blocks(day)
     chips = ([("une", "À la une")] if une else []) + [(c["id"], c["name"]) for c in cats]
-    nav = "<nav><div>" + "".join(f'<a href="#{i}">{esc(n)}</a>' for i, n in chips) + "</div></nav>"
-    main = []
+    nav = ('<nav aria-label="Rubriques"><div>'
+           + "".join(f'<a href="#{i}">{esc(n)}</a>' for i, n in chips) + "</div></nav>")
+    top = []
     if une:
-        main.append('<section class="une" id="une" style="order:10"><p class="label">À la une</p>')
-        for topic in une:
-            refs = " · ".join(link(s["link"], s["source"]) for s in topic["sources"])
-            main.append(f'<article><h3>{esc(topic["titre"])}</h3><p>{esc(topic["resume"])}</p>'
-                        f'<div class="refs">Sources : {refs}</div></article>')
-        main.append("</section>")
+        top.append('<section class="une" id="une" style="order:10" aria-labelledby="une-t">'
+                   '<h2 id="une-t">À la une</h2>')
+        for n, topic in enumerate(une):
+            refs = ", ".join(link(s["link"], s["source"]) for s in topic["sources"])
+            cls = ' class="tete"' if n == 0 else ""
+            top.append(f'<article{cls}><h3>{esc(topic["titre"])}</h3>'
+                       f'<p>{esc(topic["resume"])}</p><p class="refs">Sources : {refs}</p></article>')
+        top.append("</section>")
+    main = []
     if day.get("essentiel"):  # ancien format, conservé pour les archives
-        main.append('<div class="box" style="order:11"><p class="label">L\'essentiel</p><ul>'
-                    + "".join(f"<li>{esc(s)}</li>" for s in day["essentiel"]) + "</ul></div>")
+        main.append('<section class="encadre" style="order:11"><h2>L\'essentiel</h2><ul>'
+                    + "".join(f"<li>{esc(s)}</li>" for s in day["essentiel"]) + "</ul></section>")
     for rank, cat in enumerate(cats):
-        # Sur téléphone, les trois premières catégories passent avant les blocs histoire et pays.
+        # Sur téléphone, les trois premières rubriques passent avant les encadrés histoire et pays.
         order = 30 + rank if rank < 3 else 50 + rank
-        main.append(f'<section class="list" id="{cat["id"]}" style="order:{order}">'
+        main.append(f'<section class="rubrique" id="{cat["id"]}" style="order:{order}">'
                     f'<h2>{esc(cat["name"])}</h2>')
         if cat.get("bref"):
-            main.append(f'<p class="bref">{esc(cat["bref"])}</p>')
+            main.append(f'<p class="chapo">{esc(cat["bref"])}</p>')
         for item in cat["items"]:
             resume = f"<p>{esc(item['resume'])}</p>" if item["resume"] else ""
-            partial = " <span>· d'après l'extrait</span>" if item.get("full") is False else ""
-            main.append(f'<article><div class="src">{esc(item["source"])}{partial}</div>'
-                        f'{link(item["link"], item.get("titre") or item["title"])}{resume}</article>')
+            partial = ", <em>d'après l'extrait</em>" if item.get("full") is False else ""
+            main.append(f'<article><p class="src">{esc(item["source"])}{partial}</p>'
+                        f'<h3>{link(item["link"], item.get("titre") or item["title"])}</h3>'
+                        f'{resume}</article>')
         main.append("</section>")
     left = "".join(blocks.get(k, "") for k in ("histoire", "pays"))
     right = "".join(blocks.get(k, "") for k in ("concept", "art"))
     links = (f'<a href="{prev}.html">← Jour précédent</a> · ' if prev else "") \
         + '<a href="archives.html">Archives</a>'
-    body = (f'<header><h1>Actu du jour</h1><p class="date">{date_fr(day["date"])}</p></header>'
-            f'<div class="wrap"><aside class="left">{left}</aside><main>{"".join(main)}</main>'
-            f'<aside class="right">{right}</aside></div>'
-            f'<footer><p>{footnote(day)}</p><p>{links} · Mis à jour à {day["generated_at"]}</p></footer>')
+    body = (masthead(day["date"])
+            + f'<div class="wrap" id="contenu">{"".join(top)}'
+              f'<aside class="gauche">{left}</aside><main>{"".join(main)}</main>'
+              f'<aside class="droite">{right}</aside></div>'
+              f'<footer><p>{footnote(day)}</p><p>{links} · Mis à jour à {day["generated_at"]}</p>'
+              f'</footer>')
     return page(f"Actu du {date_fr(day['date'])}", body, nav)
 
 
@@ -729,10 +820,13 @@ def render_site() -> None:
     rows = "".join(f'<li><a href="{d["date"]}.html">{date_fr(d["date"])}</a></li>'
                    for d in reversed(days))
     (OUT / "archives.html").write_text(page(
-        "Archives", f'<header><h1>Archives</h1><p class="date"><a href="index.html">'
-                    f'← Aujourd\'hui</a></p></header><div class="wrap"><ul class="days">{rows}</ul></div>'))
+        "Archives", masthead(None, "Archives", '<a href="index.html">← Aujourd\'hui</a>')
+        + f'<div class="wrap" id="contenu"><ul class="jours">{rows}</ul></div>'))
     (OUT / "icon.svg").write_text(ICON)
     (OUT / "manifest.webmanifest").write_text(json.dumps(MANIFEST))
+    (OUT / "fonts").mkdir(exist_ok=True)
+    for font in FONTS.glob("*.woff2"):
+        (OUT / "fonts" / font.name).write_bytes(font.read_bytes())
 
 
 # ---------- main ----------
