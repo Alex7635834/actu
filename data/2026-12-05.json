@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Nvidia fragilisé par des failles de contrôle interne et l'enquête sur Jensen Huang",
+   "resume": "Nvidia a reporté son rapport trimestriel 10-Q, reconnaissant des « faiblesses importantes » de contrôle interne liées aux relations non déclarées de Jensen Huang et d'Ajay Puri avec des dirigeantes de Megaspeed et Super Micro soupçonnées de contrebande vers la Chine. Malgré le soutien de Donald Trump, les auditions au Congrès n'ont pas clarifié la destination réelle des puces facturées à Singapour. L'impact exact sur les contrôles financiers futurs et d'éventuelles infractions légales reste encore sous enquête.",
+   "sources": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+     "source": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+    },
+    {
+     "source": "Le Monde Économie",
+     "link": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
+    }
+   ]
+  },
+  {
+   "titre": "TSMC lance sa cinquième usine en Arizona et ajoute 100 milliards de dollars",
+   "resume": "TSMC a lancé vendredi la construction de sa cinquième usine à Phoenix, en présence de Donald Trump et des dirigeants d'Apple, AMD, Qualcomm et Broadcom, sans Jensen Huang. Le fondeur taïwanais ajoute 100 milliards de dollars d'investissements sur ce campus qui produira des puces en 3 nanomètres dès fin 2027. Une divergence est toutefois apparue sur le montant cumulé depuis 2020 : TSMC confirme 265 milliards, contre 365 milliards avancés par Donald Trump.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+    },
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+     "source": "BFM Business",
+     "link": "https://www.bfmtv.com/economie/international/le-plus-important-investissement-industriel-de-l-histoire-americaine-tsmc-annonce-100-milliards-de-dollars-d-investissements-supplementaires-dans-un-immense-campus-de-800-hectares_AV-202612050216.html"
+    }
+   ]
+  },
+  {
+   "titre": "Chrome bannira les certificats ECDSA P-256 face à l'urgence post-quantique",
+   "resume": "Chrome bloquera les certificats d'autorités utilisant ECDSA P-256 dès le 15 mars 2027, touchant 27,5 % des certificats TLS récents, et pousse vers ML-KEM et les Merkle Tree Certificates. Cette décision suit des alertes de la NSA et du secteur après des avancées de l'IA en cryptanalyse. La portée réelle de ces découvertes reste cependant confidentielle et incertaine, l'ANSSI comme la CISA assurant qu'aucune menace immédiate ne pèse encore sur les algorithmes actuels.",
+   "sources": [
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030"
+    },
+    {
+     "source": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Modèle Vision-Langage-Action (VLA)",
+  "explication": "Un modèle Vision-Langage-Action (VLA) est une architecture d'intelligence artificielle multimodale conçue pour piloter directement des robots physiques. Il reçoit en entrée des images de caméras ainsi qu'une consigne en langage naturel, puis génère des séquences de mouvements moteurs en sortie. En unifiant perception visuelle, compréhension sémantique et contrôle moteur dans un même réseau, il évite de coder chaque geste. On en parle aujourd'hui avec Ash, une version compressée du modèle π0.5 capable de fonctionner sur un ordinateur embarqué sans passer par le cloud.",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "Hugging Face"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "« 14th », le documentaire constitutionnel d'Ava DuVernay",
+  "texte": "Réalisé par Ava DuVernay, ce film rappelle comment le Congrès vota en 1868 le 14e amendement garantissant le droit du sol, après l'impeachment d'Andrew Johnson. Initié à la veille de la réélection de Donald Trump qui contestait ce droit, le récit couvre les débuts de son second mandat. Il dresse la chronique d'une remise en cause des équilibres démocratiques sans réaction du Congrès.",
+  "link": "https://www.lemonde.fr/culture/article/2026/12/04/14th-la-brillante-lecon-de-democratie-americaine-d-ava-duvernay_6818285_3246.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 2014,
+  "titre": "Premier vol d'essai du vaisseau spatial Orion",
+  "texte": "Le 5 décembre 2014, la mission Exploration Flight Test 1 lance pour la première fois le vaisseau spatial Orion sans équipage depuis Cap Canaveral à bord d'une fusée Delta IV Heavy. L'appareil effectue deux orbites terrestres, dont une à grand apogée, suivies d'une rentrée atmosphérique à 32 000 km/h. Ce vol visait à éprouver ses systèmes de vol en conditions réelles.",
+  "link": "https://fr.wikipedia.org/wiki/Exploration_Flight_Test_1",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Gambie",
+  "capitale": "Banjul",
+  "texte": "La république de Gambie est un pays situé en Afrique de l'Ouest. Près de dix ans après la fin de la dictature, le pays fait face à un contexte socio-économique difficile qui pousse de nombreux jeunes à tenter la migration clandestine. Ce samedi 5 décembre, les électeurs gambiens sont appelés aux urnes pour l'élection présidentielle, où le chef d'État sortant Adama Barrow brigue un troisième mandat face à deux principaux rivaux.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Gambia_%28orthographic_projection_with_inset%29.svg/langfr-330px-Gambia_%28orthographic_projection_with_inset%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Gambie",
+  "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-les-gambiens-%C3%A9lisent-leur-pr%C3%A9sident-trois-candidats-dont-le-sortant-se-d%C3%A9tachent",
+  "source": "France 24"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Régulation et contrôle des plateformes dominent l'actualité tech. Play Integrity écarte GrapheneOS des applications critiques, tandis que la Californie impose des conseillers humains dès 2027. Parallèlement, une fuite touche le CHU de Bordeaux, les data centers divisent en Finlande et une pièce de rover volée est retrouvée.",
+   "items": [
+    {
+     "title": "Google Play Integrity locks out alternative operating systems",
+     "titre": "Google Play Integrity exclut les systèmes d'exploitation alternatifs",
+     "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+     "source": "Hacker News",
+     "resume": "L'API Play Integrity de Google bloque des applications comme Volkswagen ou le portefeuille d'identité européen sur GrapheneOS et LineageOS. GrapheneOS estime que cette restriction répond à des intérêts commerciaux plutôt qu'à la sécurité, alors qu'une attestation matérielle standard permettrait d'autoriser les systèmes alternatifs.",
+     "full": true
+    },
+    {
+     "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+     "titre": "La Californie aux clients lassés des chatbots : dès 2027, vous pourrez exiger un agent humain",
+     "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+     "source": "Ars Technica",
+     "resume": "En Californie, les sociétés dépassant 500 millions de dollars de revenus devront mettre en relation avec un conseiller sous 15 minutes ou sur rendez-vous. Les automates devront indiquer leur nature artificielle, sous peine d'amendes de 5 000 à 10 000 dollars.",
+     "full": true
+    },
+    {
+     "title": "☕️ [MàJ] 4 millions de patients concernés par une fuite de données au CHU de Bordeaux",
+     "titre": "☕️ [MàJ] 4 millions de patients concernés par une fuite de données au CHU de Bordeaux",
+     "link": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
+     "source": "Next",
+     "resume": "L'intrusion subie le 23 novembre par l'établissement expose les données d'identité et de santé de près de quatre millions de personnes, selon son prestataire. Alors que Scarlettgroup revendique 747 Go contre 30 Go constatés, l'hôpital reste mobilisé contre les risques d'hameçonnage.",
+     "full": true
+    },
+    {
+     "title": "En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique",
+     "titre": "En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique",
+     "link": "https://www.lemonde.fr/international/article/2026/12/05/en-finlande-les-propos-d-alexander-stubb-en-defense-des-data-centers-font-polemique_6818544_3210.html",
+     "source": "Le Monde Pixels",
+     "resume": "Des jeunes écologistes appellent à manifester le 6 décembre devant le palais présidentiel à Helsinki, en marge de la Fête de l'indépendance. Ils contestent des déclarations tenues au salon Slush, où le chef de l'État jugeait qu'avec ces infrastructures, « plus, c'est mieux ».",
+     "full": true
+    },
+    {
+     "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+     "titre": "Un ex-sous-traitant de la NASA reconnaît avoir tenté de vendre une roue de rover volée sur Facebook",
+     "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+     "source": "The Verge",
+     "resume": "Christopher Garcia a plaidé coupable du vol d'une roue du rover lunaire VIPER valant plus de 40 000 dollars, proposée à 2 000 dollars en ligne en juin 2025. Jugé le 25 février 2027, il risque dix ans de prison et 250 000 dollars d'amende.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "L'IA s'ancre dans le réel tout en compliquant la sécurité. Le modèle compact Ash embarque la robotique en local, tandis que la vidéo générative recadre des séquences réelles. Parallèlement, des pirates ciblent DoorDash par IA et Nvidia dément une intrusion directe malgré 650 Go revendiqués.",
+   "items": [
+    {
+     "title": "Ash: a leading Physical AI model built for the edge",
+     "titre": "Ash : un modèle d'IA physique de pointe conçu pour l'edge",
+     "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "source": "Hugging Face",
+     "resume": "La compression CompactifAI réduit de 60 % le modèle robotique π0.5 pour produire Ash-Droid et Ash-Libero, divisant par deux la mémoire requise. Ces versions embarquées tournent sur du matériel local courant tout en obtenant de meilleurs scores que l'original.",
+     "full": true
+    },
+    {
+     "title": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+     "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+     "link": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+     "source": "ActuIA",
+     "resume": "Deux semaines après The Gentlemen, le groupe INC Ransom revendique 650 Go de données de 2019 à 2026, incluant pilotes, contrats et projets avec Oracle ou Meta. L'entreprise évoque uniquement l'atteinte possible d'un partenaire, les pièces diffusées citant le sous-traitant Ingrasys.",
+     "full": true
+    },
+    {
+     "title": "DoorDash systems were hacked using ‘automated AI tools’",
+     "titre": "Les systèmes de DoorDash piratés à l'aide d'« outils d'IA automatisés »",
+     "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "source": "The Verge AI",
+     "resume": "Une intrusion en novembre a exposé les coordonnées d'utilisateurs et certaines données de livreurs chez DoorDash, sans compromettre mots de passe ni informations bancaires. La plateforme déploie à son tour l'IA pour détecter ses failles face à cette automatisation des attaques.",
+     "full": true
+    },
+    {
+     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+     "titre": "La vidéo par IA peut désormais recadrer la réalité, rendant plus difficile que jamais de distinguer le vrai",
+     "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+     "source": "The Verge AI",
+     "resume": "Des outils comme Higgsfield ou Seedance recréent de nouveaux angles de caméra à partir d'une simple vidéo filmée au téléphone, alors qu'AMD a investi 8,2 milliards de dollars dans World Labs. Ce mélange d'images réelles et de détails générés complique l'identification des séquences authentiques.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les attaquants ciblent autant les infrastructures de développement que les usagers. Le site de G.SKILL a servi à piéger des pilotes Windows et une faille critique de TeamCity est déjà exploitée. En parallèle, l'espion UltraMob a contourné l'App Store et des attaques par IA paralysent l'American Bar Association.",
+   "items": [
+    {
+     "title": "G.SKILL website hacked to distribute malware in software downloads",
+     "titre": "Le site de G.SKILL piraté pour distribuer un malware dans ses téléchargements logiciels",
+     "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+     "source": "BleepingComputer",
+     "resume": "Des attaquants ont redirigé les téléchargements de gskill.com vers un domaine externe servant une porte dérobée Windows cachée dans l'archive app.asar d'un exécutable légitime Twake Desktop. Cette compromission permet l'exécution distante de JavaScript, imposant aux victimes de réinstaller leur système.",
+     "full": true
+    },
+    {
+     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+     "titre": "Le logiciel espion commercial pour iPhone UltraMob est resté indétecté six mois sur l'App Store d'Apple",
+     "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+     "source": "The Hacker News",
+     "resume": "Attribué à Robco SpA, l'espion UltraMob a opéré six mois sur l'App Store sous le nom MySupport, avec moins de 5 000 téléchargements. Activé via un raccourci iOS et un code cible, il ouvrait un canal WebSocket pour capter micro, géolocalisation et contacts.",
+     "full": true
+    },
+    {
+     "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+     "titre": "American Bar Association : une « activité malveillante alimentée par l'IA » paralyse son site depuis 10 jours",
+     "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+     "source": "The Record",
+     "resume": "Hors ligne depuis le 24 novembre, le portail des 150 000 membres de l'association reste bloqué sans date de retour, suspendant le renouvellement des adhésions. Le barreau du Texas et des administrations canadiennes et britanniques ont subi des perturbations similaires ces dernières semaines.",
+     "full": true
+    },
+    {
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "titre": "Une faille critique dans JetBrains TeamCity exploitée pour détourner des agents de build",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+     "source": "BleepingComputer",
+     "resume": "La vulnérabilité CVE-2026-136858 permet de contourner l'authentification de TeamCity On-Premises dès le lendemain de sa divulgation, en devinant l'identifiant d'un agent pour intercepter des tâches et identifiants. JetBrains recommande d'appliquer les correctifs du 2 décembre ou de filtrer les accès réseau.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Marchés et géants de la tech ajustent leur trajectoire. OpenAI privilégie les ventes face à une trésorerie sous pression et à la percée d'Anthropic. Pendant ce temps, Wall Street prépare la cotation 23/5, Pékin ferme des golfs et l'emploi américain complique les choix de la Fed.",
+   "items": [
+    {
+     "title": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus",
+     "titre": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus",
+     "link": "https://www.bfmtv.com/economie/entreprises/open-ai-va-bruler-45-milliards-de-dollars-de-tresorerie-en-2026-depasse-par-anthropic-le-createur-de-chat-gpt-presse-ses-salaries-de-faire-grossir-les-revenus_AD-202612050218.html",
+     "source": "BFM Business",
+     "resume": "Après une perte d'exploitation de 13,5 milliards de dollars au troisième trimestre, loin derrière les 17 milliards de revenus d'Anthropic, OpenAI n'a réuni que 11 milliards sur les 20 milliards visés. Le groupe priorise désormais le chiffre d'affaires sur l'audience avant une future cotation.",
+     "full": true
+    },
+    {
+     "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+     "titre": "De grands terrains de golf chinois ferment brusquement lors d'une vague de répression sans précédent",
+     "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+     "source": "CNBC Finance",
+     "resume": "Dix-huit clubs chinois ont fermé sur ordre gouvernemental et 20 à 30 autres pourraient suivre parmi les 335 parcours du pays, menaçant des milliers d'emplois. Ces fermetures éclair répondent aux campagnes anticorruption et à un durcissement foncier en pleine crise immobilière.",
+     "full": true
+    },
+    {
+     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+     "titre": "Vous pourrez bientôt négocier des actions presque toute la journée : ce qu'il faut savoir sur le nouveau trading 23/5",
+     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "resume": "Le Nasdaq et le NYSE Arca vont ajouter une séance nocturne, portant la cotation des actions à 23 heures par jour sur cinq jours. Cette extension permettra aux investisseurs d'intervenir quasi en continu sur les marchés américains.",
+     "full": false
+    },
+    {
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "titre": "Baisse surprise de 6 000 emplois aux États-Unis en novembre avant la décision de la Fed sur les taux",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Le marché américain a perdu 6 000 postes contre 90 000 attendus, avec 78 000 emplois révisés à la baisse sur deux mois et un chômage à 4 %. Une inflation à 3,7 % dépassant la hausse salariale (3 %) pourrait inciter la Fed à la prudence.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Tensions diplomatiques et crises humanitaires dominent l'actualité internationale. À Gaza, les inondations aggravent la méningite, tandis que la France et les pays baltes s'unissent contre les opérations hybrides russes. Ailleurs, un vol depuis la Floride irrite Cuba et le chef d'une réserve kényane démissionne après son arrestation.",
+   "items": [
+    {
+     "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+     "titre": "L'arrestation du dirigeant d'une réserve naturelle relance le débat sur la conservation au Kenya",
+     "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+     "source": "The Guardian World",
+     "resume": "Le directeur d'Ol Pejeta, Justin Heath, a démissionné après son arrestation pour détention présumée d'armes illégales et de trophées d'espèces menacées, durant un audit sur 17 rhinocéros morts. L'affaire ravive les critiques visant les réserves privées accusées de perpétuer des inégalités coloniales.",
+     "full": true
+    },
+    {
+     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+     "titre": "Un pilote canadien provoque la colère de Cuba en larguant des tracts « pour la liberté » au-dessus de La Havane",
+     "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+     "source": "The Guardian World",
+     "resume": "Steven Mylrea a survolé La Havane en hydravion léger depuis la Floride pour larguer des tracts appelant à des élections libres, fermant l'espace aérien une heure. Interrogé à son retour, ce pilote ravive les craintes d'escalade sur fond de blocus pétrolier américain.",
+     "full": true
+    },
+    {
+     "title": "France et pays baltes renforcent leur coopération contre les opérations hybrides",
+     "titre": "France et pays baltes renforcent leur coopération contre les opérations hybrides",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-france-et-pays-baltes-renforcent-leur-coop%C3%A9ration-contre-les-op%C3%A9rations-hybrides",
+     "source": "France 24",
+     "resume": "La France, l'Estonie, la Lettonie et la Lituanie ont signé le 5 décembre une déclaration d'intention lors de la tournée du chef de la diplomatie française. Cet accord vise à intensifier leur lutte commune contre les manipulations de l'information et les ingérences attribuées à la Russie.",
+     "full": false
+    },
+    {
+     "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+     "titre": "« Assez du siège » : les habitants de Gaza luttent contre les inondations et les maladies",
+     "link": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Douze camps de déplacés ont été inondés à Gaza, touchant plus de 4 000 personnes parmi 1,4 million d'habitants vivant sous des tentes. L'OMS recense parallèlement 570 cas de méningite depuis mi-octobre, quatre fois plus qu'un an plus tôt, dont 70 % chez des nourrissons.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Sécurité et tensions marquent les affaires publiques. Au Canada, le piratage de badges expose 18 000 agents, tandis que la politique climatique de Mark Carney est contestée. En Russie, un accident fait cinq morts à Sarov, et la police encadre un banquet à Vannes.",
+   "items": [
+    {
+     "title": "Politique climatique de Mark Carney | Un plan fondé sur « l’espoir et des vœux pieux », estime Steven Guilbeault",
+     "titre": "Politique climatique de Mark Carney | Un plan fondé sur « l’espoir et des vœux pieux », estime Steven Guilbeault",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-04/politique-climatique-de-mark-carney/un-plan-fonde-sur-l-espoir-et-des-voeux-pieux-estime-steven-guilbeault.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "L'ancien ministre de l'Environnement critique la stratégie du premier ministre canadien, jugeant qu'elle mise uniquement sur une amélioration spontanée de la situation climatique du pays. Un ancien collègue partage également ce constat critique envers cette nouvelle orientation.",
+     "full": false
+    },
+    {
+     "title": "Deux personnes interpellées en amont d'un nouveau banquet du Canon français à Vannes, annonce le préfet du Morbihan",
+     "titre": "Deux personnes interpellées en amont d'un nouveau banquet du Canon français à Vannes, annonce le préfet du Morbihan",
+     "link": "https://www.franceinfo.fr/societe/le-canon-francais/deux-personnes-interpellees-en-amont-d-un-nouveau-banquet-du-canon-francais-a-vannes-annonce-le-prefet-du-morbihan_8315973.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Avant ce rassemblement le 5 décembre, les forces de l'ordre ont contrôlé plus de 1 000 véhicules et placé deux personnes en garde à vue. Une contre-manifestation dénonce un projet d'extrême droite soutenu par Pierre-Édouard Stérin, une semaine après les douze blessés de Biarritz.",
+     "full": true
+    },
+    {
+     "title": "Hack of Immigration Department's access card system compromises data of 18,000 workers",
+     "titre": "Le piratage du système de cartes d'accès du ministère de l'Immigration compromet les données de 18 000 employés",
+     "link": "https://www.cbc.ca/news/politics/cyber-attack-immigration-refugees-citizenship-canada-9.7449183?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Une intrusion détectée le 5 novembre dans la gestion des badges d'Immigration, Réfugiés et Citoyenneté Canada a exposé noms, photos, dates de naissance et niveaux de sécurité de 18 000 personnes. Le système a été coupé et le gouvernement finance une protection contre l'usurpation d'identité.",
+     "full": true
+    },
+    {
+     "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+     "titre": "Le Kremlin affirme que la situation est « sous contrôle » après la mort de cinq personnes dans une installation nucléaire russe",
+     "link": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "Cinq personnes sont mortes jeudi soir lors d'un incident impliquant des explosifs non nucléaires au centre fédéral de recherche nucléaire de Sarov, sans hausse de radioactivité détectée selon Moscou et l'Allemagne. L'incident touche un site clé concevant notamment le missile à propulsion nucléaire Burevestnik.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
