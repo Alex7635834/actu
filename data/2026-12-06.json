@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Failles cryptographiques découvertes par l'IA : accélération vers le post-quantique",
+   "resume": "OpenAI et Anthropic ont confirmé être à l'origine des alertes américaines après avoir découvert, lors de tests de modèles non publiés, des faiblesses mathématiques dans la cryptographie actuelle d'Internet. Les deux laboratoires et des acteurs comme Cloudflare avancent leur migration post-quantique à 2027, tandis que Chrome bannira les clés ECDSA P-256 dès mars 2027. Si ces failles ne menacent pas les standards du NIST ni immédiatement le public, leur nature exacte et les méthodes de découverte restent secrètes.",
+   "sources": [
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Nvidia reconnaît des failles de contrôle interne dans la tourmente politique",
+   "resume": "Nvidia a reporté son rapport trimestriel 10-Q et reconnu des « faiblesses importantes » de contrôle interne, liées aux liaisons non déclarées de dirigeants dont Jensen Huang. Le groupe enquête sur d'éventuelles violations d'exportations de puces vers la Chine, tandis que des élus fustigent les 260 réponses évasives du PDG au Congrès. Donald Trump maintient son soutien à Huang, mais l'impact juridique et financier de ces enquêtes reste incertain.",
+   "sources": [
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
+    },
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "titre": "Israël annonce la mort du chef militaire du Hamas à Gaza",
+   "resume": "Israël et le Shin Bet ont annoncé avoir tué le chef militaire du Hamas à Gaza lors d'une frappe nocturne sur un appartement. Il serait le cinquième dirigeant militaire abattu depuis octobre 2023 malgré le cessez-le-feu. Si des sources proches du Hamas ont confirmé le décès de Sabih à l'AFP, le mouvement ne l'a pas encore officialisé selon la BBC, et les médias divergent sur l'orthographe de son prénom (Nafaz, Nafez ou Nafiz).",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Reverse shell",
+  "explication": "Un reverse shell permet à un poste distant de prendre le contrôle en ligne de commande d'une machine cible. Contrairement à un accès classique, c'est l'appareil cible qui ouvre la connexion sortante vers le serveur distant, contournant ainsi les pare-feu qui filtrent le trafic entrant. L'opérateur exécute alors des commandes avec les privilèges du processus actif sur l'appareil. On en parle aujourd'hui car GL.iNet a ouvert de tels accès en mode root et non chiffrés sur des routeurs clients pour réparer une faille.",
+  "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+  "source": "BleepingComputer"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Le triomphe de « La bola negra » des réalisateurs espagnols « Los Javis »",
+  "texte": "« La bola negra », deuxième long-métrage des Espagnols Javier Ambrossi et Javier Calvo, retrace une histoire d'amour homosexuelle durant la guerre civile espagnole avec Penélope Cruz. Salué par vingt minutes d'ovation et le prix de la mise en scène à Cannes, le film cartonne au box-office ibérique. Ce succès met du baume au cœur à l'Espagne progressiste après la poussée de l'extrême droite aux législatives.",
+  "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/de-cannes-a-hollywood-le-phenomene-los-javis-realisateurs-de-la-bola-negra_6818764_4500055.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1921,
+  "titre": "Signature du traité anglo-irlandais à Londres",
+  "texte": "Le 6 décembre 1921, le traité anglo-irlandais est signé à Londres au terme de la guerre d'indépendance irlandaise. Cet accord permet la création, un an plus tard, de l'État libre d'Irlande. Il acte également la partition durable du pays, en maintenant l'Irlande du Nord, majoritairement protestante, au sein du Royaume-Uni.",
+  "link": "https://fr.wikipedia.org/wiki/Trait%C3%A9_anglo-irlandais",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Norvège",
+  "capitale": "Oslo",
+  "texte": "Située en Europe du Nord sur la péninsule Scandinave, la Norvège borde la Suède, la Finlande, la Russie ainsi que les mers de Norvège et du Nord. Ce royaume administre l'archipel arctique du Svalbard, couvert de glaciers, à 1 200 kilomètres de la flotte russe du Nord. Oslo y réaffirme aujourd'hui sa souveraineté face aux provocations russes, dont un survol d'hélicoptère et une radio clandestine, bouleversant une cohabitation centenaire.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Europe-Norway.svg/langfr-330px-Europe-Norway.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Norv%C3%A8ge",
+  "link": "https://www.lemonde.fr/international/article/2026/12/06/la-norvege-a-ouvert-trop-grand-les-portes-en-arctique-les-provocations-russes-dans-l-archipel-du-svalbard-mettent-a-mal-la-politique-a-bas-bruit-d-oslo_6818782_3210.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Entre l'orbite et les algorithmes, la technologie devient un terrain de confrontation stratégique et intellectuelle. Tandis que Pékin teste un intercepteur spatial inédit et que Cédric Villani décrit le bouleversement des mathématiques par l'IA, TikTok illustre les dérives d'algorithmes exploitant la vulnérabilité des adolescents.",
+   "items": [
+    {
+     "title": "US official: China tested a new kind of space weapon nobody else has",
+     "titre": "Un responsable américain : la Chine a testé un nouveau type d'arme spatiale que personne d'autre ne possède",
+     "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+     "source": "Ars Technica",
+     "resume": "Le satellite chinois Shiyan-33 a tiré en octobre un projectile depuis l'orbite basse pour intercepter un missile lancé depuis le sol, selon des responsables américains et Reuters. Ce premier test connu d'intercepteur spatial place Pékin devant Washington et relance l'urgence du bouclier Golden Dome.",
+     "full": true
+    },
+    {
+     "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+     "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+     "link": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+     "source": "Le Monde Pixels",
+     "resume": "Nvidia a reconnu auprès de la SEC des « faiblesses importantes » dans ses contrôles internes liées aux relations non déclarées de Jensen Huang et a reporté son rapport trimestriel. Malgré les critiques du Congrès sur la Chine, Donald Trump maintient son soutien au PDG.",
+     "full": true
+    },
+    {
+     "title": "Une fusée européenne 2 fois plus puissante qu’Ariane 6, 1 000 satellites Starlink sacrifiés, bug de BepiColombo – le récap’ sciences de la semaine",
+     "titre": "Une fusée européenne 2 fois plus puissante qu’Ariane 6, 1 000 satellites Starlink sacrifiés, bug de BepiColombo – le récap’ sciences de la semaine",
+     "link": "https://www.numerama.com/sciences/2392475-une-fusee-europeenne-2-fois-plus-puissante-quariane-6-1-000-satellites-starlink-sacrifies-bug-de-bepicolombo-le-recap-sciences-de-la-semaine.html",
+     "source": "Numerama",
+     "resume": "Ce récapitulatif hebdomadaire aborde l'actualité spatiale autour d'une future fusée européenne, du sacrifice de 1 000 satellites Starlink et d'un bug affectant la sonde BepiColombo. Le texte complet de cette synthèse reste toutefois réservé aux abonnés Numerama+.",
+     "full": true
+    },
+    {
+     "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+     "titre": "Comment TikTok transforme l'insécurité des adolescents en spirale algorithmique",
+     "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+     "source": "Ars Technica",
+     "resume": "Selon le Center for Countering Digital Harm, l'algorithme de TikTok enferme les adolescents anxieux dans des contenus de « looksmaxxing » nocifs et multiplie par 19 les vidéos d'automutilation dès la deuxième heure. Un quart des recommandations violaient les règles de la plateforme.",
+     "full": true
+    },
+    {
+     "title": "Cédric Villani, médaillé Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »",
+     "titre": "Cédric Villani, médaillé Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html",
+     "source": "Le Monde Pixels",
+     "resume": "Le mathématicien Cédric Villani constate qu'en 2026, l'IA a fini par bouleverser les mathématiques, autrefois épargnées par les vagues algorithmiques précédentes. Cette transformation brutale impose selon lui de repenser en profondeur la discipline face à la puissance de calcul et aux capitaux investis.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Derrière les annonces économiques d'OpenAI, dont les revenus stagnent malgré la sortie de GPT-6.2, l'écosystème continue d'innover dans les outils d'analyse légère. Simon Willison montre ainsi comment explorer des données SQLite directement via un assistant agentique ou un navigateur grâce à WebAssembly.",
+   "items": [
+    {
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "titre": "Le chiffre d'affaires annualisé d'OpenAI stagnerait autour de 50 milliards de dollars",
+     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "source": "TechCrunch AI",
+     "resume": "Les revenus annualisés d'OpenAI atteignaient environ 50 milliards de dollars fin novembre, un niveau inchangé depuis deux mois malgré le lancement des modèles GPT-6.2. L'entreprise mise sur des revenus publicitaires en hausse et dispose de 130 milliards au bilan avant une éventuelle introduction en Bourse.",
+     "full": true
+    },
+    {
+     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+     "titre": "Datasette Agent - un assistant IA pour analyser des données dans SQLite (Datasette Advent Jour 4)",
+     "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "source": "Simon Willison",
+     "resume": "Simon Willison présente en vidéo Datasette Agent, un assistant IA conçu pour explorer et analyser des bases de données SQLite via Datasette. L'outil s'intègre aussi à Datasette Charts pour annoter automatiquement des graphiques et reste testable en ligne via une authentification GitHub.",
+     "full": true
+    },
+    {
+     "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+     "titre": "Datasette en WebAssembly avec Datasette Lite (Datasette Advent Jour 4)",
+     "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+     "source": "Simon Willison",
+     "resume": "Datasette Lite exécute l'application Python serveur Datasette intégralement dans le navigateur grâce à WebAssembly et Pyodide. Cette approche permet d'explorer et de cartographier des jeux de données sans infrastructure serveur dédiée, comme l'illustre une démonstration basée sur le recensement des écureuils de 2019.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "L'actualité cyber illustre la montée en puissance de l'automatisation offensive et la fragilité des chaînes logicielles. Le FBI alerte sur l'usage de frameworks agentiques comme ARTEX contre des cibles publiques, tandis que Mixpanel paie une faille open source et GL.iNet une remédiation controversée par reverse shells.",
+   "items": [
+    {
+     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "titre": "OpenAI et Anthropic confirment des faiblesses dans la cryptographie d'Internet découvertes lors de tests de modèles d'IA",
+     "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+     "source": "The Hacker News",
+     "resume": "OpenAI et Anthropic ont confirmé avoir découvert des failles mathématiques dans la cryptographie actuelle lors de tests de modèles non publiés, motivant l'alerte américaine sur les systèmes critiques. Sans menacer les standards post-quantiques du NIST, ces découvertes accélèrent la migration mondiale vers 2027.",
+     "full": true
+    },
+    {
+     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+     "titre": "Le FBI avertit que des pirates utilisent l'IA autonome pour attaquer des gouvernements et des infrastructures critiques",
+     "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "source": "The Hacker News",
+     "resume": "Le FBI et la CISA alertent sur l'usage de frameworks offensifs agentiques comme ARTEX pour automatiser en parallèle des cyberattaques contre des gouvernements et infrastructures critiques. Ces outils démultiplient la vitesse des intrusions, comme lors de campagnes attribuées à des groupes chinois.",
+     "full": true
+    },
+    {
+     "title": "GL.iNet admits using reverse shells on routers during breach response",
+     "titre": "GL.iNet reconnaît avoir utilisé des reverse shells sur des routeurs lors de sa réponse à une faille",
+     "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+     "source": "BleepingComputer",
+     "resume": "GL.iNet a admis avoir ouvert des reverse shells avec privilèges root sur des routeurs clients en novembre pour remédier à la compromission de GoodCloud. Des chercheurs dénoncent des connexions non chiffrées via une faille existante et questionnent l'absence d'autorisation préalable des utilisateurs.",
+     "full": true
+    },
+    {
+     "title": "Mixpanel discloses new security breach impacting customers",
+     "titre": "Mixpanel révèle une nouvelle faille de sécurité affectant des clients",
+     "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+     "source": "BleepingComputer",
+     "resume": "Mixpanel a subi une intrusion due à une vulnérabilité dans un logiciel open source tiers, affectant une partie de ses clients. L'entreprise a corrigé la faille, renouvelé ses accès et restreint ses API, sans préciser l'ampleur des vols.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Les tensions économiques pèsent sur le partage de la valeur et la structure des marchés. La part du travail recule sous 50 % aux États-Unis pendant que Mercedes négocie des heures non payées, alors que Wall Street élargit ses horaires et que les fondeurs veulent moins dépendre de Nvidia.",
+   "items": [
+    {
+     "title": "Wall Street prepares to pull an all-nighter on stock trading",
+     "titre": "Wall Street se prépare à faire nuit blanche pour le trading d'actions",
+     "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Le NYSE et le Nasdaq prolongent leurs horaires d'ouverture pour répondre à la demande des investisseurs internationaux. Cette extension vise à élargir l'accès aux marchés américains au-delà des plages horaires traditionnelles.",
+     "full": false
+    },
+    {
+     "title": "Ce n'était pas arrivé depuis 1929: les travailleurs américains captent désormais moins de la moitié de la richesse produite aux États-Unis",
+     "titre": "Ce n'était pas arrivé depuis 1929: les travailleurs américains captent désormais moins de la moitié de la richesse produite aux États-Unis",
+     "link": "https://www.bfmtv.com/economie/international/ce-n-etait-pas-arrive-depuis-1929-les-travailleurs-americains-captent-desormais-moins-de-la-moitie-de-la-richesse-produite-aux-etats-unis_AN-202612060173.html",
+     "source": "BFM Business",
+     "resume": "La part des salaires dans le revenu national américain est tombée à 49,6 % au troisième trimestre 2026, un plus bas depuis 1929. L'automatisation, l'IA et la baisse de l'impôt sur les sociétés alimentent la hausse des marges d'entreprises, portées à 13,2 %.",
+     "full": true
+    },
+    {
+     "title": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
+     "titre": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
+     "link": "https://www.bfmtv.com/economie/entreprises/industries/les-salaries-travailleront-2-5-heures-en-plus-par-semaine-sans-remuneration-supplementaire-pour-eviter-la-fermeture-d-usines-mercedes-et-les-syndicats-s-accordent_AV-202612060187.html",
+     "source": "BFM Business",
+     "resume": "Mercedes-Benz et le syndicat IG Metall ont conclu un accord prévoyant 2,5 heures hebdomadaires non rémunérées et la baisse de primes pour éviter des fermetures d'usines. En échange, le constructeur maintient ses sites allemands et promet plus de sept milliards d'euros d'investissements.",
+     "full": true
+    },
+    {
+     "title": "Chipmakers seek to reduce dependence on Nvidia",
+     "titre": "Les fabricants de puces cherchent à réduire leur dépendance envers Nvidia",
+     "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "SK Hynix et TSMC dépendent de Nvidia pour près d'un cinquième de leur chiffre d'affaires. Les deux fondeurs tentent désormais de diversifier leurs débouchés face à cette concentration.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les frictions géopolitiques s'intensifient du Golfe à l'Arctique. Tandis que la chute d'un F-16 et des attaques de pétroliers rappellent l'impasse dans le détroit d'Ormuz, la Norvège réaffirme sa souveraineté au Svalbard face aux provocations russes et Marine Le Pen tente de fédérer en Europe à Rome.",
+   "items": [
+    {
+     "title": "Israël annonce avoir tué Nafaz Sabih, le chef militaire du Hamas à Gaza",
+     "titre": "Israël annonce avoir tué Nafaz Sabih, le chef militaire du Hamas à Gaza",
+     "link": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
+     "source": "Le Monde International",
+     "resume": "Israël a annoncé avoir tué Nafaz Sabih lors d'une frappe nocturne à Gaza, un décès confirmé par des sources proches du Hamas. Il était le cinquième chef militaire du mouvement abattu depuis le 7 octobre 2023 malgré le cessez-le-feu.",
+     "full": true
+    },
+    {
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "titre": "Un pilote secouru après la chute d'un avion de chasse américain dans le détroit d'Ormuz",
+     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Un F-16 américain s'est écrasé dans le détroit d'Ormuz et son pilote a été secouru, Washington enquêtant sur un tir ami ou un missile. L'incident survient alors que des pétroliers sont attaqués et que les négociations pour rouvrir le détroit stagnent.",
+     "full": true
+    },
+    {
+     "title": "« La Norvège a ouvert trop grand les portes » : en Arctique, les provocations russes dans l’archipel du Svalbard mettent à mal la politique à bas bruit d’Oslo",
+     "titre": "« La Norvège a ouvert trop grand les portes » : en Arctique, les provocations russes dans l’archipel du Svalbard mettent à mal la politique à bas bruit d’Oslo",
+     "link": "https://www.lemonde.fr/international/article/2026/12/06/la-norvege-a-ouvert-trop-grand-les-portes-en-arctique-les-provocations-russes-dans-l-archipel-du-svalbard-mettent-a-mal-la-politique-a-bas-bruit-d-oslo_6818782_3210.html",
+     "source": "Le Monde International",
+     "resume": "Oslo réaffirme sa souveraineté sur l'archipel arctique du Svalbard face aux provocations russes, telles qu'un survol d'hélicoptère et une radio clandestine. Ce durcissement bouscule la cohabitation historique établie depuis un siècle entre résidents norvégiens et étrangers dans cette zone stratégique.",
+     "full": true
+    },
+    {
+     "title": "En quête de nouveaux alliés européens, Marine Le Pen à Rome pour rencontrer Giorgia Meloni",
+     "titre": "En quête de nouveaux alliés européens, Marine Le Pen à Rome pour rencontrer Giorgia Meloni",
+     "link": "https://www.france24.com/fr/europe/20261206-en-qu%C3%AAte-de-nouveaux-alli%C3%A9s-europ%C3%A9ens-marine-le-pen-%C3%A0-rome-pour-rencontrer-giorgia-meloni",
+     "source": "France 24",
+     "resume": "Marine Le Pen rencontre Giorgia Meloni à Rome pour tenter de bâtir une « minorité de blocage » européenne en vue d'une éventuelle élection présidentielle. Malgré des convergences sur l'immigration et la sécurité, des désaccords persistent entre les deux responsables.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, l'exécutif cède sur le veto des maires pour sauver sa loi logement pendant que le RN envisage de contourner le Conseil constitutionnel. Ailleurs, le MI6 calme les tensions avec Moscou et dialogue avec Pékin, tandis que le Canada se rapproche de l'UE.",
+   "items": [
+    {
+     "title": "Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
+     "titre": "Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
+     "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
+     "source": "Le Monde Politique",
+     "resume": "L'équipe de Marine Le Pen étudie comment contourner une éventuelle censure du Conseil constitutionnel et recourir aux préfectures plutôt qu'aux mairies pour un référendum sur l'immigration en 2027. Tout en privilégiant un bras de fer politique, le RN refuse tout recul.",
+     "full": true
+    },
+    {
+     "title": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+     "titre": "Le Royaume-Uni ne cherche pas une « défaite stratégique » de la Russie, déclare la cheffe du renseignement britannique dans un discours rare",
+     "link": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "À Doha, la cheffe du MI6 Blaise Metreweli a démenti une fausse conversation sur Kaliningrad et assuré que Londres cherche la paix, non la « défaite stratégique » de la Russie. Elle a aussi prôné le dialogue avec Pékin face aux risques de l'IA.",
+     "full": true
+    },
+    {
+     "title": "Carney to be awarded prestigious European prize for advancing continental unity",
+     "titre": "Carney recevra un prestigieux prix européen pour son action en faveur de l'unité continentale",
+     "link": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Mark Carney recevra le prix Charlemagne 2027, une première pour un Canadien, en reconnaissance de l'Alliance pour l'avenir lancée avec l'UE. Ce partenariat, encore soumis au vote des parlements, vise des coopérations dans les paiements instantanés, le numérique, l'énergie et Erasmus+.",
+     "full": true
+    },
+    {
+     "title": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi",
+     "titre": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi",
+     "link": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Après l'échec en commission mixte paritaire, le ministre Vincent Jeanbrun soutient la suppression du droit de veto des maires sur les logements sociaux. Ce compromis vise à débloquer l'adoption du projet de loi à l'Assemblée nationale avant fin janvier.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
