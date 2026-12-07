@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Transition politique en Israël",
+   "resume": "Gadi Eisenkot, chef du parti Yashar, a annoncé la formation imminente d'un gouvernement d'urgence minoritaire pour remplacer Benjamin Netanyahu. Pour obtenir l'investiture de la Knesset lors d'un vote crucial, il cherche de nouveaux appuis politiques. Le bloc de Netanyahu appelle quant à lui les députés à rejeter cette coalition qu'il qualifie de fragile et contestée.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261207-gadi-eisenkot-pr%C3%A9sente-un-gouvernement-d-urgence-minoritaire-en-isra%C3%ABl"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss"
+    },
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "titre": "Alerte cryptographique et transition post-quantique",
+   "resume": "OpenAI et Anthropic ont révélé l'existence de faiblesses mathématiques fondamentales dans des systèmes cryptographiques actuels. Ces découvertes ont poussé la NSA à recommander une accélération de la transition vers la cryptographie post-quantique. En réaction, Google et Mozilla ont annoncé l'abandon de la courbe P-256 pour leurs certificats d'ici 2027.",
+   "sources": [
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/tech/2394107-ces-failles-ont-toujours-existe-openai-et-anthropic-en-disent-plus-sur-leurs-decouvertes-qui-inquietent-la-nsa.html"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa"
+    },
+    {
+     "source": "Hacker News",
+     "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    }
+   ]
+  },
+  {
+   "titre": "Extension des horaires de cotation à Wall Street",
+   "resume": "Cinq bourses américaines, dont le Nasdaq, ont lancé des sessions de cotation quasi continues 23 heures sur 24. Cette évolution vise à capter les flux des marchés asiatiques et à accroître la liquidité globale. Toutefois, certains analystes redoutent une volatilité accrue et des volumes réduits en dehors des heures d'ouverture traditionnelles.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Cryptanalyse",
+  "explication": "La cryptanalyse est l'étude des méthodes permettant de contourner la sécurité d'un système cryptographique pour en déchiffrer les messages ou en trouver les clés secrètes. Elle combine des mathématiques avancées, des statistiques et de la puissance de calcul pour identifier des failles dans la conception des algorithmes. En sécurité informatique, elle sert à évaluer la robustesse réelle des chiffrements avant qu'ils ne soient brisés par des attaquants. Elle fait l'actualité avec la découverte de faiblesses structurelles poussant à accélérer le passage au post-quantique.",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+  "source": "Le Monde Informatique"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Le triomphe de « La bola negra »",
+  "texte": "Le deuxième long-métrage des réalisateurs espagnols Javier Ambrossi et Javier Calvo a conquis le public du Festival de Cannes. Cette fresque sur l'amour homosexuel durant la guerre civile offre un souffle d'espoir au cinéma ibérique. La présence de la star Penélope Cruz a également contribué au retentissement de cette œuvre.",
+  "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/de-cannes-a-hollywood-le-phenomene-los-javis-realisateurs-de-la-bola-negra_6818764_4500055.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1941,
+  "titre": "L'attaque de Pearl Harbor",
+  "texte": "Le 7 décembre 1941, la marine impériale japonaise mène une attaque surprise contre la base américaine de Pearl Harbor à Hawaï. Cet événement tragique provoque des pertes massives au sein de la flotte et conduit directement les États-Unis à entrer dans la Seconde Guerre mondiale.",
+  "link": "https://fr.wikipedia.org/wiki/Territoire_d'Hawa%C3%AF",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Israël",
+  "capitale": "Jérusalem",
+  "texte": "Israël est un État du Proche-Orient situé sur la côte orientale de la mer Méditerranée, bordé notamment par le Liban, la Syrie, la Jordanie et l'Égypte. Le pays fait face à une transition politique majeure après l'annonce par Gadi Eisenkot de la formation d'un gouvernement d'urgence minoritaire destiné à remplacer Benjamin Netanyahu.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Israel_%28centered_orthographic_projection%29.svg/langfr-330px-Israel_%28centered_orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Isra%C3%ABl",
+  "link": "https://www.france24.com/fr/vid%C3%A9o/20261207-gadi-eisenkot-pr%C3%A9sente-un-gouvernement-d-urgence-minoritaire-en-isra%C3%ABl",
+  "source": "France 24"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "La sonde chinoise Tianwen-2 a réussi un prélèvement inédit sur l'astéroïde Kamo'oalewa, tandis que Wireshark déploie sa version 5.0 intégrant le suivi des processus.",
+   "items": [
+    {
+     "title": "Une prouesse technique : Tianwen-2 a réussi à récolter un échantillon sur un astéroïde avec une méthode jamais vue",
+     "titre": "Une prouesse technique : Tianwen-2 a réussi à récolter un échantillon sur un astéroïde avec une méthode jamais vue",
+     "link": "https://www.numerama.com/sciences/2394271-une-prouesse-technique-tianwen-2-a-reussi-a-recolter-un-echantillon-sur-un-asteroide-avec-une-methode-jamais-vue.html",
+     "source": "Numerama",
+     "resume": "La sonde chinoise Tianwen-2 a prélevé des roches à la surface de l'astéroïde Kamo'oalewa à l'aide d'un système combinant brosses et jet de gaz. La Chine devient ainsi le troisième pays à réussir une telle collecte.",
+     "full": true
+    },
+    {
+     "title": "Ces failles ont « toujours existé » : OpenAI et Anthropic en disent plus sur leurs découvertes qui inquiètent la NSA",
+     "titre": "Ces failles ont « toujours existé » : OpenAI et Anthropic en disent plus sur leurs découvertes qui inquiètent la NSA",
+     "link": "https://www.numerama.com/tech/2394107-ces-failles-ont-toujours-existe-openai-et-anthropic-en-disent-plus-sur-leurs-decouvertes-qui-inquietent-la-nsa.html",
+     "source": "Numerama",
+     "resume": "OpenAI et Anthropic ont confirmé que leurs chercheurs ont découvert des faiblesses mathématiques fondamentales dans certains systèmes cryptographiques. Les deux labos avancent leur migration vers la cryptographie post-quantique au premier semestre 2027.",
+     "full": true
+    },
+    {
+     "title": "Wireshark 5.0 relie enfin chaque paquet reçu ou envoyé à son processus",
+     "titre": "Wireshark 5.0 relie enfin chaque paquet reçu ou envoyé à son processus",
+     "link": "https://next.ink/272444/wireshark-5-0-relie-enfin-chaque-paquet-recu-ou-envoye-a-son-processus/",
+     "source": "Next",
+     "resume": "Wireshark passe en version 5.0 avec l'introduction d'un profil processes permettant d'associer chaque paquet réseau à son PID et nom de processus hôte. Cette mouture apporte aussi des profils imbriqués et un outil de thèmes.",
+     "full": true
+    },
+    {
+     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "titre": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+     "source": "Hacker News",
+     "resume": "Des responsables du commerce américain, dont Howard Lutnick, auraient entravé des enquêtes sur l'exportation de puces Nvidia vers la Chine. Des enquêteurs ont ainsi contacté le FBI face à des dossiers bloqués en interne.",
+     "full": true
+    },
+    {
+     "title": "☕️ WhatsApp active les discussions de groupe avec les messageries tierces dans l’UE",
+     "titre": "☕️ WhatsApp active les discussions de groupe avec les messageries tierces dans l’UE",
+     "link": "https://next.ink/brief-article/whatsapp-active-les-discussions-de-groupe-avec-les-messageries-tierces-dans-lue/",
+     "source": "Next",
+     "resume": "En conformité avec le DMA, WhatsApp permet désormais d'inclure des applications tierces dans ses discussions de groupe. La messagerie Balsio est la première à intégrer cette fonctionnalité pour ses utilisateurs.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les discussions sur la conception d'interfaces par IA soulignent la récurrence de tics visuels, s'accompagnant d'une intégration facilitée des commandes d'intelligence artificielle dans Datasette.",
+   "items": [
+    {
+     "title": "LLM UI Smells & How to Avoid Them",
+     "titre": "LLM UI Smells & How to Avoid Them",
+     "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+     "source": "Simon Willison",
+     "resume": "Taylor Finley a regroupé les tics visuels récurrents générés par les IA lors de la conception d'interfaces utilisateur. Ces indices permettent d'identifier et d'auditer les productions automatiques.",
+     "full": true
+    },
+    {
+     "title": "datasette-llm 0.2a0",
+     "titre": "datasette-llm 0.2a0",
+     "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+     "source": "Simon Willison",
+     "resume": "La mise à jour de datasette-llm intègre une sous-commande permettant d'accéder directement à toutes les fonctionnalités standard d'LLM depuis Datasette. Cela simplifie la configuration des clés API sans dépendre du $PATH.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "De nouvelles vulnérabilités critiques touchent Microsoft Exchange et Azure, tandis que le FBI alerte sur l'utilisation malveillante du framework d'IA agentique Artex.",
+   "items": [
+    {
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "titre": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+     "source": "The Hacker News",
+     "resume": "Une faille zero-day non corrigée touchant l'interface Outlook Web Access de Microsoft Exchange Server est actuellement exploitée par des attaquants. Cette vulnérabilité de type XSS permet d'exécuter du code JavaScript à distance.",
+     "full": true
+    },
+    {
+     "title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+     "titre": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+     "source": "Le Monde Informatique",
+     "resume": "À la suite des alertes de la NSA sur des avancées en cryptanalyse, Google arrêtera de reconnaître les certificats basés sur la courbe ECDSA P-256 dans Chrome dès mars 2027. Cette décision pousse les entreprises à renouveler leurs infrastructures.",
+     "full": true
+    },
+    {
+     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+     "titre": "CISA warns of actively exploited Microsoft Azure vulnerability",
+     "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+     "source": "BleepingComputer",
+     "resume": "La CISA a ordonné de corriger une vulnérabilité critique dans l'API Management d'Azure exploitée pour dérober des identifiants et des secrets. Microsoft a déjà atténué le risque et invite les clients à réinitialiser leurs clés.",
+     "full": true
+    },
+    {
+     "title": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+     "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+     "source": "Le Monde Informatique",
+     "resume": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique open source Artex pour infiltrer des systèmes fédéraux américains. Le FBI a publié une alerte sur ces menaces automatisées.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "L'Union européenne assouplit ses règles sur les fusions pour favoriser les champions continentaux, alors que l'Allemagne traverse une grave crise industrielle.",
+   "items": [
+    {
+     "title": "L’UE assouplit ses règles sur les fusions des entreprises pour faciliter l’émergence de « champions mondiaux »",
+     "titre": "L’UE assouplit ses règles sur les fusions des entreprises pour faciliter l’émergence de « champions mondiaux »",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/07/l-ue-assouplit-ses-regles-sur-les-fusions-des-entreprises-pour-faciliter-l-emergence-de-champions-mondiaux_6819098_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "L'Union européenne a révisé son droit de la concurrence pour faciliter les fusions et acquisitions à compter de janvier 2027. Bruxelles souhaite ainsi soutenir la résilience, l'innovation et la compétitivité face aux États-Unis et à la Chine.",
+     "full": true
+    },
+    {
+     "title": "Economists expect back-to-back rate rises from Fed, FT poll shows",
+     "titre": "Economists expect back-to-back rate rises from Fed, FT poll shows",
+     "link": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Les analystes s'attendent à ce que la Réserve fédérale procède à des hausses successives de ses taux directeurs. Les responsables évaluent l'impact d'une inflation persistante malgré la volatilité des marchés boursiers.",
+     "full": false
+    },
+    {
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "titre": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Cinq bourses américaines, dont le Nasdaq, lancent des transactions quasi continues 23 heures sur 24 pour répondre à la demande asiatique. Certains investisseurs redoutent toutefois une baisse de liquidité et une volatilité accrue.",
+     "full": true
+    },
+    {
+     "title": "\"Nous avons perdu l'équivalent de la production industrielle polonaise\": le patron de l'industrie allemande alerte sur l'ampleur du décrochage de son pays",
+     "titre": "\"Nous avons perdu l'équivalent de la production industrielle polonaise\": le patron de l'industrie allemande alerte sur l'ampleur du décrochage de son pays",
+     "link": "https://www.bfmtv.com/economie/entreprises/industries/nous-avons-perdu-l-equivalent-de-la-production-industrielle-polonaise-le-patron-de-l-industrie-allemande-alerte-sur-l-ampleur-du-decrochage-de-son-pays_AV-202612070403.html",
+     "source": "BFM Business",
+     "resume": "Le président de la Fédération des industries allemandes alerte sur un recul massif de la production et des emplois industriels depuis 2019. Il réclame un plan d'urgence pour redresser la compétitivité du pays.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Le Premier ministre thaïlandais affronte un vote de défiance, des heurts endeuillent la Papouasie indonésienne, et un avion américain s'écrases près d'Ormuz.",
+   "items": [
+    {
+     "title": "Gadi Eisenkot présente un \"gouvernement d'urgence\" minoritaire en Israël",
+     "titre": "Gadi Eisenkot présente un \"gouvernement d'urgence\" minoritaire en Israël",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261207-gadi-eisenkot-pr%C3%A9sente-un-gouvernement-d-urgence-minoritaire-en-isra%C3%ABl",
+     "source": "France 24",
+     "resume": "Gadi Eisenkot a annoncé son intention de soumettre à la Knesset un gouvernement d'urgence minoritaire. Cette formation doit encore obtenir l'approbation des députés pour se maintenir.",
+     "full": false
+    },
+    {
+     "title": "Derrière les émeutes meurtrières en Papouasie indonésienne, un conflit indépendantiste oublié et des années de frustrations et d’injustices",
+     "titre": "Derrière les émeutes meurtrières en Papouasie indonésienne, un conflit indépendantiste oublié et des années de frustrations et d’injustices",
+     "link": "https://www.lemonde.fr/international/article/2026/12/07/derriere-les-emeutes-meurtrieres-en-papouasie-indonesienne-un-conflit-independantiste-oublie-et-des-annees-de-frustrations-et-d-injustice_6819084_3210.html",
+     "source": "Le Monde International",
+     "resume": "Des émeutes meurtrières ont éclaté en Papouasie indonésienne à la suite d'une fausse information et de tensions lors de manifestations indépendantistes. Au moins 62 personnes ont été tuées dans ce territoire marqué par des décennies de conflits.",
+     "full": true
+    },
+    {
+     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "titre": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Un avion de chasse américain s'est écrasé près du détroit d'Ormuz à la suite d'un tir ami de l'armée américaine. Le pilote a pu s'éjecter et a été secouru sains et saufs.",
+     "full": true
+    },
+    {
+     "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+     "titre": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+     "link": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Le Parlement thaïlandais a ouvert un débat de défiance contre le Premier ministre Anutin Charnvirakul. L'opposition l'accuse notamment de corruption et de mauvaise gestion économique.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Sébastien Lecornu mise sur un 49.3 négocié pour le budget, un plan climat de 50 milliards est lancé, et le procès d'un scientifique visé pour ingérence menace de s'effondrer au Canada.",
+   "items": [
+    {
+     "title": "Sébastien Lecornu mise sur un 49.3 négocié pour faire adopter le budget 2027 et éviter la censure",
+     "titre": "Sébastien Lecornu mise sur un 49.3 négocié pour faire adopter le budget 2027 et éviter la censure",
+     "link": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/sebastien-lecornu-mise-sur-un-49-3-negocie-pour-faire-adopter-le-budget-2027-et-eviter-la-censure_8295329.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Sébastien Lecornu prépare l'adoption du budget 2027 via un 49.3 négocié intégrant des mesures en faveur de la jeunesse. Le gouvernement renonce à faire peser des efforts sur les retraités pour écarter une motion de censure.",
+     "full": true
+    },
+    {
+     "title": "Écoles, hôpitaux, logements… Un plan climat à 50 milliards d'euros pour faire face au réchauffement climatique",
+     "titre": "Écoles, hôpitaux, logements… Un plan climat à 50 milliards d'euros pour faire face au réchauffement climatique",
+     "link": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/ecoles-hopitaux-logements-un-plan-climat-a-50-milliards-d-euros-pour-faire-face-au-rechauffement-climatique_8318028.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Le gouvernement lance un plan climat de 50 milliards d'euros sur cinq ans pour adapter la France à un réchauffement supérieur à 4 °C. Les écoles, les hôpitaux et les logements sociaux seront prioritairement équipés contre les fortes chaleurs.",
+     "full": true
+    },
+    {
+     "title": "Chinese foreign interference prosecution could collapse after RCMP repeatedly bungles records",
+     "titre": "Chinese foreign interference prosecution could collapse after RCMP repeatedly bungles records",
+     "link": "https://www.cbc.ca/news/canada/ottawa/chinese-foreign-interference-prosecution-could-collapse-after-rcmp-repeatedly-bungles-records-9.7442234?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Le procès pour ingérence étrangère visant le chercheur Dennis Lu est menacé d'annulation après que la GRC a omis de divulguer des milliers de documents. Cette défaillance procédurale compromet le droit à une défense pleine et entière.",
+     "full": true
+    },
+    {
+     "title": "Kallas accuses Kushner of absorbing ‘all the Russian narratives’ on Ukraine",
+     "titre": "Kallas accuses Kushner of absorbing ‘all the Russian narratives’ on Ukraine",
+     "link": "https://www.politico.eu/article/eu-kaja-kallas-accuses-jared-kushner-absorbing-russia-narratives-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "La cheffe de la diplomatie européenne Kaja Kallas a vivement critiqué l'émissaire américain Jared Kushner, l'accusant de reprendre les arguments de Moscou. Elle a également qualifié les relations transatlantiques de très difficiles.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
