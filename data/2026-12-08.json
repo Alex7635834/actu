@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Premières images du télescope spatial Roman de la NASA",
+   "resume": "Lancé fin août vers le point L2 à 1,5 million de kilomètres, le télescope Nancy Grace Roman a livré sept premiers clichés, dont la nébuleuse de la Carène et le centre galactique. Son champ 100 fois plus vaste que Hubble doit sonder l'énergie noire et révéler plus de 100 000 exoplanètes. Les sources divergent légèrement sur son arrivée exacte en orbite : achevée selon la BBC, mais nécessitant encore une poussée mardi d'après Ars Technica.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+    },
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-la-nasa-d%C3%A9voile-des-images-in%C3%A9dites-prises-%C3%A0-1-5-million-de-kilom%C3%A8tres-de-la-terre"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Élection en Saxe-Anhalt : l'AfD échoue d'une voix au premier tour",
+   "resume": "En Saxe-Anhalt, le candidat d'extrême droite Ulrich Siegmund a recueilli mardi 41 voix sur 83 au premier tour pour diriger le Land, manquant la majorité absolue d'un suffrage. Ce scrutin secret révèle le soutien d'au moins deux députés extérieurs, laissant incertaine l'identité des transfuges et une éventuelle rupture du cordon sanitaire CDU. La suite diverge entre un second vote imminent ou sous une semaine, voire une dissolution avant un troisième tour à la majorité simple.",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-le-candidat-de-l-afd-echoue-au-premier-tour-de-l-election-du-ministre-president-du-land_6819455_3210.html"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-%C3%A0-la-t%C3%AAte-d-un-land-un-tournant-historique-pour-l-allemagne"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/germanys-far-right-fails-to-win-state-government-vote/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  },
+  {
+   "titre": "Failles cryptographiques découvertes par l'IA : accélération vers le post-quantique",
+   "resume": "À l'aide de modèles inédits, OpenAI et Anthropic ont identifié des faiblesses mathématiques préexistantes dans certains chiffrements d'Internet, incitant la NSA à presser la migration post-quantique. Les deux laboratoires avancent leur transition à début 2027 en assurant que les normes du NIST restent sûres. Néanmoins, le secret sur les algorithmes visés et les ressources nécessaires nourrit des appréciations divergentes sur l'urgence, l'ANSSI écartant tout impact pratique immédiat face aux alertes américaines.",
+   "sources": [
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques"
+    },
+    {
+     "source": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+    },
+    {
+     "source": "Next",
+     "link": "https://next.ink/272581/chiffrement-faut-il-paniquer-maintenant-ou-plus-tard/"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Cross-site scripting (XSS)",
+  "explication": "Le cross-site scripting (XSS) est une faille de sécurité web permettant à un attaquant d'injecter du code JavaScript malveillant dans une application légitime. Il survient lorsque l'application restitue des données entrantes sans les filtrer ni les échapper correctement. Le navigateur de la victime exécute alors ce script avec les droits de sa session authentifiée, exposant ses données. On en parle aujourd'hui car une faille XSS critique est activement exploitée dans Outlook Web Access via un simple e-mail.",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+  "source": "Le Monde Informatique"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "« L’Odyssée » de Christopher Nolan domine les nominations des Golden Globes",
+  "texte": "L'adaptation d'Homère par Christopher Nolan, « L'Odyssée », domine les nominations aux Golden Globes avec neuf citations, incluant meilleur film dramatique, réalisateur, Matt Damon et Anne Hathaway. Tourné intégralement en IMAX 70 mm, le long-métrage devance « La Bola Negra » et « L'Invitation », chacun crédité de sept nominations. La cérémonie du 10 janvier à Los Angeles fait figure d'antichambre des Oscars attendus le 14 mars.",
+  "link": "https://www.lemonde.fr/culture/article/2026/12/07/golden-globes-l-odyssee-de-christopher-nolan-s-impose-comme-le-grand-favori-avec-neuf-nominations_6819133_3246.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1991,
+  "titre": "Création de la Communauté des États indépendants",
+  "texte": "Les 7 et 8 décembre 1991, la Russie, la Biélorussie et l'Ukraine signent l'accord de Minsk en Biélorussie, à la résidence Viskouly. D'abord conçu comme une Union des États souverains, le texte fonde la Communauté des États indépendants sur les cendres d'une URSS en déliquescence jusqu'au 25 décembre suivant. Cette organisation intergouvernementale a réuni neuf des quinze anciennes républiques soviétiques.",
+  "link": "https://fr.wikipedia.org/wiki/Communaut%C3%A9_des_%C3%89tats_ind%C3%A9pendants",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Allemagne",
+  "capitale": "Berlin",
+  "texte": "Située en Europe centrale, la République fédérale d'Allemagne s'ouvre au nord sur les mers du Nord et Baltique et jouxte neuf voisins, dont le Danemark, la Pologne, l'Autriche, la Suisse et la France. Le pays fait l'actualité le 8 décembre avec l'élection du ministre-président en Saxe-Anhalt, dans l'est. Le candidat de l'AfD, Ulrich Siegmund, y a échoué d'une voix au premier tour pour devenir le premier dirigeant d'extrême droite d'un Land depuis 1945.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/EU-Germany.svg/langfr-330px-EU-Germany.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Allemagne",
+  "link": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-le-candidat-de-l-afd-echoue-au-premier-tour-de-l-election-du-ministre-president-du-land_6819455_3210.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "L'essor de l'IA et du calcul intensif redistribue les priorités industrielles : Micron délaisse la mémoire mobile pour les SSD de datacenters, tandis que Bruxelles encadre désormais AWS et Azure sous le DMA. Parallèlement, l'innovation matérielle attire des capitaux massifs, de Blue Origin à l'imagerie cérébrale quantique.",
+   "items": [
+    {
+     "title": "☕️ DMA : Amazon Web Services et Microsoft Azure sont désormais des contrôleurs d’accès",
+     "titre": "☕️ DMA : Amazon Web Services et Microsoft Azure sont désormais des contrôleurs d’accès",
+     "link": "https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces/",
+     "source": "Next",
+     "resume": "La Commission européenne a désigné le 8 décembre les deux géants du cloud via une appréciation qualitative, malgré des seuils quantitatifs non atteints. Cette décision vise à limiter le verrouillage des clients et faciliter la migration, tandis qu'Amazon annonce un recours en justice.",
+     "full": true
+    },
+    {
+     "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+     "titre": "Voici les premières photos du nouveau télescope spatial Roman de la NASA",
+     "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+     "source": "The Verge",
+     "resume": "Lancé en août, le télescope Nancy Grace Roman a livré sept premiers clichés de galaxies, nébuleuses et du centre de la Voie lactée. Ces images préfigurent des relevés capables d'étudier l'énergie noire et de révéler plus de 100 000 exoplanètes.",
+     "full": true
+    },
+    {
+     "title": "Micron délaisse le stockage des smartphones pour les SSD de l’IA",
+     "titre": "Micron délaisse le stockage des smartphones pour les SSD de l’IA",
+     "link": "https://next.ink/272695/micron-delaisse-le-stockage-des-smartphones-pour-les-ssd-de-lia/",
+     "source": "Next",
+     "resume": "Le fabricant de mémoire se retire presque entièrement du marché de la NAND mobile pour privilégier les centres de données, à plus forte marge. Si Micron continue de fournir de la RAM mobile haut de gamme, ce retrait risque d'alimenter la hausse des prix du stockage.",
+     "full": true
+    },
+    {
+     "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+     "titre": "Blue Origin de Bezos lève 10 milliards de dollars auprès de grands noms de la Silicon Valley et de Wall Street",
+     "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+     "source": "TechCrunch",
+     "resume": "L'entreprise spatiale obtient pour sa première levée externe plus de 10 milliards de dollars à une valorisation dépassant 140 milliards, avec Amazon, Nvidia et OpenAI parmi les investisseurs. Ces fonds financeront l'accélération du programme New Glenn, dont le prochain vol est repoussé à 2027.",
+     "full": true
+    },
+    {
+     "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+     "titre": "Découvrez le microscope quantique à diamant — il pourrait bientôt observer l'intérieur de votre cerveau",
+     "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+     "source": "TechCrunch",
+     "resume": "La start-up Lucid Matter a reçu une bourse de 1,5 million de dollars de la NSF pour adapter le microscope quantique à diamant à l'imagerie cérébrale. En détectant d'infimes champs magnétiques neuronaux sans blindage lourd, ces capteurs pourraient démocratiser le suivi cérébral en temps réel.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Alors que les géants s'organisent autour de standards d'agents interopérables et de modèles ouverts compacts comme chez Cohere, la maîtrise des systèmes divise. OpenAI réclame des limites mondiales contre une course incontrôlable, pendant que Tidal purge son catalogue de millions de morceaux générés par IA.",
+   "items": [
+    {
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "titre": "Nvidia, Microsoft et OpenAI s'associent pour connecter les agents d'IA",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "source": "The Verge AI",
+     "resume": "Avec Notion, ces entreprises lancent l'initiative Interoperable Context afin d'adopter et d'étendre des standards communs comme le Model Context Protocol. Cela permettra aux agents d'IA de partager compétences, plugins et instructions entre plateformes sans que les utilisateurs aient à les réentraîner.",
+     "full": true
+    },
+    {
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "titre": "Le directeur scientifique d’OpenAI : « Nous devons établir un point d’arrêt »",
+     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "source": "MIT Technology Review",
+     "resume": "Jakub Pachocki s'inquiète d'une course aux armements en IA menant à des systèmes incontrôlables et propose la perplexité pour mesurer les progrès entre laboratoires. Il appelle à une coordination internationale fixant des limites strictes, craignant qu'un ralentissement unilatéral ne profite aux concurrents.",
+     "full": true
+    },
+    {
+     "title": "Cohere updates its open source transcription model, launches a nano version",
+     "titre": "Cohere met à jour son modèle de transcription open source et lance une version nano",
+     "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "source": "TechCrunch AI",
+     "resume": "L'entreprise canadienne lance Transcribe 2 à 2 milliards de paramètres, doté d'horodatages par mot et d'un taux d'erreur réduit, ainsi qu'une version Nano de 450 millions exécutable localement. Cette avancée offre aux développeurs une alternative ouverte compétitive face aux solutions propriétaires.",
+     "full": true
+    },
+    {
+     "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+     "titre": "Tidal supprime 29 millions de chansons générées par IA que personne n'a demandées",
+     "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+     "source": "Ars Technica AI",
+     "resume": "Dès le 9 décembre, la plateforme va retirer les titres jugés intégralement générés par IA grâce au détecteur d'Ircam Amplify, alors que 85 000 morceaux arrivent chaque jour dont 96 % restent inécoutés. Tidal espère ainsi se démarquer par un catalogue uniquement humain.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les chaînes logicielles et d'accès distant restent sous haute tension : HashiCorp fige ses sorties après une intrusion dans son CI, tandis que Microsoft atténue en urgence une faille Exchange exploitée. TeamViewer corrige de son côté une vulnérabilité critique de score maximal menaçant les environnements d'entreprise.",
+   "items": [
+    {
+     "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+     "titre": "HashiCorp exhorte les utilisateurs à suspendre les mises à jour automatiques de Terraform et Vault après une attaque CI",
+     "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+     "source": "The Hacker News",
+     "resume": "Des comptes d'automatisation compromis ont poussé du code malveillant vers douze dépôts GitHub de HashiCorp durant six heures, exposant potentiellement des identifiants de signature et de publication. Aucune compromission des versions publiées n'est avérée, mais l'éditeur restreint ses sorties par précaution.",
+     "full": true
+    },
+    {
+     "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+     "titre": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+     "source": "Le Monde Informatique",
+     "resume": "Divulguée le 6 décembre sans correctif disponible, la faille XSS CVE-2026-145693 (CVSS 9,3) vise Outlook Web Access sur les serveurs Exchange sur site via un simple e-mail. Microsoft réactive une mesure d'atténuation antérieure pour bloquer ces risques d'espionnage et de fraude.",
+     "full": true
+    },
+    {
+     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+     "titre": "TeamViewer alerte sur une faille critique de score CVSS 10.0 permettant une exécution de code à distance",
+     "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+     "source": "The Hacker News",
+     "resume": "L'éditeur a corrigé d'urgence la faille CVE-2026-125690 affectant presque toutes ses versions et restreint temporairement les nouvelles connexions côté serveur. Sans exploitation avérée pour l'heure, les experts appellent à patcher immédiatement ces outils très ciblés par les attaquants.",
+     "full": true
+    },
+    {
+     "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+     "titre": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+     "source": "Le Monde Informatique",
+     "resume": "Grâce à des modèles inédits, les deux laboratoires ont décelé des faiblesses mathématiques dans certains mécanismes de chiffrement Internet, sans affecter les standards post-quantiques du NIST. Ils avancent leur propre migration au premier semestre 2027 et restreignent l'accès à ces travaux.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Les tensions géopolitiques et financières pèsent sur les stratégies industrielles, entre l'accord confidentiel de Nvidia révélé au Congrès américain et la flambée des exportations chinoises malgré les droits de douane. En parallèle, Tesla et SpaceX abandonnent leur projet de fusion, alors que la BCE somme la France d'assainir son budget.",
+   "items": [
+    {
+     "title": "Tesla, SpaceX call off possible merger after talks fail",
+     "titre": "Tesla et SpaceX annulent une éventuelle fusion après l'échec des discussions",
+     "link": "https://www.cbc.ca/news/business/tesla-spacex-merger-talks-fail-9.7451043?cmp=rss",
+     "source": "CBC Business",
+     "resume": "Les comités spéciaux des deux groupes d'Elon Musk n'ont pas trouvé d'accord sur les modalités, notamment la valorisation, mettant fin au projet de fusion record. À l'ouverture lundi, l'action Tesla a plongé de plus de 11 % à 364,57 dollars.",
+     "full": true
+    },
+    {
+     "title": "« Une intervention de la Banque centrale européenne ne se justifie pas en cas d’absence de plan budgétaire solide en France », estime Philip Lane, chef économiste de la BCE",
+     "titre": "« Une intervention de la Banque centrale européenne ne se justifie pas en cas d’absence de plan budgétaire solide en France », estime Philip Lane, chef économiste de la BCE",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "En visite à Paris, Philip Lane prévient que la BCE n'aiderait la France qu'en cas de panique injustifiée des marchés, excluant toute annulation de dette. Il estime que Paris doit assainir ses finances, tandis que l'IA soutient la demande industrielle européenne.",
+     "full": true
+    },
+    {
+     "title": "China’s exports jump by a third despite pushback from EU and US",
+     "titre": "Les exportations chinoises bondissent d'un tiers malgré les réticences de l'UE et des États-Unis",
+     "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Les exportations de la Chine ont progressé d'un tiers malgré l'opposition commerciale de l'Union européenne et des États-Unis. Cette hausse survient alors qu'un rapport indique que les nouveaux droits de douane de Donald Trump affecteront Pékin plus durement que d'autres partenaires.",
+     "full": false
+    },
+    {
+     "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+     "titre": "Nvidia a conclu un accord « non public » avec la Chine, a déclaré l'avocat de l'entreprise au Congrès",
+     "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Le directeur juridique Tim Teter a révélé aux élus américains que Nvidia avait accepté des clauses confidentielles pour obtenir l'aval chinois sur le rachat de Mellanox en 2020. Son audition met aussi en lumière des divergences avec Jensen Huang concernant la sécurité des déplacements en Chine.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Sur fond de crises sécuritaires et économiques durables, le Pakistan a frappé l'Afghanistan après des attaques frontalières tandis que la Syrie reste ravagée par la pauvreté. À Washington, la menace d'un shutdown pousse le Pentagone à envisager le retrait de troupes d'Europe et l'arrêt du soutien à Kiev.",
+   "items": [
+    {
+     "title": "Saxe-Anhalt : Ulrich Siegmund, le candidat de l’AfD, échoue au premier tour de l’élection du ministre-président du Land",
+     "titre": "Saxe-Anhalt : Ulrich Siegmund, le candidat de l’AfD, échoue au premier tour de l’élection du ministre-président du Land",
+     "link": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-le-candidat-de-l-afd-echoue-au-premier-tour-de-l-election-du-ministre-president-du-land_6819455_3210.html",
+     "source": "Le Monde International",
+     "resume": "Le candidat d'extrême droite a obtenu 41 voix le 8 décembre, à un suffrage de la majorité absolue, bénéficiant d'au moins deux voix hors de son groupe. Un deuxième tour doit se tenir pour déterminer s'il deviendra le premier dirigeant AfD d'un Land.",
+     "full": true
+    },
+    {
+     "title": "La Syrie d'Ahmed al-Charaa face au défi de l'unité et de la pauvreté",
+     "titre": "La Syrie d'Ahmed al-Charaa face au défi de l'unité et de la pauvreté",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-la-syrie-d-ahmed-al-charaa-face-au-d%C3%A9fi-de-l-unit%C3%A9-et-de-la-pauvret%C3%A9",
+     "source": "France 24",
+     "resume": "Deux ans après la chute de Bachar al-Assad, la Syrie dirigée par Ahmed al-Charaa demeure morcelée et exsangue économiquement. Selon les estimations de l'ONU, près de 90 % de la population vit sous le seuil de pauvreté.",
+     "full": false
+    },
+    {
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "titre": "Le Pentagone se prépare à retirer des troupes d'Europe et à suspendre l'aide à l'Ukraine en cas de shutdown américain",
+     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Un projet de directive de Pete Hegseth prévoit de redéployer des forces américaines basées en Europe et de geler le soutien à Kiev faute d'accord budgétaire d'ici vendredi. Cette menace accentue la pression sur le Congrès pour éviter une paralysie fédérale samedi.",
+     "full": true
+    },
+    {
+     "title": "Le Pakistan annonce avoir mené un bombardement en Afghanistan et affirme avoir tué plus de 30 personnes",
+     "titre": "Le Pakistan annonce avoir mené un bombardement en Afghanistan et affirme avoir tué plus de 30 personnes",
+     "link": "https://www.lemonde.fr/international/article/2026/12/08/le-pakistan-annonce-avoir-mene-un-bombardement-en-afghanistan-et-affirme-avoir-tue-plus-de-30-personnes_6819456_3210.html",
+     "source": "Le Monde International",
+     "resume": "Islamabad a revendiqué le 8 décembre une frappe nocturne en Afghanistan contre un site jugé terroriste, tandis que Kaboul déplore trois soldats tués. Ce raid succède à une attaque au Baloutchistan et ravive un conflit frontalier meurtrier.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Les équilibres exécutifs se recomposent : l'opposition israélienne rassemble une majorité pour écarter Netanyahou et les libéraux canadiens percent en terres conservatrice et bloquiste. Pendant que Sébastien Lecornu prépare un possible 49.3 budgétaire, Donald Trump lie le sort de l'Ukraine à l'invitation de Zelensky au G20.",
+   "items": [
+    {
+     "title": "Trump tells Zelenskyy it’s his war to end — and snubs him for the G20",
+     "titre": "Trump dit à Zelensky qu'il lui revient de mettre fin à la guerre — et l'écarte du G20",
+     "link": "https://www.politico.eu/article/donald-trump-volodymyr-zelenskyy-g20-snub-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "Donald Trump conditionne l'invitation de Volodymyr Zelensky au sommet du G20 à Miami à la fin du conflit ukrainien. Alors que la Russie y est conviée sans Poutine, le président américain renvoie Kiev et Moscou dos à dos.",
+     "full": true
+    },
+    {
+     "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "titre": "Gadi Eisenkot sur le point de devenir le nouveau Premier ministre d'Israël. Et Chuck Schumer ne briguera pas de réélection",
+     "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "source": "NPR Politics",
+     "resume": "En Israël, le chef de l'opposition Gadi Eisenkot a réuni une coalition pour évincer Benyamin Netanyahou juste avant l'échéance de minuit. Aux États-Unis, le sénateur démocrate Chuck Schumer annonce sa retraite politique pour 2028, tandis que Mike Waltz deviendra porte-parole de la Maison-Blanche.",
+     "full": true
+    },
+    {
+     "title": "Liberals pull off an upset with big byelection wins in Conservative and Bloc ridings",
+     "titre": "Les libéraux créent la surprise avec d'importantes victoires partielles dans des circonscriptions conservatrice et bloquiste",
+     "link": "https://www.cbc.ca/news/politics/liberals-pull-off-an-upset-with-big-byelection-wins-in-conservative-and-bloc-ridings-9.7452122?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Le Parti libéral de Mark Carney a ravi lundi deux sièges à l'opposition, dont le bastion conservateur de Brantford-Brant South en Ontario, fragilisant Pierre Poilievre. En parallèle, le NPD s'est imposé dans Laurier—Sainte-Marie, signalant une érosion libérale à gauche.",
+     "full": true
+    },
+    {
+     "title": "Budget de la « Sécu » : le gouvernement ajuste sa copie avant un possible 49.3",
+     "titre": "Budget de la « Sécu » : le gouvernement ajuste sa copie avant un possible 49.3",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/08/budget-de-la-secu-le-gouvernement-ajuste-sa-copie-avant-un-possible-49-3_6819441_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Avant l'examen du projet de budget de la Sécurité sociale pour 2027 le 8 décembre, le premier ministre Sébastien Lecornu a annoncé plusieurs retouches au texte. Les députés s'attendent à un recours rapide à l'article 49.3 sur les volets recettes puis dépenses.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
