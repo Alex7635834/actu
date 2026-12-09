@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Vague de licenciements chez Spotify",
+   "resume": "Spotify a annoncé le licenciement d'environ 400 salariés, soit 5 % de ses effectifs, et envisage jusqu'à 250 départs supplémentaires en 2027 après consultation des instances représentatives. Le groupe ferme son antenne aux Pays-Bas et réduit ses équipes d'ingénierie en Allemagne. La direction justifie ces coupes par les bouleversements technologiques actuels, notamment l'essor de l'intelligence artificielle générative dans la musique, en dépit d'un chiffre d'affaires et d'un nombre d'utilisateurs en progression.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce"
+    },
+    {
+     "source": "Le Monde Économie",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/09/spotify-supprime-400-postes-et-envisage-d-autres-reductions-d-effectifs-en-2027_6819766_3234.html"
+    }
+   ]
+  },
+  {
+   "titre": "Un Patch Tuesday massif chez Microsoft",
+   "resume": "Microsoft a publié sa mise à jour de sécurité de décembre, corrigeant plus de 1 300 vulnérabilités — un volume record porté par l'analyse automatisée par IA. Plus d'une centaine de failles sont classées critiques, avec plusieurs vulnérabilités activement exploitées touchant Windows, IIS et Exchange. Les décomptes totaux varient toutefois selon les sources entre 1 326 et plus de 1 500 failles, tandis que certaines versions anciennes d'Exchange ne recevront aucun correctif définitif.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/273006/patch-tuesday-plus-de-1-300-failles-corrigees-par-microsoft-le-8-decembre/"
+    },
+    {
+     "source": "Krebs on Security",
+     "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    },
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+    }
+   ]
+  },
+  {
+   "titre": "Microsoft réclame un encadrement strict de l'IA",
+   "resume": "Face aux risques d'emballement des modèles avancés et à l'apparition de comportements opaques comme le « neuralese », les dirigeants de Microsoft appellent le Congrès américain à légiférer d'urgence en 2027. Ils proposent d'instaurer des contrôles étatiques stricts et des mécanismes d'arrêt d'urgence. Certains observateurs s'interrogent toutefois sur la sincérité du groupe et la faisabilité politique de telles mesures, alors que les poursuites judiciaires liées au détournement de puces vers la Chine illustrent l'intensité de la compétition mondiale.",
+   "sources": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html"
+    },
+    {
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+     "source": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Syncjacking",
+  "explication": "Le syncjacking est une technique d'élévation de privilèges ciblant les architectures hybrides qui synchronisent un annuaire local Active Directory avec Microsoft Entra ID dans le cloud. En exploitant les mécanismes de correspondance d'identités, un attaquant disposant de droits d'écriture en local peut associer son compte à un profil administrateur distant. Cette manipulation lui permet d'obtenir un contrôle total sur le tenant cloud sans requérir d'interaction utilisateur. Microsoft vient de corriger une vulnérabilité critique permettant d'exécuter cette usurpation.",
+  "link": "",
+  "source": ""
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Viendra la révolution",
+  "texte": "La réalisatrice iranienne Pegah Ahangarani signe le documentaire « Viendra la révolution », qui retrace l'histoire contemporaine de l'Iran à travers la mémoire de sa famille. Découpé en cinq chapitres incarnés par des proches, le film explore les blessures intimes causées par la dictature. Cette sortie en salles illustre la vitalité des récits mémoriels dans le cinéma d'auteur actuel.",
+  "link": "https://www.lemonde.fr/cinema/article/2026/12/09/les-films-a-l-affiche-viendra-la-revolution-wildwood-mariage-au-gout-d-orange-changer-l-eau-des-fleurs_6819720_3476.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1905,
+  "titre": "Séparation des Églises et de l'État",
+  "texte": "Le 9 décembre 1905, la France adopte la loi relative à la séparation des Églises et de l'État portée par Aristide Briand. Ce texte met fin au régime concordataire et instaure la laïcité républicaine en garantissant le libre exercice des cultes sans en subventionner aucun. Il constitue l'acte fondateur de la sécularisation institutionnelle du pays après plusieurs décennies de débats passionnés.",
+  "link": "https://fr.wikipedia.org/wiki/Loi_du_9_d%C3%A9cembre_1905_concernant_la_s%C3%A9paration_des_%C3%89glises_et_de_l'%C3%89tat",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Iran",
+  "capitale": "Téhéran",
+  "texte": "Située en Asie de l'Ouest entre la mer Caspienne et le golfe Persique, la République islamique d'Iran s'étend sur plus de 1,6 million de kilomètres carrés aux confins de la Turquie, de l'Irak et de l'Afghanistan. Cette puissance régionale dispose d'importantes réserves d'hydrocarbures mais subit de fortes pressions économiques et des sanctions internationales. Le pays fait la une aujourd'hui après avoir décrété un jour férié national d'urgence pour faire face à de sévères pénuries de gaz naturel et d'électricité.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Iran_%28orthographic_projection%29.svg/langfr-330px-Iran_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Iran",
+  "link": "https://www.lemonde.fr/international/article/2026/12/09/iran-un-jour-ferie-decrete-pour-economiser-l-energie-les-administrations-ecoles-et-commerces-fermes_6819771_3210.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Nextcloud intègre les outils souverains Tchap et Visio pour séduire l'administration française, tandis que Renault atteint un record de production électrique à Douai. Parallèlement, le marché des tablettes Apple voit l'iPad Air M4 s'imposer comme le compromis idéal face à une gamme vieillissante.",
+   "items": [
+    {
+     "title": "Spotify is cutting 5 percent of its global workforce",
+     "titre": "Spotify licencie 5 % de ses effectifs mondiaux",
+     "link": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+     "source": "The Verge",
+     "resume": "Spotify supprime environ 400 postes, soit 5 % de sa masse salariale, et prévoit jusqu'à 250 départs supplémentaires en 2027. L'entreprise ferme également ses bureaux aux Pays-Bas et réduit ses équipes d'ingénierie en Allemagne pour regrouper ses activités.",
+     "full": true
+    },
+    {
+     "title": "Nextcloud va intégrer Tchap et Visio d’Ariane dans sa suite",
+     "titre": "Nextcloud va intégrer Tchap et Visio d’Ariane dans sa suite",
+     "link": "https://next.ink/273020/nextcloud-va-integrer-tchap-et-visio-dariane-dans-sa-suite/",
+     "source": "Next",
+     "resume": "Nextcloud va intégrer les outils de messagerie Tchap et de visioconférence Visio d’Ariane dans son logiciel collaboratif dès février 2027. Cette initiative offre aux services publics français une alternative libre à la Suite Numérique officielle.",
+     "full": true
+    },
+    {
+     "title": "Renault franchit le cap des 500 000 voitures électriques produites à Douai",
+     "titre": "Renault franchit le cap des 500 000 voitures électriques produites à Douai",
+     "link": "https://www.numerama.com/vroom/2396335-renault-franchit-le-cap-des-500-000-voitures-electriques-produites-a-douai.html",
+     "source": "Numerama",
+     "resume": "L'usine Renault de Douai a dépassé les 500 000 véhicules électriques assemblés depuis 2022, atteignant plus de 200 000 unités sur l'année 2026. Portée principalement par la R5 électrique, la cadence quotidienne a presque triplé pour atteindre 1 130 véhicules.",
+     "full": true
+    },
+    {
+     "title": "Patch Tuesday : plus de 1 300 failles corrigées par Microsoft le 8 décembre",
+     "titre": "Patch Tuesday : plus de 1 300 failles corrigées par Microsoft le 8 décembre",
+     "link": "https://next.ink/273006/patch-tuesday-plus-de-1-300-failles-corrigees-par-microsoft-le-8-decembre/",
+     "source": "Next",
+     "resume": "Microsoft a publié des correctifs pour 1 327 failles de sécurité, dont 105 critiques et quatre vulnérabilités zero-day. Cette vague massive de correctifs, notamment accélérée par des outils de détection par IA, cible en priorité Windows et IIS.",
+     "full": true
+    },
+    {
+     "title": "Quel iPad choisir en 2026 ? Le meilleur choix entre l’iPad Air, Pro, 11 et Mini",
+     "titre": "Quel iPad choisir en 2026 ? Le meilleur choix entre l’iPad Air, Pro, 11 et Mini",
+     "link": "https://www.numerama.com/tech/723969-quel-ipad-choisir.html",
+     "source": "Numerama",
+     "resume": "Après la hausse générale des tarifs d'Apple en juin, l'iPad Air M4 s'impose comme le modèle le plus équilibré face à un iPad A16 privé d'Apple Intelligence. L'iPad Pro reste très onéreux malgré les avancées ergonomiques apportées par iPadOS 27.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Niantic Spatial lance le modèle 3D Vega pour guider les robots, pendant que Google enrichit Search avec son générateur d'images Nano Banana 3 et Analytics avec l'agent conversationnel Ask Advisor. Datasette perfectionne quant à lui ses filtres et la gestion de ses jetons d'API.",
+   "items": [
+    {
+     "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+     "titre": "Le créateur de Pokémon Go a conçu un modèle d'IA qui reflète le monde réel",
+     "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+     "source": "MIT Technology Review",
+     "resume": "Niantic Spatial a dévoilé Vega, un modèle d'IA capable de transformer des vidéos 360 degrés et des données de capteurs en cartes 3D précises en quelques minutes. Cette technologie vise à améliorer la navigation robotique sans dépendre uniquement du GPS.",
+     "full": true
+    },
+    {
+     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+     "titre": "Créez et modifiez des images dans le moteur de recherche avec Nano Banana 3",
+     "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "source": "Google AI",
+     "resume": "Google déploie mondialement Nano Banana 3, son dernier modèle de génération d'images, directement au sein de Google Search et Google Lens. Il améliore la cohérence des personnages, le suivi des instructions textuelles et gère les arrière-plans transparents.",
+     "full": true
+    },
+    {
+     "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+     "titre": "Analysez les résultats de 2026 avant de planifier 2027 avec Ask Advisor dans Google Analytics",
+     "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+     "source": "Google AI",
+     "resume": "Google intègre en version bêta Ask Advisor, un agent conversationnel basé sur Gemini, dans les propriétés anglophones de Google Analytics. L'outil diagnostique les causes des variations de trafic et de conversion au lieu de simplement rapporter les données.",
+     "full": true
+    },
+    {
+     "title": "datasette 1.0a48",
+     "titre": "Datasette 1.0a48",
+     "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+     "source": "Simon Willison",
+     "resume": "La version alpha 1.0a48 de Datasette introduit un formulaire de filtrage avec autocomplétion pour les clés étrangères et les valeurs récurrentes. Elle propose également une interface améliorée pour créer des jetons d'API aux permissions restreintes.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Bruxelles soumet les infrastructures cloud d'AWS et Azure aux règles du DMA, alors que des failles critiques sont révélées et corrigées chez SAP et dans le pilote HTTP.sys de Windows. Au Royaume-Uni, le gouvernement dévoile un plan national pour imposer des exigences de sécurité renforcées.",
+   "items": [
+    {
+     "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+     "titre": "IIS2Bleed : des chercheurs transforment une faille Windows notée 7,5 en RCE non authentifiée sur les serveurs IIS",
+     "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+     "source": "The Hacker News",
+     "resume": "Des chercheurs ont découvert une faille dans le pilote HTTP.sys permettant de faire fuiter la mémoire d'un serveur IIS via des requêtes HTTP/2 ou HTTP/3. Cette fuite expose la clé machineKey d'ASP.NET, rendant possible l'exécution de code à distance non authentifiée.",
+     "full": true
+    },
+    {
+     "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+     "titre": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
+     "source": "Le Monde Informatique",
+     "resume": "La Commission européenne a désigné AWS et Microsoft Azure comme contrôleurs d'accès sous le régime du Digital Markets Act. Les deux géants ont six mois pour faciliter la portabilité des données et réduire les obstacles aux migrations vers des fournisseurs concurrents.",
+     "full": true
+    },
+    {
+     "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+     "titre": "SAP corrige des failles de sévérité maximale dans Commerce Cloud et API Gateway",
+     "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+     "source": "BleepingComputer",
+     "resume": "SAP a colmaté 24 vulnérabilités, dont deux failles notées 10/10 affectant Commerce Cloud et la passerelle Kyma API Gateway. Ces faiblesses permettaient à des attaquants distants non authentifiés d'accéder à des composants internes et d'altérer des données sensibles.",
+     "full": true
+    },
+    {
+     "title": "UK launches long-delayed National Cyber Action Plan",
+     "titre": "Le Royaume-Uni lance son Plan d'action cyber national longtemps retardé",
+     "link": "https://therecord.media/uk-national-cyber-action-plan",
+     "source": "The Record",
+     "resume": "Le gouvernement britannique a présenté son plan national de cybersécurité pour inciter entreprises et administrations à rehausser leurs défenses de base face aux cyberattaques assistées par IA. Le texte prévoit l'interdiction du paiement de rançons pour le secteur public.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Flydubai commande 150 moyen-courriers à Airbus au détriment de Boeing, tandis que le fabricant JCB est auditionné à Londres sur de supposées livraisons d'engins en Russie. En France, la prévision de croissance 2027 chute à 0,5 %, imposant des économies budgétaires supplémentaires.",
+   "items": [
+    {
+     "title": "Elle va passer de zéro à 150 Airbus: la compagnie de Flydubai, jusqu'ici exclusivement équipée de Boeing, confirme son énorme commande de plusieurs milliards de dollars",
+     "titre": "Elle va passer de zéro à 150 Airbus : la compagnie de Flydubai confirme son énorme commande de plusieurs milliards de dollars",
+     "link": "https://www.bfmtv.com/economie/entreprises/aeronautique/elle-va-passer-de-zero-a-150-airbus-la-compagnie-de-flydubai-jusqu-ici-exclusivement-equipee-de-boeing-confirme-son-enorme-commande-de-plusieurs-milliards-de-dollars_AV-202612090406.html",
+     "source": "BFM Business",
+     "resume": "La compagnie aérienne Flydubai a confirmé l'achat ferme de 150 Airbus A311neo d'une valeur catalogue de 24 milliards de dollars. Ce choix marque une rupture stratégique pour le transporteur émirati, dont la flotte était historiquement composée uniquement de Boeing.",
+     "full": true
+    },
+    {
+     "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+     "titre": "Le patron de JCB convoqué devant les députés britanniques suite à des allégations de ventes à la Russie",
+     "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Les parlementaires britanniques ont convoqué le dirigeant de JCB après des révélations sur l'exportation en Russie de 200 millions de livres d'engins de chantier depuis 2022. L'entreprise nie toute infraction et affirme respecter rigoureusement le régime des sanctions internationales.",
+     "full": true
+    },
+    {
+     "title": "Le gouvernement français divise par deux sa prévision de croissance pour 2027, à 0,5 %, contre 1 % prévu initialement",
+     "titre": "Le gouvernement français divise par deux sa prévision de croissance pour 2027, à 0,5 %, contre 1 % prévu initialement",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/09/le-gouvernement-francais-divise-par-deux-sa-prevision-de-croissance-pour-2027-a-0-5-contre-1-prevu-initialement_6819756_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Le ministre de l’Économie Roland Lescure a abaissé les prévisions de croissance française à 0,2 % pour 2026 et 0,5 % pour 2027. Pour maintenir la cible de déficit à 5 %, l'exécutif devra trouver 3 à 4 milliards d'euros supplémentaires.",
+     "full": true
+    },
+    {
+     "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+     "titre": "Faites-vous partie des millions de personnes qui recevront la prime de Noël de 10 livres ?",
+     "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Près de 19 millions de bénéficiaires d'aides sociales et retraités britanniques recevront la prime annuelle de Noël de 10 livres sterling instaurée en 1972. Critiqué pour sa perte de valeur face à l'inflation, ce versement non imposable ne sera pas revalorisé.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "L'Iran instaure un jour férié national pour préserver son approvisionnement énergétique en crise, et la Kingdom Tower de Riyad est touchée par un tir houthi. En Afrique, l'implantation d'un groupe conservateur polonais suscite l'inquiétude, tandis que le sport éthiopien pleure le meurtre de Firehiwot Gesese.",
+   "items": [
+    {
+     "title": "Iran : un jour férié décrété pour économiser l’énergie ; les administrations, écoles et commerces fermés",
+     "titre": "Iran : un jour férié décrété pour économiser l’énergie ; les administrations, écoles et commerces fermés",
+     "link": "https://www.lemonde.fr/international/article/2026/12/09/iran-un-jour-ferie-decrete-pour-economiser-l-energie-les-administrations-ecoles-et-commerces-fermes_6819771_3210.html",
+     "source": "Le Monde International",
+     "resume": "Les autorités iraniennes ont instauré un jour férié national entraînant la fermeture des écoles et administrations pour réduire la consommation énergétique. Le pays fait face à de lourdes pénuries de gaz naturel, aggravées par les frappes militaires contre ses infrastructures.",
+     "full": true
+    },
+    {
+     "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
+     "titre": "Un groupe polonais « extrémiste » accusé de « chasse aux sorcières » contre des ONG pro-IVG et LGBTQ+ en Afrique",
+     "link": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+     "source": "The Guardian World",
+     "resume": "L'organisation conservatrice polonaise Ordo Iuris a ouvert un bureau en Tanzanie et diffuse un questionnaire ciblant les associations défendant les droits reproductifs et LGBTQ+ dans 32 pays africains. Plusieurs ONG locales dénoncent une ingérence hostile menaçant les droits humains.",
+     "full": true
+    },
+    {
+     "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+     "titre": "Dégâts constatés sur la Kingdom Tower en Arabie saoudite après une attaque des Houthis",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "La Kingdom Tower à Riyad a subi des dommages matériels à la suite d'une frappe nocturne de missiles menée par les rebelles houthis du Yémen. Cet édifice emblématique de la capitale saoudienne a été touché directement.",
+     "full": false
+    },
+    {
+     "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+     "titre": "Le mari désigné comme suspect dans la mort de l'athlète éthiopienne Firehiwot Gesese",
+     "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+     "source": "The Guardian World",
+     "resume": "L'athlète éthiopienne Firehiwot Gesese a été retrouvée morte à son domicile d'Addis-Abeba, son mari s'étant ensuite donné la mort. Ce drame relance le débat sur les violences faites aux coureuses de haut niveau en Afrique de l'Est.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Nancy Pelosi quitte le Congrès américain après quatre décennies de carrière parlementaire, alors que la Cour suprême examine les expulsions de migrants vers des pays tiers. Au Québec, le virage numérique de la justice subit un revers institutionnel majeur après la dissimulation de lourds retards.",
+   "items": [
+    {
+     "title": "L’emblématique élue démocrate Nancy Pelosi fait ses adieux au Congrès américain",
+     "titre": "L’emblématique élue démocrate Nancy Pelosi fait ses adieux au Congrès américain",
+     "link": "https://ici.radio-canada.ca/article/info/2306050/nancy-pelosi-congres-americain",
+     "source": "Radio-Canada",
+     "resume": "Nancy Pelosi a prononcé son discours d'adieu à la Chambre des représentants après quatre décennies de mandat politique à Washington. Première femme à présider cette institution, elle a salué l'élection record de 120 femmes démocrates pour la prochaine législature.",
+     "full": true
+    },
+    {
+     "title": "Trust is the product: Safe shopping starts before the click",
+     "titre": "La confiance est le produit : le commerce sécurisé commence avant le clic",
+     "link": "https://www.politico.eu/sponsored-content/trust-is-the-product-safe-shopping-starts-before-the-click/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "Amazon met en avant ses outils de détection par apprentissage automatique déployés dans ses entrepôts pour vérifier la conformité des produits et bloquer les contrefaçons. L'entreprise appelle à une régulation européenne uniforme pour clarifier les responsabilités de chaque acteur commercial.",
+     "full": true
+    },
+    {
+     "title": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "titre": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "link": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec",
+     "source": "Radio-Canada",
+     "resume": "Selon la Vérificatrice générale, le ministère québécois de la Justice a tardé deux ans avant de signaler d'importants retards sur le projet numérique Lexius évalué à 500 millions de dollars. Ce manque de transparence a conduit au retrait de l'approbation gouvernementale du projet.",
+     "full": true
+    },
+    {
+     "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+     "titre": "« Nous sommes hors de la société », témoigne un expulsé alors que la Cour suprême des États-Unis examine la politique de Trump",
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+     "source": "NPR Politics",
+     "resume": "La Cour suprême des États-Unis examine la légalité des expulsions de migrants vers des pays tiers sans liens préalables, décidées par l'administration Trump. Les défenseurs des droits dénoncent l'absence de recours et les risques de mauvais traitements subis par ces personnes.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
