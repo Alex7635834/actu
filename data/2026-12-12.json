@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Vers des trêves de fin d'année en Ukraine ?",
+   "resume": "Après des appels avec Donald Trump, Moscou et Kyiv soutiennent le principe de trêves pour les fêtes et d'un échange de 3 404 prisonniers. L'accord reste incertain : Volodymyr Zelensky précise que les créneaux entre le 24 décembre et le 8 janvier restent à négocier, tandis que Washington et le Kremlin divergent sur l'auteur de la proposition. Ces pourparlers surviennent alors que des frappes en Ukraine ont fait 29 morts vendredi.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-tr%C3%AAves-de-no%C3%ABl-en-discussion"
+    }
+   ]
+  },
+  {
+   "titre": "Explosions dévastatrices dans une usine d'explosifs en Serbie",
+   "resume": "De puissantes explosions ont ravagé samedi à l'aube l'usine d'explosifs Prva Iskra de Barić, près de Belgrade, entraînant l'évacuation de la localité et des dégâts considérables. Le bilan reste incertain : les autorités confirment au moins un pompier tué et redoutent plusieurs morts, tandis que le nombre de blessés oscille entre 600 et 700 selon les sources. L'origine du sinistre demeure inconnue, entre accident dans l'unité de séchage et piste d'un sabotage examinée par le parquet.",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-700-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  },
+  {
+   "titre": "Le Congrès américain évite le shutdown avant Noël",
+   "resume": "À quelques heures de l'échéance, le Sénat américain a adopté par 82 voix contre 14 un budget temporaire prolongeant le financement fédéral jusqu'au 19 mars. Ce texte, soumis à la signature de Donald Trump pour éviter un shutdown, remplace un projet républicain plus vaste rejeté cette semaine. Il écarte les limites démocrates sur le conflit iranien et reporte le bras de fer budgétaire après l'entrée en fonction du Congrès démocrate en janvier.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2306869/congres-americain-evite-paralysie-etat"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Bootkit",
+  "explication": "Un bootkit est un logiciel malveillant conçu pour infecter le processus de démarrage d'un équipement, avant même le chargement du système d'exploitation. En altérant le chargeur d'amorçage ou le micrologiciel, il s'exécute avec les plus hauts privilèges et échappe aux outils de détection classiques lancés ensuite. Cette position basse lui permet de persister malgré les redémarrages ou les mises à jour. Le sujet revient aujourd'hui avec la découverte de FLASHHILL, un bootkit ciblant le bootloader FreeBSD des passerelles Citrix NetScaler.",
+  "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+  "source": "The Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "« Artificial », thriller glaçant sur les débuts d'OpenAI",
+  "texte": "Réalisé par Luca Guadagnino, le film « Artificial » retrace les origines d'OpenAI et la course de Sam Altman et d'Elon Musk autour d'une percée majeure en IA. Moins biopic classique que thriller angoissant, il réunit Andrew Garfield, Yura Borisov et Mark Rylance. Remarqué lors de son avant-première à Los Angeles avant une sortie à Noël, le film décroche plusieurs nominations aux Golden Globes.",
+  "link": "https://www.indiewire.com/awards/consider-this/luca-guadagnino-artificial-premiere-oscar-chances-1235235967/",
+  "source": "IndieWire"
+ },
+ "histoire": {
+  "annee": 1901,
+  "titre": "Premier message transatlantique par télégraphie sans fil",
+  "texte": "En 1901, Guglielmo Marconi reçoit le premier message transatlantique par télégraphie sans fil, marquant une étape majeure des communications à distance. Grâce aux ondes électromagnétiques, cette radiotélégraphie transmet des messages en alphabet Morse, combinant traits longs et points courts. Un manipulateur convertit ces caractères en séries d'étincelles, prouvant qu'il devient possible de communiquer d'un continent à l'autre.",
+  "link": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9graphie_sans_fil",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Serbie",
+  "capitale": "Belgrade",
+  "texte": "Située dans les Balkans occidentaux, au sud-est de l'Europe, la Serbie est une démocratie parlementaire monocamérale bordée notamment par la Hongrie, la Roumanie, la Bulgarie, la Croatie et la Bosnie-Herzégovine. Le pays traverse une phase de transition politique depuis la défaite d'Aleksandar Vucic aux législatives d'octobre. Il est aujourd'hui dans l'actualité en raison de graves explosions à l'usine Prva Iskra de Baric, près de Belgrade, ayant fait plusieurs morts, quelque 700 blessés et entraîné l'évacuation de la localité.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Europe-Serbia_%282006%E2%80%932008%29.svg/langfr-330px-Europe-Serbia_%282006%E2%80%932008%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Serbie",
+  "link": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Entre la fusion nucléaire record de WEST à Cadarache, la relance de la sonde Voyager 1 et le modèle multimodal GPT-6.3 Astra d'OpenAI, les avancées d'ingénierie contrastent avec la réalité industrielle et énergétique. Les pays nordiques freinent les raccordements de data centers énergivores pendant que LiveWire dépose le bilan.",
+   "items": [
+    {
+     "title": "Fusion nucléaire : le soleil artificiel français pulvérise son propre record",
+     "titre": "Fusion nucléaire : le soleil artificiel français pulvérise son propre record",
+     "link": "https://www.numerama.com/sciences/2399887-fusion-nucleaire-le-soleil-artificiel-francais-pulverise-son-propre-record.html",
+     "source": "Numerama",
+     "resume": "Le CEA a annoncé que son tokamak WEST, à Cadarache, a maintenu un plasma près de 39 minutes avec 4,6 gigajoules injectés. Cette avancée prépare l'exploitation d'ITER en validant la résistance prolongée de ses composants en tungstène et bobines supraconductrices.",
+     "full": true
+    },
+    {
+     "title": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
+     "titre": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
+     "link": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html",
+     "source": "Numerama",
+     "resume": "OpenAI a lancé GPT-6.3 Astra, capable de traiter nativement l'audio en tokens et de piloter des logiciels 3D comme Blender pour créer des vidéos. Moins onéreux par tâche, il affiche un score élevé sur Terminal-Bench mais présente un risque jugé critique en cybersécurité.",
+     "full": true
+    },
+    {
+     "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+     "titre": "Voyager 1 a cessé de communiquer, la NASA a donc essayé de l'éteindre et de le rallumer",
+     "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+     "source": "Ars Technica",
+     "resume": "Après un mois d'interruption des données depuis l'espace interstellaire, la NASA a rétabli les communications avec Voyager 1 en réinitialisant son ordinateur FDS. La sonde de 1977 reste ainsi opérationnelle malgré son éloignement de plus d'un jour-lumière et une enquête en cours.",
+     "full": true
+    },
+    {
+     "title": "L’Europe du Nord met un coup de frein sur les data centers",
+     "titre": "L’Europe du Nord met un coup de frein sur les data centers",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "Le réseau suédois Svenska kraftnät a suspendu jusqu'en juin 2027 les nouveaux raccordements dépassant 50 MW, suivant l'exemple norvégien. Face à 8,2 GW de demandes en Suède, les pays nordiques cherchent à préserver l'approvisionnement électrique de leurs industries et habitants.",
+     "full": true
+    },
+    {
+     "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+     "titre": "LiveWire, la filiale de motos électriques d'Harley-Davidson, s'est déclarée en faillite",
+     "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+     "source": "The Verge",
+     "resume": "Plombée par ses pertes, LiveWire recourt au chapitre 11 pour céder l'essentiel de ses actifs, sauf STACYC qui maintient ses livraisons. Harley-Davidson propose 27,5 millions de dollars pour certains actifs et 10 millions pour assurer la garantie des motos déjà vendues.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "L'IA subit une double pression financière et réglementaire. L'Europe soumet AWS et Azure au DMA sur la portabilité des données, tandis qu'aux États-Unis Nscale suspend le chantier d'Anthropic faute de financement et le Congrès durcit le ton face à Jensen Huang et au secteur.",
+   "items": [
+    {
+     "title": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
+     "titre": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
+     "link": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
+     "source": "ActuIA",
+     "resume": "La Commission européenne a désigné AWS et Azure contrôleurs d'accès sous le DMA, avec conformité exigée en juin 2027. Ils devront garantir la portabilité gratuite des données sans exploiter celles des clients professionnels, une décision qu'Amazon compte contester en justice.",
+     "full": true
+    },
+    {
+     "title": "Jensen Huang had another bad day in Congress",
+     "titre": "Jensen Huang a passé une autre mauvaise journée au Congrès",
+     "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+     "source": "TechCrunch AI",
+     "resume": "Auditionné à huis clos par la commission du Renseignement américaine sur le détournement de puces, Jensen Huang n'a pas convaincu les élus. Ce revers alimente l'ouverture d'une enquête élargie sur la gestion des contrôles à l'exportation par le département du Commerce.",
+     "full": true
+    },
+    {
+     "title": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
+     "titre": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
+     "link": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
+     "source": "ActuIA",
+     "resume": "Nscale suspend progressivement le chantier de son site Monarch, faute d'avoir sécurisé les 30 à 31,5 milliards de dollars requis d'ici 2027. Ce retard menace l'approvisionnement en calcul d'Anthropic, qui pourrait résilier son contrat de 44,6 milliards si les délais sont dépassés.",
+     "full": true
+    },
+    {
+     "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+     "titre": "Elizabeth Warren aiguise ses couteaux contre l'industrie de l'IA",
+     "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+     "source": "The Verge AI",
+     "resume": "Future présidente de la commission bancaire du Sénat américain, Elizabeth Warren prône un régulateur strict de l'IA, l'interdiction des modèles auto-améliorants et des poursuites pénales contre les dirigeants. Elle envisage ainsi de saisir la justice au sujet des témoignages de Jensen Huang.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Entre le bootkit persistant FLASHHILL sur NetScaler, les failles critiques non corrigées d'orjson et les 4 300 dépôts internes compromis chez GitHub, la surface d'attaque s'étend. Côté réglementaire, un accord parlementaire débloque en France la transposition des directives européennes NIS 2 et DORA.",
+   "items": [
+    {
+     "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+     "titre": "GitHub annonce que des pirates ont compromis 4 300 dépôts internes lors d'un incident en mai",
+     "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+     "source": "BleepingComputer",
+     "resume": "GitHub précise que la compromission d'un jeton OAuth via une extension malveillante en mai 2026 a permis de copier environ 4 300 dépôts internes et d'extraire des secrets via GitHub Actions. L'entreprise assure qu'aucune donnée ni aucun dépôt des clients n'ont été affectés.",
+     "full": true
+    },
+    {
+     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+     "titre": "Une faille zero-day dans SharePoint exploitée deux mois avant son correctif, NetScaler touché par un bootkit résistant au firmware",
+     "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+     "source": "The Hacker News",
+     "resume": "Le groupe d'espionnage chinois Plume Castle a exploité une faille zero-day SharePoint et compromis des passerelles Citrix NetScaler avec le bootkit FLASHHILL. Cet arsenal persistant contourne les EDR et résiste aux redémarrages comme aux mises à jour de micrologiciel.",
+     "full": true
+    },
+    {
+     "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+     "titre": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+     "source": "Le Monde Informatique",
+     "resume": "Réunie le 10 décembre, la commission mixte paritaire a débloqué la transposition française de NIS 2, DORA et REC, couvrant plus de 15 000 organisations. Le texte écarte la surtransposition et supprime l'article sur les messageries chiffrées avant son adoption parlementaire finale.",
+     "full": true
+    },
+    {
+     "title": "Unpatched critical orjson Python library flaws allow code execution",
+     "titre": "Des failles critiques non corrigées dans la bibliothèque Python orjson permettent l'exécution de code",
+     "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+     "source": "BleepingComputer",
+     "resume": "Trail of Bits et OpenAI ont divulgué des failles critiques non corrigées dans orjson, une bibliothèque Python téléchargée 238 millions de fois par mois. Faute de correctif, les développeurs sont invités à migrer vers json, pydantic_core ou le fork temporaire meteorjson.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "La chute du pétrole sur fond d'espoirs de paix avec l'Iran pèse sur les valeurs énergétiques, tandis que taux élevés et doutes sur l'IA secouent les bourses. En France, Bercy abaisse nettement ses prévisions de croissance et trois compagnies aériennes subissent des violations de données.",
+   "items": [
+    {
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "titre": "Le prix du pétrole chute à son plus bas niveau depuis août sur fond d'espoirs de paix dans la guerre États-Unis-Iran",
+     "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Le baril de Brent a reculé de 6 % sous les 85 dollars après le vote du Congrès américain visant à freiner le conflit iranien et le départ de Netanyahou. Les doutes sur la rentabilité de l'IA et les taux élevés pèsent toutefois sur les marchés.",
+     "full": true
+    },
+    {
+     "title": "US Senate averts shutdown by passing short-term funding bill",
+     "titre": "Le Sénat américain évite le shutdown en adoptant une loi de financement à court terme",
+     "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Le Sénat des États-Unis a adopté un accord de financement temporaire maintenant les dépenses fédérales à leur niveau actuel. Le texte est désormais transmis à Donald Trump pour signature afin d'éviter la paralysie de l'administration.",
+     "full": false
+    },
+    {
+     "title": "0,2% en 2026, à peine 0,5% en 2027: pourquoi le gouvernement a abaissé ses prévisions de croissance",
+     "titre": "0,2% en 2026, à peine 0,5% en 2027: pourquoi le gouvernement a abaissé ses prévisions de croissance",
+     "link": "https://www.bfmtv.com/economie/economie-social/finances-publiques/0-2-en-2026-a-peine-0-5-en-2027-pourquoi-le-gouvernement-a-abaisse-ses-previsions-de-croissance_AD-202612120144.html",
+     "source": "BFM Business",
+     "resume": "Bercy réduit ses prévisions de croissance à 0,2 % en 2026 et 0,5 % en 2027, citant une récession persistante, l'énergie chère et les taux élevés. Pour maintenir le déficit à 5 % du PIB, quatre milliards d'euros d'économies supplémentaires sont prévus.",
+     "full": true
+    },
+    {
+     "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+     "titre": "Ryanair, Jet2 et Wizz Air touchés par des violations de données",
+     "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Au moins 575 000 clients ont été affectés par des violations de données survenues chez les trois compagnies aériennes européennes Ryanair, Jet2 et Wizz Air. Ces incidents exposent un volume important de passagers européens.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Outre le conflit ukrainien et la catastrophe serbe, l'actualité internationale touche aux transferts financiers et aux retours politiques. Les États-Unis ont expédié 550 millions de dollars en espèces au Venezuela via les revenus pétroliers saisis, pendant que Carles Puigdemont rentre en Catalogne après neuf ans d'exil.",
+   "items": [
+    {
+     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "titre": "L'Ukraine et la Russie se disent favorables aux trêves de Noël et du Nouvel An soutenues par Trump",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Après des échanges avec Donald Trump, Moscou et Kyiv soutiennent le principe de trêves temporaires pour les fêtes et d'un échange de 3 404 prisonniers. Ces discussions restent toutefois à finaliser alors que des attaques ont tué 29 personnes vendredi en Ukraine.",
+     "full": true
+    },
+    {
+     "title": "En Serbie, des déflagrations survenues dans une usine d’explosifs font plusieurs morts et 700 blessés",
+     "titre": "En Serbie, des déflagrations survenues dans une usine d’explosifs font plusieurs morts et 700 blessés",
+     "link": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html",
+     "source": "Le Monde International",
+     "resume": "Des déflagrations survenues dans la nuit à l'usine d'explosifs Prva Iskra, à Baric, ont fait plusieurs morts, environ 700 blessés et rasé des habitations. Les secours évacuent la localité et fouillent les décombres, tandis que l'hypothèse d'un sabotage n'est pas exclue.",
+     "full": true
+    },
+    {
+     "title": "Espagne : Puigdemont de retour en Catalogne après 9 ans d'exil",
+     "titre": "Espagne : Puigdemont de retour en Catalogne après 9 ans d'exil",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-espagne-puigdemont-de-retour-en-catalogne-apr%C3%A8s-9-ans-d-exil",
+     "source": "France 24",
+     "resume": "Carles Puigdemont, figure de la tentative d'indépendance de 2017, est revenu en Catalogne le 12 décembre après neuf ans d'exil. Il entend relancer le mouvement indépendantiste alors qu'un gouvernement de droite se dessine à Madrid.",
+     "full": false
+    },
+    {
+     "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+     "titre": "Les États-Unis ont expédié plus d'un demi-milliard de dollars en espèces au Venezuela après la capture de Maduro",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+     "source": "The Guardian World",
+     "resume": "Washington a acheminé par avion 550 millions de dollars en espèces à la banque centrale vénézuélienne entre juillet et septembre, prélevés sur les 12 milliards issus du pétrole. Si l'administration défend ce contrôle, d'anciens enquêteurs doutent de la traçabilité finale des fonds.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Les tensions commerciales et les recompositions politiques dominent la scène internationale. Alors que Howard Lutnick complique les discussions canado-américaines avant le G20 et que Narendra Modi négocie à Ottawa, Gadi Eisenkot succède à Benyamin Netanyahou en Israël et Sébastien Lecornu active le 49.3 sur le budget de la Sécurité sociale.",
+   "items": [
+    {
+     "title": "Budget de la « Sécu » : Sébastien Lecornu enclenche le 49.3 sur la partie recettes et vise un déficit à 13,7 milliards d’euros en 2027",
+     "titre": "Budget de la « Sécu » : Sébastien Lecornu enclenche le 49.3 sur la partie recettes et vise un déficit à 13,7 milliards d’euros en 2027",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/12/budget-de-la-secu-sebastien-lecornu-enclenche-le-49-3-sur-la-partie-recettes-et-vise-un-deficit-a-13-7-milliards-d-euros-en-2027_6821148_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Sébastien Lecornu a utilisé l'article 49.3 sur le volet recettes du PLFSS 2027, rétablissant une contribution de 1,1 milliard d'euros sur les organismes complémentaires. Le texte exonère par ailleurs les primes de partage de la valeur sous trois smics jusqu'à mi-2027.",
+     "full": true
+    },
+    {
+     "title": "Narendra Modi au Canada : vers une entente commerciale avec Ottawa?",
+     "titre": "Narendra Modi au Canada : vers une entente commerciale avec Ottawa?",
+     "link": "https://ici.radio-canada.ca/videos/1-10833870/narendra-modi-au-canada-vers-une-entente-commerciale-avec-ottawa",
+     "source": "Radio-Canada",
+     "resume": "Le Premier ministre indien Narendra Modi se rend à Ottawa pour rencontrer son homologue canadien Mark Carney et négocier un accord commercial. Cette visite intervient trois ans après la crise diplomatique de 2023, soulevant des enjeux sécuritaires, communautaires et diplomatiques.",
+     "full": true
+    },
+    {
+     "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+     "titre": "Eisenkot devient le nouveau Premier ministre d'Israël. Et pourquoi Diane Rehm souhaite recourir à l'aide médicale à mourir",
+     "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+     "source": "NPR Politics",
+     "resume": "Gadi Eisenkot devient Premier ministre d'Israël après un vote de confiance qui relègue Benyamin Netanyahou et l'extrême droite dans l'opposition. L'édition revient aussi sur les tensions boursières liées aux taux, les critiques contre Jensen Huang et l'interview de Diane Rehm.",
+     "full": true
+    },
+    {
+     "title": "Lutnick berated Carney during trade meeting with Trump in China, sources say",
+     "titre": "Lutnick a vivement pris à partie Carney lors d'une réunion commerciale avec Trump en Chine, selon des sources",
+     "link": "https://www.theglobeandmail.com/politics/article-howard-lutnick-mark-carney-donald-trump-trade-meeting-china/",
+     "source": "The Globe and Mail",
+     "resume": "En marge du sommet de Shenzhen, le secrétaire américain Howard Lutnick a vertement tancé Mark Carney sur les négociations commerciales, freinant un rapprochement avant le G20. Les discussions achoppent principalement sur le niveau des droits de douane américains visant l'acier canadien.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
