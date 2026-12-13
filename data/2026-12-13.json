@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Explosion meurtrière en Serbie en pleine vacance du pouvoir",
+   "resume": "Des explosions à l'usine Prva Iskra de Baric, près de Belgrade, ont fait 13 morts selon un bilan révisé (11 initialement), près de 1 800 blessés et forcé l'évacuation de 6 000 habitants. La Serbie observe trois jours de deuil national. Les causes restent incertaines : les autorités n'écartent ni accident ni sabotage, tandis que l'opposition évoque un transport d'explosifs. Le drame frappe un pays sans nouveau gouvernement depuis la victoire de la Liste étudiante.",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-13-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  },
+  {
+   "titre": "Accord de libre-échange historique entre le Canada et l'Inde",
+   "resume": "Ottawa et New Delhi ont conclu les négociations d'un accord commercial levant ou réduisant les droits de douane sur plus de 95 % des échanges, visant 70 milliards de dollars canadiens d'ici 2030. Ce traité, assorti d'accords sécuritaires et énergétiques, scelle la réconciliation face aux tarifs américains. Le texte final reste à rédiger et l'Inde protège encore certains produits agricoles, tandis que la communauté sikhe dénonce l'absence de garanties contre l'ingérence indienne.",
+   "sources": [
+    {
+     "source": "Le Monde Économie",
+     "link": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
+    },
+    {
+     "source": "La Presse",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-12/le-canada-et-l-inde-concluent-un-vaste-accord-commercial.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique"
+    },
+    {
+     "source": "CBC Politics",
+     "link": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282?cmp=rss"
+    },
+    {
+     "source": "The Globe and Mail",
+     "link": "https://www.theglobeandmail.com/politics/article-canada-india-security-defence-ties-modi-visit-ottawa/"
+    }
+   ]
+  },
+  {
+   "titre": "Vague de cyberattaques contre trois ministères français",
+   "resume": "Les ministères de l'Économie, de la Santé et du Travail ont révélé samedi avoir subi des cyberattaques. À Bercy, l'exploitation d'une faille critique dans un logiciel Microsoft a entraîné la mise hors ligne préventive de services du Trésor. Les ministères sociaux gèrent une attaque distincte sur une plateforme d'hébergement depuis le 6 décembre. Aucun vol de données n'est confirmé, mais l'identification du logiciel Microsoft concerné et des données touchées reste en cours.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"
+    },
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Nonce cryptographique",
+  "explication": "Un nonce cryptographique est un nombre aléatoire à usage unique employé lors d'une signature numérique. Dans des algorithmes comme ECDSA ou Schnorr, chaque signature associe la clé privée à ce secret temporaire pour empêcher sa reconstruction tout en permettant la vérification. Si le tirage présente un biais statistique, même infime, l'analyse de plusieurs signatures permet de calculer et dérober la clé privée. Ce mécanisme est au cœur de l'actualité suite à une faille du SDK de Ledger exposant des portefeuilles Taproot après plusieurs transactions.",
+  "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+  "source": "The Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Changer l'eau des fleurs",
+  "texte": "Changer l’eau des fleurs est le nouveau film de Jean-Pierre Jeunet, adapté du roman de Valérie Perrin vendu à plus de trois millions d'exemplaires. Il suit Violette Toussaint, incarnée par Leïla Bekhti, une gardienne de cimetière dont le passé ressurgit lors de sa rencontre avec Julien Seul, joué par Melvil Poupaud. Cette sortie unit l'esthétique fantaisiste du réalisateur d'Amélie Poulain à l'univers de secrets de la romancière.",
+  "link": "https://www.lemonde.fr/culture/article/2026/12/12/changer-l-eau-des-fleurs-de-jean-pierre-jeunet-plongee-dans-les-souvenirs-d-une-femme-pour-reconstruire-le-puzzle-de-sa-vie_6819425_3247.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1642,
+  "titre": "Découverte européenne de la Nouvelle-Zélande",
+  "texte": "Le 13 décembre 1642, le navigateur néerlandais Abel Tasman devient le premier Européen à découvrir la Nouvelle-Zélande. Ce territoire était toutefois déjà découvert et colonisé depuis plus de 700 ans par des populations polynésiennes ayant développé la culture maorie. Cet événement ouvre la voie à l'arrivée régulière d'explorateurs, de marins, de missionnaires et d'aventuriers tout au long du XVIIe siècle.",
+  "link": "https://fr.wikipedia.org/wiki/Histoire_de_la_Nouvelle-Z%C3%A9lande",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Belgique",
+  "capitale": "Bruxelles",
+  "texte": "Située en Europe de l'Ouest entre la France, les Pays-Bas, l'Allemagne, le Luxembourg et la mer du Nord, la Belgique est une monarchie constitutionnelle fédérale parlementaire. Ce pays de 30 688 km² compte 11 825 551 habitants, avec Bruxelles pour capitale. Il fait l'actualité après la démission du Premier ministre Bart De Wever, acceptée par le roi Philippe. Sa coalition à cinq partis a échoué à s'entendre sur un budget prévoyant 10 milliards d'euros d'économies.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/EU-Belgium.svg/langfr-330px-EU-Belgium.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Belgique",
+  "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les ambitions technologiques se heurtent aux réalités industrielles : SpaceX et Tesla abandonnent leur fusion face aux coûts de l'IA, et les centres de données menacent le réseau électrique britannique. Parallèlement, les puces Nvidia illustrent l'interdépendance mondiale face à la Chine, tandis qu'un pilote MediaTek expose les réseaux Wi-Fi.",
+   "items": [
+    {
+     "title": "Why the SpaceX-Tesla merger fell apart",
+     "titre": "Pourquoi la fusion entre SpaceX et Tesla a échoué",
+     "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+     "source": "The Verge",
+     "resume": "L'absorption de Tesla par SpaceX a été brusquement annulée, la convergence de leurs valorisations boursières rendant l'opération mathématiquement défavorable. Tesla doit ainsi continuer seul à financer ses coûteux projets d'IA, de robotaxis et de robots Optimus malgré l'essoufflement de ses ventes automobiles.",
+     "full": true
+    },
+    {
+     "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+     "titre": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "Le réseau électrique britannique a subi six alertes en deux semaines, risquant un déficit de 2 632 MW le 7 décembre. Avec 373 projets en attente, les centres de données pourraient absorber 10 % de l'électricité en 2030, retardant les raccordements jusqu'à dix ans.",
+     "full": true
+    },
+    {
+     "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+     "titre": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
+     "source": "Le Monde Pixels",
+     "resume": "Auditionné au Sénat sur l'exportation de puces vers la Chine, Nvidia dépend pourtant de TSMC à Taïwan, de la Corée du Sud et du néerlandais ASML. Privée de ce matériel, la Chine a bâti une alternative viable avec Huawei, DeepSeek et Alibaba.",
+     "full": true
+    },
+    {
+     "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+     "titre": "Pilote AP MediaTek : contournement d'authentification WPA2/WPA3, récupération de clé SAE, déni de service pré-authentification et autres failles",
+     "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+     "source": "Hacker News",
+     "resume": "Des vulnérabilités affectent le pilote de point d'accès de MediaTek, permettant de contourner l'authentification WPA2/WPA3 et d'extraire des clés SAE. Ces failles exposent également les appareils concernés à des attaques par déni de service avant même l'authentification.",
+     "full": false
+    },
+    {
+     "title": "☕️ Cyberattaque à la direction générale du Trésor",
+     "titre": "☕️ Cyberattaque à la direction générale du Trésor",
+     "link": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
+     "source": "Next",
+     "resume": "La direction générale du Trésor a suspendu des services après l'exploitation d'une faille critique d'un logiciel Microsoft dans la nuit du 9 au 10 décembre. L'incident coïncide avec une mise en demeure de la CNIL fustigeant les manquements de sécurité du ministère.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "L'IA progresse dans la traçabilité, les outils logiciels et la robotique. Google couple SynthID aux métadonnées C2PA pour authentifier les médias, tandis que Datasette intègre un assistant GraphQL et l'authentification Bluesky. Côté physique, Hyprlabs dévoile Roobot, un robot de livraison repliable à bas coût pour les restaurateurs.",
+   "items": [
+    {
+     "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+     "titre": "Le détecteur SynthID de Google vérifie désormais les métadonnées C2PA",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "source": "The Verge AI",
+     "resume": "Google étend son outil SynthID Detector et lance l'API Verify AI pour vérifier les métadonnées C2PA adoptées par Adobe et les fabricants photo. Ce suivi complète le filigrane SynthID en exposant l'historique d'édition, les logiciels utilisés et les signatures cryptographiques des images.",
+     "full": true
+    },
+    {
+     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+     "titre": "Le nouveau projet du cofondateur de Zoox est un robot de livraison métamorphe",
+     "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+     "source": "TechCrunch AI",
+     "resume": "Fondée par l'ex-PDG de Zoox Tim Kentley-Klay, Hyprlabs lance Roobot, un robot livreur atteignant 25 mph et capable de se replier pour le stockage. Sans frais client et facturant 10 % aux restaurants, la firme assemble 40 unités en Allemagne pour un pilote américain.",
+     "full": true
+    },
+    {
+     "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+     "titre": "Ajouter la prise en charge de GraphQL à Datasette et assembler des requêtes avec Datasette Agent (Jour 11 de l'Avent)",
+     "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+     "source": "Simon Willison",
+     "resume": "Le greffon datasette-graphql intègre désormais Datasette Agent afin d'assister par intelligence artificielle la création de requêtes GraphQL sur des bases SQLite. Une démonstration montre notamment le modèle GPT-6.3 Astra contourner de façon créative une table de données mal dénormalisée.",
+     "full": true
+    },
+    {
+     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+     "titre": "Connexion avec Bluesky pour Datasette et introduction aux permissions Datasette (Jour 12 de l'Avent)",
+     "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+     "source": "Simon Willison",
+     "resume": "Le nouveau greffon datasette-auth-atproto permet de se connecter à une instance Datasette via un compte Bluesky ou toute identité AT Protocol. Contrairement à l'authentification GitHub, il fonctionne immédiatement après installation sans nécessiter de configurer un fournisseur OAuth tiers.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les incidents frappent tous les secteurs : HashiCorp confirme une brèche sur HCP Terraform, Ledger alerte sur des clés compromises et EVE Online expose l'identité réelle de joueurs. Pour contrer les attaques automatisées par IA, Tracebit montre que des jeux vidéo leurres parviennent à piéger et ralentir les agents malveillants.",
+   "items": [
+    {
+     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+     "titre": "HashiCorp confirme que la violation de HCP Terraform a touché des clients alors que le service reste hors ligne",
+     "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+     "source": "The Hacker News",
+     "resume": "HashiCorp confirme qu'un accès non autorisé à HCP Terraform a touché quelques clients, maintenant le service hors ligne depuis mercredi. Les logiciels auto-hébergés restent épargnés, mais les clients sont invités à auditer leurs journaux et préparer le renouvellement de leurs identifiants.",
+     "full": true
+    },
+    {
+     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+     "titre": "Ledger exhorte les utilisateurs concernés à déplacer leurs fonds alors qu'une faille de signature expose des clés privées dans 8 applications crypto",
+     "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+     "source": "The Hacker News",
+     "resume": "Une faille d'aléa dans le SDK de Ledger expose la clé privée après plusieurs signatures sur Taproot et sept applications, menaçant environ 1 BTC. La mise à jour ne suffisant pas pour les clés déjà utilisées, les détenteurs doivent transférer leurs fonds.",
+     "full": true
+    },
+    {
+     "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+     "titre": "Les cyberattaques menées par IA peuvent être perturbées par Tetris et Breakout",
+     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+     "source": "BleepingComputer",
+     "resume": "Tracebit a piégé des agents d'IA attaquant un environnement AWS en dissimulant des jeux comme Tetris, NetHack ou les échecs. Ces leurres ont réduit les objectifs réussis de 21 %, doublé le temps d'attaque et fourni un signal d'alerte aux défenseurs.",
+     "full": true
+    },
+    {
+     "title": "EVE Online data breach exposes players' real-world identities",
+     "titre": "Une fuite de données d'EVE Online expose l'identité réelle des joueurs",
+     "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+     "source": "BleepingComputer",
+     "resume": "Fenris Creations a subi le 5 décembre une intrusion exposant courriels, noms réels, dates de naissance et noms de personnages des joueurs. Cette fuite permet de relier les avatars secondaires anonymes aux identités réelles, menaçant les stratégies en jeu et exposant au harcèlement.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "L'économie subit le contrecoup de l'IA, qui renchérit les ordinateurs, et des cyberattaques, avec 575 000 passagers aériens touchés via Apexx. Parallèlement, Moscou contourne les sanctions grâce au stablecoin Tether, tandis que la crise politique belge repousse à 2027 l'échéance de l'accord nucléaire avec Engie.",
+   "items": [
+    {
+     "title": "Kremlin-backed fintech laundered $10bn using Tether",
+     "titre": "Une fintech soutenue par le Kremlin a blanchi 10 milliards de dollars via Tether",
+     "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Le dispositif financier russe A7, soutenu par le Kremlin, s'est appuyé sur le stablecoin USDT de Tether pour blanchir 10 milliards de dollars. Ce circuit a permis aux entreprises russes de régler leurs importations en contournant les sanctions occidentales.",
+     "full": false
+    },
+    {
+     "title": "AI boom drives record rise in computer prices",
+     "titre": "L'essor de l'IA provoque une hausse record des prix des ordinateurs",
+     "link": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "L'essor de l'intelligence artificielle provoque une augmentation record des tarifs des ordinateurs. Aux États-Unis, dans la zone euro, au Canada et au Royaume-Uni, ces prix grimpent désormais à un rythme plus de deux fois supérieur à celui de l'inflation globale.",
+     "full": false
+    },
+    {
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "titre": "Ryanair et Jet2 touchés par une fuite de données concernant 575 000 passagers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Une faille chez le prestataire Apexx a exposé les données de 500 000 clients de Ryanair, 75 000 de Jet2 et 100 de Virgin Atlantic. Ryanair a suspendu ses paiements via ce service, tandis que Gumtree et Premier Inn rapportent aussi des incidents.",
+     "full": true
+    },
+    {
+     "title": "Conséquence de la démission du gouvernement belge: Bruxelles prolonge sa lettre d'intention avec Engie sur la cession de ses activités nucléaires",
+     "titre": "Conséquence de la démission du gouvernement belge: Bruxelles prolonge sa lettre d'intention avec Engie sur la cession de ses activités nucléaires",
+     "link": "https://www.bfmtv.com/economie/entreprises/energie/consequence-de-la-demission-du-gouvernement-belge-bruxelles-prolonge-sa-lettre-d-intention-avec-engie-sur-la-cession-de-ses-activites-nucleaires_AD-202612130152.html",
+     "source": "BFM Business",
+     "resume": "En raison de la crise politique, l'État belge et Engie reportent l'accord sur le rachat des réacteurs et prolongent leur lettre d'intention jusqu'au 30 juin 2027. Ce sursis préserve les avancées négociées malgré des divergences persistantes sur le prix.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Sur la scène internationale, les crises politiques et humanitaires persistent en parallèle des mutations énergétiques. En Belgique, le Premier ministre démissionne après l'échec du budget, tandis qu'à Gaza les frappes continuent sous le nouveau gouvernement israélien. Côté énergie, Sinopec estime que la demande pétrolière chinoise a déjà dépassé son pic.",
+   "items": [
+    {
+     "title": "Explosion dans une usine en Serbie : le bilan passe à 13 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+     "titre": "Explosion dans une usine en Serbie : le bilan passe à 13 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+     "link": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-13-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+     "source": "Le Monde International",
+     "resume": "Une série d'explosions à l'usine d'explosifs Prva Iskra de Baric, près de Belgrade, a fait 13 morts, près de 1 800 blessés et nécessité l'évacuation de 6 000 habitants. Le pays observe trois jours de deuil national alors que les autorités enquêtent entre accident et sabotage.",
+     "full": true
+    },
+    {
+     "title": "Belgium's prime minister resigns after failed budget negotiations",
+     "titre": "Le Premier ministre belge démissionne après l'échec des négociations budgétaires",
+     "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Bart De Wever a remis sa démission au roi Philippe après l'échec de sa coalition à cinq partis sur un plan d'économies de 10 milliards d'euros. Chargé des affaires courantes avec des budgets provisoires, il ouvre une période d'incertitude pouvant mener à de nouvelles élections.",
+     "full": true
+    },
+    {
+     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+     "titre": "À Gaza, des médecins sauvent un bébé extrait de sa mère tuée dans une frappe aérienne israélienne",
+     "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "À Khan Younès, des médecins ont extrait vivant un nouveau-né blessé du ventre de sa mère tuée avec son mari par une frappe israélienne. Au moins 15 personnes ont péri en deux jours depuis l'investiture de Gadi Eisenkot, fragilisant l'espoir autour du cessez-le-feu.",
+     "full": true
+    },
+    {
+     "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+     "titre": "Un raffineur chinois affirme que la demande de pétrole a atteint son pic : ce que cela signifie pour le Golfe et les autres",
+     "link": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Selon Sinopec, la consommation chinoise de pétrole a probablement culminé en 2025 et devrait reculer de 8 % cette année sous l'effet de l'électrification des transports et des prix élevés. Ce retournement menace les débouchés des pays exportateurs du Golfe, de Russie et d'Amérique latine.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Les alliances politiques évoluent des deux côtés de l'Atlantique. En France, les Écologistes s'unissent à Jean-Luc Mélenchon pour 2027 après le retrait de Marine Tondelier. Aux États-Unis, le Sénat évite de justesse une paralysie budgétaire, tandis que la Russie freine l'entrée de la Pologne au G20 souhaitée par Donald Trump.",
+   "items": [
+    {
+     "title": "Le Canada et l’Inde concluent un vaste accord commercial",
+     "titre": "Le Canada et l’Inde concluent un vaste accord commercial",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-12/le-canada-et-l-inde-concluent-un-vaste-accord-commercial.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "Mark Carney et Narendra Modi ont scellé un pacte levant les droits sur 95 % des exportations canadiennes vers l'Inde pour viser 70 milliards d'échanges en 2030. Motivé par les tarifs américains, cet accord élargit la coopération sécuritaire tout en éludant les ingérences indiennes.",
+     "full": true
+    },
+    {
+     "title": "EN DIRECT, présidentielle 2027 : les adhérents des Ecologistes choisissent de soutenir Jean-Luc Mélenchon ; Marine Tondelier retire sa candidature",
+     "titre": "EN DIRECT, présidentielle 2027 : les adhérents des Ecologistes choisissent de soutenir Jean-Luc Mélenchon ; Marine Tondelier retire sa candidature",
+     "link": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Les adhérents écologistes ont approuvé la coalition avec La France insoumise lors d'un vote à 75 % de participation, retirant la candidature de Marine Tondelier. Malgré des protestations de militants opposés, LFI salue ce soutien autour de Jean-Luc Mélenchon pour la présidentielle de 2027.",
+     "full": true
+    },
+    {
+     "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+     "titre": "Le Sénat adopte un texte budgétaire temporaire, évitant de justesse une paralysie de l'État fédéral",
+     "link": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+     "source": "NPR Politics",
+     "resume": "Le Sénat américain a adopté vendredi une loi de financement temporaire, évitant de justesse une fermeture des administrations fédérales. Ce compromis budgétaire assure la continuité des services publics jusqu'à la mi-mars.",
+     "full": true
+    },
+    {
+     "title": "Trump wants Poland in the G20. Russia is standing in the way.",
+     "titre": "Trump veut la Pologne dans le G20. La Russie s'y oppose.",
+     "link": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "Soutenu par Donald Trump, Varsovie brigue au sommet de Miami un siège permanent au G20, forte d'un PIB supérieur à 1 000 milliards de dollars. Cette candidature se heurte toutefois au blocage de la Russie et du Brésil face à une Europe déjà représentée.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
