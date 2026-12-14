@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Londres accuse le FSB russe d'une cyberattaque contre son secteur énergétique",
+   "resume": "Le premier ministre britannique Andy Burnham a accusé le 16e centre du FSB d'avoir mené en juin une cyberattaque inédite contre le secteur énergétique britannique, entraînant le gel de ses avoirs. Selon Londres, l'incident n'a pas menacé l'approvisionnement ni visé de site nucléaire, et s'inscrit dans la lignée d'une attaque en Pologne en décembre 2025. Moscou rejette des accusations jugées « infondées », tandis que la cible exacte et la durée de l'intrusion demeurent inconnues.",
+   "sources": [
+    {
+     "source": "The Record",
+     "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack"
+    },
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2026/12/14/le-royaume-uni-accuse-la-russie-d-une-cyberattaque-inedite-contre-son-secteur-energetique-menee-en-juin_6821554_3210.html"
+    },
+    {
+     "source": "Next",
+     "link": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/europe/20261214-royaume-uni-accuse-russie-cyberattaque-contre-secteur-%C3%A9nerg%C3%A9tique-juin"
+    }
+   ]
+  },
+  {
+   "titre": "Un séisme meurtrier frappe le nord-ouest de la Chine dans un froid glacial",
+   "resume": "Un tremblement de terre peu profond de 10 km a tué au moins 61 personnes dans le Gansu et le Ningxia, endommageant plus de 6 300 habitations. Les températures négatives et la neige compliquent les secours mobilisés pour dégager les survivants. Des divergences subsistent sur les bilans : la Chine évalue la magnitude à 5,8 et compte jusqu'à 121 blessés et 44 personnes piégées, contre une magnitude de 5,4 selon l'USGS et environ 90 blessés selon d'autres sources.",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/video/2026/12/14/en-chine-les-images-du-seisme-de-magnitude-5-8-qui-a-fait-61-morts_6821551_3210.html"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Israël approuve une commission d'enquête indépendante sur le 7-Octobre",
+   "resume": "Le gouvernement du nouveau premier ministre Gadi Eisenkot a approuvé à l'unanimité la création d'une commission d'enquête d'État indépendante sur les failles du 7 octobre 2023 et la guerre à Gaza. Composée de cinq membres et soutenue par les familles de victimes, elle pourra contraindre des responsables à témoigner, dont Benyamin Nétanyahou. Ce dernier et le Likoud dénoncent une instance partiale, tandis que l'incertitude demeure sur la suite du conflit malgré un ton plus modéré.",
+   "sources": [
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-approuve-une-commission-d-enqu%C3%AAte-sur-le-7-octobre"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/14/israel-le-nouveau-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821550_6325529.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Inférence d'appartenance (Membership Inference)",
+  "explication": "L'inférence d'appartenance est une attaque visant un modèle d'IA pour déterminer si une donnée précise figurait dans son jeu d'entraînement. Un modèle mémorise parfois ces exemples et répond avec une confiance plus élevée ou une erreur moindre que sur des données inédites. En mesurant ces écarts statistiques via des requêtes ciblées, un attaquant déduit la présence d'informations personnelles. Ce mécanisme est au cœur de PANAME, la bibliothèque lancée par la CNIL et l'ANSSI pour auditer la conformité des modèles au RGPD.",
+  "link": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+  "source": "ActuIA"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Denis Villeneuve évoque son futur James Bond et Dune 3",
+  "texte": "Le réalisateur Denis Villeneuve explique vouloir réaliser le prochain James Bond par sentiment de liberté créative acquis sur Dune. Il se réjouit du recrutement de Robert Pattinson pour succéder à Daniel Craig dans le rôle de 007. Il prépare parallèlement Dune: Part Three, adapté de Dune Messiah avec Timothée Chalamet, qu'il décrit comme aussi personnel que ses premiers longs-métrages.",
+  "link": "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 1995,
+  "titre": "Signature des accords de paix de Dayton",
+  "texte": "Le 14 décembre 1995, les accords de Dayton ont été signés à Paris, mettant officiellement fin à la guerre en Bosnie-Herzégovine. Leur nom vient de la ville de Dayton, dans l'Ohio, où les négociations s'étaient tenues sur la base aérienne Wright-Patterson. Ces accords marquent un tournant majeur dans l'histoire des Balkans en clôturant un conflit majeur en ex-Yougoslavie.",
+  "link": "https://fr.wikipedia.org/wiki/Accords_de_Dayton",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Chine",
+  "capitale": "Pékin",
+  "texte": "Située en Asie de l'Est, la Chine s'étend sur 9 600 000 km² entre l'océan Pacifique, l'Asie centrale et l'Himalaya. Ce pays frontalier de quatorze États, dont la Russie, l'Inde et le Vietnam, présente des reliefs variés mêlant plaines, déserts et hauts plateaux. Elle fait aujourd'hui l'actualité en raison d'un séisme de magnitude 5,8 ayant frappé le Gansu et le Ningxia, causant 61 morts et 121 blessés dans des conditions hivernales compliquant les secours.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CHN_orthographic.svg/langfr-330px-CHN_orthographic.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Chine",
+  "link": "https://www.lemonde.fr/international/video/2026/12/14/en-chine-les-images-du-seisme-de-magnitude-5-8-qui-a-fait-61-morts_6821551_3210.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Sécurité et souveraineté dominent le secteur : GitHub dévoile l'ampleur d'un piratage via VS Code et Dropbear SSH subit une faille critique. Pendant ce temps, Volkswagen peinera à éviter Taïwan pour ses puces, la Chine sous-exploite ses data centers et le Brésil taxe les géants du numérique.",
+   "items": [
+    {
+     "title": "Sept mois après l’incident, GitHub confirme que des données clients ont été exfiltrées",
+     "titre": "Sept mois après l’incident, GitHub confirme que des données clients ont été exfiltrées",
+     "link": "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/",
+     "source": "Next",
+     "resume": "GitHub révèle qu'une extension VS Code Nx Console piégée a dérobé un jeton OAuth en mai, compromettant 4 300 dépôts internes et une clé GHES. L'entreprise a révoqué les identifiants exposés, restreint les extensions autorisées et notifié les clients affectés.",
+     "full": true
+    },
+    {
+     "title": "Volkswagen conçoit ses propres puces à Dresde, mais ne pourra toujours pas se passer de Taïwan",
+     "titre": "Volkswagen conçoit ses propres puces à Dresde, mais ne pourra toujours pas se passer de Taïwan",
+     "link": "https://www.numerama.com/vroom/2400803-volkswagen-concoit-ses-propres-puces-a-dresde-mais-ne-pourra-toujours-pas-se-passer-de-taiwan.html",
+     "source": "Numerama",
+     "resume": "À partir de 2027, Volkswagen développera à Dresde ses puces Lambda 51° pour l'IA et l'infodivertissement, espérant réduire de 10 à 15 % ses coûts de SoC. Leur fabrication pourrait toutefois dépendre de TSMC à Taïwan pour les gravures les plus fines.",
+     "full": true
+    },
+    {
+     "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+     "titre": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "Promus comme moteurs économiques jusque dans les montagnes du Hubei, les data centers chinois affichent un taux d'occupation de 71,4 % fin juin. Malgré un demi-millier d'installations existantes et autant en construction, beaucoup de serveurs restent sous-utilisés.",
+     "full": true
+    },
+    {
+     "title": "☕️ Le Brésil taxe les géants du numérique",
+     "titre": "☕️ Le Brésil taxe les géants du numérique",
+     "link": "https://next.ink/brief-article/le-bresil-taxe-les-geants-du-numerique/",
+     "source": "Next",
+     "resume": "Le Congrès brésilien instaure une taxe de 5 % sur les revenus locaux des plateformes numériques dépassant 750 millions d'euros de chiffre d'affaires mondial. Attendue à 1,1 milliard d'euros en 2027, elle financera la cybersécurité et le journalisme.",
+     "full": true
+    },
+    {
+     "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+     "titre": "CVE-2026-146431 : une fuite temporelle dans Dropbear SSH permet l'extraction de la clé privée ECDSA",
+     "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+     "source": "Hacker News",
+     "resume": "La vulnérabilité CVE-2026-146431 expose Dropbear SSH à une fuite temporelle permettant de récupérer une clé privée ECDSA. Cette faille menace la sécurité des serveurs reposant sur cette implémentation SSH.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "L'IA oscille entre puissance industrielle et contrôle des dérives. Nvidia verrouille le marché via CUDA tandis que GPT-6.3 Astra code des vidéos et que des start-up clonent des médecins. En réponse aux risques de fuite de données, la CNIL et l'ANSSI lancent l'outil d'audit open source PANAME.",
+   "items": [
+    {
+     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+     "titre": "Des médecins payés 500 dollars de l'heure pour créer des clones IA d'eux-mêmes",
+     "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+     "source": "MIT Technology Review",
+     "resume": "Des start-up comme Brox paient des médecins pour entraîner des clones IA reproduisant leurs décisions cliniques, facturés jusqu'à 2 millions de dollars par an aux laboratoires. Ces répliques accélèrent les études de marché, bien que leur fidélité reste à prouver.",
+     "full": true
+    },
+    {
+     "title": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+     "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+     "link": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+     "source": "ActuIA",
+     "resume": "Avec 107,6 milliards de dollars tirés des centres de données au dernier trimestre, Nvidia domine l'IA grâce à son écosystème logiciel CUDA. Porter du code optimisé vers les puces concurrentes d'AMD, d'Amazon ou de Google exige de longs mois de réécriture.",
+     "full": true
+    },
+    {
+     "title": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
+     "titre": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
+     "link": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+     "source": "ActuIA",
+     "resume": "La CNIL, l'ANSSI, Inria et le PEReN lancent PANAME, une bibliothèque open source simulant des attaques d'inférence d'appartenance et de reconstruction sur les modèles d'IA. Cet outil aide les entreprises à évaluer les fuites de données personnelles pour le RGPD.",
+     "full": true
+    },
+    {
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "titre": "GPT-6.3 Astra excelle dans la création vidéo et la modélisation 3D",
+     "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "source": "Simon Willison",
+     "resume": "OpenAI ayant retiré Sora, le nouveau modèle GPT-6.3 Astra génère des vidéos animées en écrivant du code C++, Python et JavaScript autour d'images statiques. Il assemble ainsi des moteurs de simulation, de la synthèse vocale et des sous-titres sur mesure.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les services numériques subissent pannes et intrusions : Etherscan a été compromis via des failles Microsoft, tandis qu'Azure, Microsoft 365, des ministères français et Ryanair ont connu incidents ou piratages. En Belgique, Cloudflare supprimera son résolveur DNS 1.1.1.1 pour éviter des astreintes judiciaires.",
+   "items": [
+    {
+     "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+     "titre": "Le Royaume-Uni accuse le FSB russe d'une cyberattaque contre son secteur énergétique et sanctionne l'unité d'espionnage",
+     "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+     "source": "The Record",
+     "resume": "Londres attribue au 16e centre du FSB une cyberattaque limitée menée en juin contre son secteur énergétique et gèle ses avoirs. Ces sanctions s'accompagnent d'un rapprochement avec la Pologne, dont le réseau électrique a aussi été ciblé en décembre 2025.",
+     "full": true
+    },
+    {
+     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+     "titre": "Etherscan indique que des attaquants ont exploité des failles ASP.NET et IIS pour compromettre certains serveurs",
+     "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+     "source": "The Hacker News",
+     "resume": "L'explorateur Ethereum Etherscan a subi une intrusion via les failles critiques NemesIIS et IIS2Bleed dans Microsoft ASP.NET et IIS, pourtant corrigées en décembre. La plateforme a appliqué les correctifs et renouvelé ses clés, tout en enquêtant sur d'éventuels accès.",
+     "full": true
+    },
+    {
+     "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+     "titre": "Cloudflare arrêtera son service DNS 1.1.1.1 en Belgique le 2 janvier",
+     "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+     "source": "BleepingComputer",
+     "resume": "Sous la pression d'une astreinte de 100 000 euros par jour imposée par la justice belge pour bloquer des sites pirates, Cloudflare retirera son résolveur 1.1.1.1 le 2 janvier 2027. Ce retrait risque de perturber des sites légitimes et des objets connectés.",
+     "full": true
+    },
+    {
+     "title": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
+     "titre": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
+     "source": "Le Monde Informatique",
+     "resume": "Les 12 et 13 décembre, des défaillances sur Exchange Online et Azure Storage ont perturbé Microsoft 365 et le cloud mondial. Parallèlement, Bercy et les ministères sociaux ont signalé des cyberattaques distinctes, tandis que Ryanair révélait une fuite touchant 500 000 clients.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Tandis que quatre salariés français sur dix perdent du pouvoir d'achat, la croissance nationale mise sur les livraisons d'Airbus. À l'international, BP cède ses actifs en mer du Nord et les financements garantis par des puces d'IA franchissent les 200 milliards de dollars.",
+   "items": [
+    {
+     "title": "Chip-backed AI debt deals surpass $200bn",
+     "titre": "Les accords de dette IA garantis par des puces dépassent les 200 milliards de dollars",
+     "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Les financements par emprunt adossés à des puces d'IA franchissent la barre des 200 milliards de dollars. Cette nouvelle classe d'actifs devrait dépasser la dette liée aux data centers, exposant toutefois les prêteurs à un risque de dépréciation matérielle.",
+     "full": false
+    },
+    {
+     "title": "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021",
+     "titre": "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/14/pres-de-quatre-salaries-sur-dix-ont-perdu-du-pouvoir-d-achat-depuis-2021_6821552_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Selon un baromètre Silae et Ouest-France, près de 40 % des salariés du privé ont vu leur salaire évoluer moins vite que l'inflation cumulée de 16,8 % depuis 2021. Seuls 37,3 % ont reçu une hausse d'au moins 2 % en 2026.",
+     "full": true
+    },
+    {
+     "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+     "titre": "BP conclut un accord de 3,6 milliards de dollars pour quitter la mer du Nord après 60 ans",
+     "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "BP vend ses derniers actifs en mer du Nord à Serica Energy pour 3,6 milliards de dollars, mettant fin à soixante ans d'exploitation. Ce retrait, lié à une fiscalité jugée lourde, menace des emplois locaux et relance le débat énergétique britannique.",
+     "full": true
+    },
+    {
+     "title": "\"On s'attend à ce que ce trimestre sauve un peu les meubles\": la croissance française s'en remet aux livraisons du champion Airbus pour terminer l'année dans le vert",
+     "titre": "\"On s'attend à ce que ce trimestre sauve un peu les meubles\": la croissance française s'en remet aux livraisons du champion Airbus pour terminer l'année dans le vert",
+     "link": "https://www.bfmtv.com/economie/entreprises/aeronautique/on-s-attend-a-ce-que-ce-trimestre-sauve-un-peu-les-meubles-la-croissance-francaise-s-en-remet-aux-livraisons-du-champion-airbus-pour-terminer-l-annee-dans-le-vert_AV-202612140401.html",
+     "source": "BFM Business",
+     "resume": "Airbus doit livrer 161 appareils en décembre pour atteindre son objectif annuel de 870 avions, après 709 livraisons fin novembre. Ce pic d'activité de fin d'année devrait soutenir les exportations françaises et porter la croissance nationale du quatrième trimestre à 0,2 %.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Entre escalades militaires et redémarrages fragiles, le Koweït condamne des tirs iraniens de drones et de missiles ayant visé une installation américaine sur son sol. En Afrique de l'Est, Somali Airlines relance ses vols après trente-cinq ans d'arrêt malgré des combats persistants dans le Sud-Ouest du pays.",
+   "items": [
+    {
+     "title": "En Chine, les images du séisme de magnitude 5,8 qui a fait 61 morts",
+     "titre": "En Chine, les images du séisme de magnitude 5,8 qui a fait 61 morts",
+     "link": "https://www.lemonde.fr/international/video/2026/12/14/en-chine-les-images-du-seisme-de-magnitude-5-8-qui-a-fait-61-morts_6821551_3210.html",
+     "source": "Le Monde International",
+     "resume": "Un séisme de magnitude 5,8 a frappé le nord-ouest de la Chine, tuant 59 personnes dans le Gansu et deux dans le Ningxia, avec 121 blessés. Les opérations de secours, compliquées par la neige et le froid, touchent à leur fin.",
+     "full": true
+    },
+    {
+     "title": "Israël : le nouveau gouvernement approuve une commission d'enquête sur le 7 Octobre",
+     "titre": "Israël : le nouveau gouvernement approuve une commission d'enquête sur le 7 Octobre",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-approuve-une-commission-d-enqu%C3%AAte-sur-le-7-octobre",
+     "source": "France 24",
+     "resume": "Le nouveau gouvernement israélien a approuvé à l'unanimité lundi la création d'une commission d'enquête indépendante sur les failles sécuritaires du 7 octobre 2023. Cette instance doit éclaircir les responsabilités entourant l'attaque la plus meurtrière de l'histoire du pays.",
+     "full": false
+    },
+    {
+     "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+     "titre": "La compagnie nationale somalienne reprend ses vols 35 ans après le début de la guerre civile",
+     "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+     "source": "The Guardian World",
+     "resume": "Somali Airlines a effectué dimanche son premier vol passagers depuis 1991 entre Mogadiscio et Nairobi avec trois appareils, marquant le retour de la compagnie nationale. Ce redémarrage intervient malgré des combats persistants entre forces fédérales et factions dans l'État du Sud-Ouest.",
+     "full": true
+    },
+    {
+     "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+     "titre": "Le Koweït condamne les attaques iraniennes de drones et de missiles qu'il qualifie de « violation flagrante »",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Le Koweït a dénoncé des frappes iraniennes de drones et de missiles sur son territoire comme une violation flagrante. Les Gardiens de la révolution iraniens ont revendiqué le ciblage d'un centre de contrôle des communications américain sur la base aérienne d'Ali al-Salem.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, Sébastien Lecornu déploie le 49.3 après le rejet des motions de censure sur le budget social. En Europe, Giorgia Meloni bloque la réforme du marché carbone ETS. Au G20, Mark Carney plaide pour encadrer l'IA tandis que le Canada rend hommage à Paul Martin.",
+   "items": [
+    {
+     "title": "Paul Martin (1938-2026) | Le Canada salue un grand",
+     "titre": "Paul Martin (1938-2026) | Le Canada salue un grand",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-13/paul-martin-1938-2026/le-canada-salue-un-grand.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "L'ancien premier ministre canadien et ex-ministre des Finances Paul Martin est décédé à l'âge de 88 ans. Les principaux partis politiques canadiens ainsi que les indépendantistes québécois ont salué unanimement son parcours.",
+     "full": false
+    },
+    {
+     "title": "Carney says AI is a potential threat to humanity. He’s pushing G20 leaders to rein it in",
+     "titre": "Carney déclare que l'IA est une menace potentielle pour l'humanité et exhorte les dirigeants du G20 à l'encadrer",
+     "link": "https://www.cbc.ca/news/politics/carney-g20-ai-9.7460014?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Au sommet du G20 en Floride, le premier ministre canadien Mark Carney pousse pour une gouvernance mondiale de l'IA inspirée du Conseil de stabilité financière. Cette approche collaborative vise à convaincre les États-Unis de Donald Trump, hostiles à toute réglementation stricte.",
+     "full": true
+    },
+    {
+     "title": "EN DIRECT, budget 2027 : la première motion de censure sur le budget de la « Sécu » est rejetée",
+     "titre": "EN DIRECT, budget 2027 : la première motion de censure sur le budget de la « Sécu » est rejetée",
+     "link": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "L'Assemblée nationale a rejeté les motions de censure visant le volet recettes du budget de la Sécurité sociale, qui n'ont pas atteint les 288 voix requises. Le premier ministre Sébastien Lecornu a ensuite engagé l'article 49.3 sur la partie dépenses.",
+     "full": true
+    },
+    {
+     "title": "Wie Meloni die Verhandlungen über die ETS-Reform kippte",
+     "titre": "Comment Meloni a fait capoter les négociations sur la réforme de l'ETS",
+     "link": "https://www.politico.eu/article/wie-meloni-die-verhandlungen-ueber-die-ets-reform-kippte/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "La dirigeante italienne Giorgia Meloni a convaincu la Roumanie et la Grèce de rejoindre une minorité de blocage, empêchant un compromis européen sur la réforme du marché carbone ETS. Ce blocage reporte les discussions en 2027 et menace la future taxe ETS2.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
