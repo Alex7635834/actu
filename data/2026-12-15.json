@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "05:50",
+ "ai": true,
+ "une": [
+  {
+   "titre": "OpenAI dévoile Skydive pour automatiser le contrôle du Mac",
+   "resume": "OpenAI a présenté Skydive, une fonctionnalité de ChatGPT sur macOS capable d'interagir directement avec le bureau et les applications à très grande vitesse. Le système analyse un flux vidéo continu et les instructions vocales, dessinant des repères visuels sur l'écran. Très gourmande en ressources de calcul et limitée par des quotas d'heures stricts, elle conserve des transcriptions textuelles lors d'alertes de sécurité mais ne stockerait pas les flux captés selon l'entreprise.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+     "source": "Next",
+     "link": "https://next.ink/274021/avec-skydive-chatgpt-peut-piloter-un-mac-a-la-voix/"
+    }
+   ]
+  },
+  {
+   "titre": "Attaques massives et ver autonome contre les serveurs Microsoft IIS",
+   "resume": "Une vague d'attaques cible deux failles critiques affectant l'écosystème web de Microsoft, CVE-2026-142748 (NemesIIS) et CVE-2026-105519, touchant des milliers d'organisations. Un ver à propagation autonome nommé NemesIIS Autohunt analyse et infecte des plages réseau entières pour y déployer rançongiciels et mineurs. Les experts recommandent d'appliquer sans délai les mises à jour d'urgence et de renouveler les clés de machine ASP.NET, le correctif ne neutralisant pas les accès illégitimes préexistants.",
+   "sources": [
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates"
+    }
+   ]
+  },
+  {
+   "titre": "Tensions sur l'Ukraine et débats sur l'IA au sommet du G20 à Miami",
+   "resume": "Réunis en Floride pour le sommet du G20, les dirigeants mondiaux font face à de profondes divergences géopolitiques et économiques. Alors que Donald Trump insiste sur la négociation avec Moscou après une intervention vidéo de Vladimir Poutine, plusieurs alliés européens et le Canadien Mark Carney ont réclamé sanctions et discipline budgétaire face à la Russie. Les échanges portent également sur le développement et la régulation d'une intelligence artificielle sûre.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/am%C3%A9riques/20261215-en-direct-intelligence-artificielle-sommet-g20-mardi"
+    },
+    {
+     "source": "La Presse",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-14/sommet-du-g20/mark-carney-appelle-a-la-discipline-budgetaire.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Vérification neuro-symbolique",
+  "explication": "La vérification neuro-symbolique associe la génération statistique de texte d'un grand modèle de langage avec des validateurs symboliques programmés selon des règles logiques strictes. Un composant d'IA génère du code de contrôle ou une réponse, puis un moteur d'exécution vérifie formellement le respect de contraintes prédéfinies comme des formats ou des valeurs chiffrées. Ce mécanisme permet de rattraper les hallucinations ou erreurs de calcul sans réentraîner l'ensemble du réseau neuronal. Les chercheurs d'IBM s'en inspirent pour bâtir ProgInf, qui force les modèles à s'auto-corriger.",
+  "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "source": "Hugging Face"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "The Hunger Games domine le box-office britannique avant un choc de franchises",
+  "texte": "Le préquel de « The Hunger Games » conserve la première place au Royaume-Uni et en Irlande pour son quatrième week-end d'exploitation, devançant des productions avec Johnny Depp ou Robert De Niro. Le secteur se prépare désormais à une forte affluence en salles. Les sorties imminentes de « Avengers: Doomsday » et « Dune: Part Three » s'annoncent comme les blockbusters majeurs de cette fin d'année.",
+  "link": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 1976,
+  "titre": "Le référendum sur la réforme politique en Espagne",
+  "texte": "Le 15 décembre 1976, le peuple espagnol approuve par référendum la loi pour la réforme politique. Ce texte capital démantèle juridiquement les institutions du régime franquiste pour établir un cadre parlementaire représentatif. Il a permis d'engager pacifiquement la transition démocratique espagnole et de préparer la rédaction d'une constitution moderne.",
+  "link": "https://fr.wikipedia.org/wiki/Espagne",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Inde",
+  "capitale": "New Delhi",
+  "texte": "L'Inde est un pays d'Asie du Sud qui s'étend sur la plus grande partie du sous-continent indien, frontalier notamment du Pakistan, de la Chine et du Bangladesh. Cette république fédérale très peuplée figure parmi les principales puissances économiques mondiales. Le pays fait l'actualité après une explosion souterraine de méthane dans une mine de charbon de l'État du Bengale-Occidental, qui laisse plus de cinquante mineurs pris au piège.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/India_%28orthographic_projection%29.svg/langfr-330px-India_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Inde",
+  "link": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
+  "source": "Al Jazeera"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les investissements en infrastructures informatiques restent intenses : Oracle valorise ses clusters de GPU face aux défections de Microsoft et sécurise son financement jusqu'en 2030. En parallèle, Kodiak lance le fret lourd sans chauffeur au Texas et Microsoft réécrit son application Xbox en Rust pour accroître ses performances.",
+   "items": [
+    {
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "titre": "OpenAI affirme que ChatGPT utilisera votre ordinateur plus vite que vous grâce à Skydive",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "source": "The Verge",
+     "resume": "OpenAI lance Skydive sur macOS, une interface exploitant GPT-6.1 Terra capable de piloter un ordinateur par flux vidéo et commandes vocales. Elle exécute des tâches en deux minutes contre onze auparavant, tout en affichant des annotations en surimpression à l'écran.",
+     "full": true
+    },
+    {
+     "title": "Kodiak launches daily driverless freight runs in Texas",
+     "titre": "Kodiak lance des trajets quotidiens de fret sans chauffeur au Texas",
+     "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+     "source": "The Verge",
+     "resume": "Kodiak AI déploie cinq semi-remorques autonomes sans chauffeur humain de secours sur l'autoroute reliant Dallas à Houston pour Ikea. L'entreprise concrétise quatre ans d'essais supervisés afin de rivaliser avec Aurora sans mobiliser des milliards de dollars.",
+     "full": true
+    },
+    {
+     "title": "Microsoft dégaine une préversion en Rust de son application Xbox",
+     "titre": "Microsoft dégaine une préversion en Rust de son application Xbox",
+     "link": "https://next.ink/274057/microsoft-degaine-une-preversion-en-rust-de-son-application-xbox/",
+     "source": "Next",
+     "resume": "Microsoft propose une préversion expérimentale pour Windows de son application Xbox, entièrement réécrite en langage Rust. Cette mouture réduit la consommation de mémoire vive de 70 % et permet un démarrage quasi instantané en moins de deux secondes.",
+     "full": true
+    },
+    {
+     "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+     "titre": "Oracle affirme avoir immédiatement revendu les GPU abandonnés par Microsoft",
+     "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+     "source": "TechCrunch",
+     "resume": "Face au non-renouvellement par Microsoft d'un vaste cluster de calcul, Oracle a revendu l'accès à ces puces en 6,5 heures avec une prime de 12 %. L'opération vise à rassurer les investisseurs sur la solidité de la demande en infrastructures cloud.",
+     "full": true
+    },
+    {
+     "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+     "titre": "Oracle nargue les sceptiques de l'IA et se dit « entièrement financé » jusqu'en 2030 pour ses infrastructures",
+     "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+     "source": "TechCrunch",
+     "resume": "Oracle affiche 22,1 milliards de dollars de chiffre d'affaires trimestriel et garantit le financement de ses infrastructures IA jusqu'en 2030. Malgré un flux de trésorerie négatif de 24,4 milliards, l'entreprise s'appuie sur le préfinancement de ses clients et fournisseurs.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les assistants gagnent en autonomie avec le déploiement multi-applications de Gemini Agent par Google. Pour fiabiliser les actions des modèles, la recherche mise sur la simulation physique pour la dextérité des robots chez Eka Robotics et sur la génération de code auto-vérifié avec IBM ProgInf.",
+   "items": [
+    {
+     "title": "AI taught robots to think. Now they need to learn to move.",
+     "titre": "L'IA a appris aux robots à penser. Ils doivent maintenant apprendre à bouger.",
+     "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+     "source": "MIT Technology Review",
+     "resume": "Si les modèles frontière excellent dans la planification, la précision physique des robots nécessite un apprentissage par renforcement en simulation plutôt que par imitation humaine. Ce procédé virtuel permet d'expérimenter des millions d'itérations en toute sécurité pour acquérir des réflexes correctifs.",
+     "full": true
+    },
+    {
+     "title": "The free Gemini Agent begins rolling out in Gemini app today",
+     "titre": "L'agent gratuit Gemini commence à être déployé aujourd'hui dans l'application Gemini",
+     "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "source": "Ars Technica AI",
+     "resume": "Google lance Gemini Agent aux États-Unis, au Canada, en Australie et en Corée du Sud au sein de son écosystème mobile et bureautique. L'outil peut exécuter des tâches multi-étapes en interagissant directement avec Gmail, Drive, Messages et Google Pay.",
+     "full": true
+    },
+    {
+     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "titre": "Refactoriser des tables dans Datasette avec « extract columns »",
+     "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+     "source": "Simon Willison",
+     "resume": "Datasette intègre une nouvelle interface permettant d'extraire une ou plusieurs colonnes d'une table dénormalisée vers une table liée par clé étrangère. Cette fonctionnalité s'appuie sur le mécanisme sous-jacent de sqlite-utils afin de simplifier le nettoyage de données.",
+     "full": true
+    },
+    {
+     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+     "titre": "Inférence programmatique : compiler des requêtes en programmes auto-vérificateurs",
+     "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "source": "Hugging Face",
+     "resume": "IBM Research présente ProgInf, un système qui traduit les instructions utilisateurs en programmes Python vérifiant automatiquement la conformité des réponses de modèles d'IA. Testé sur Granite 4.1, ce mécanisme de correction itérative augmente les scores de suivi d'instructions d'environ cinq points.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Outre la vague d'infections ciblant l'infrastructure IIS, la messagerie professionnelle est fragilisée par l'affaire SoftSeal. Cette manœuvre a exploité des passerelles internes Microsoft 365 pour usurper des marques réputées tout en satisfaisant pleinement les protocoles d'authentification SPF et DMARC.",
+   "items": [
+    {
+     "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+     "titre": "Un ver à propagation autonome exploite une faille RCE critique d'ASP.NET pour infecter les serveurs Microsoft IIS",
+     "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+     "source": "The Hacker News",
+     "resume": "Le ver NemesIIS Autohunt cible la faille critique CVE-2026-142748 pour compromettre massivement des serveurs IIS non authentifiés dans des dizaines de pays. Plus de 289 000 attaques ont déjà été détectées pour déployer rançongiciels, mineurs de cryptomonnaies et portes dérobées.",
+     "full": true
+    },
+    {
+     "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+     "titre": "Des pirates automatisent l'exploitation de NemesIIS avec un logiciel malveillant à propagation autonome",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+     "source": "BleepingComputer",
+     "resume": "Le logiciel malveillant NemesIIS Autohunt scanne automatiquement des plages d'adresses réseau pour infecter des serveurs ASP.NET vulnérables et rapporter les prises à un serveur de contrôle. La sévérité de cette brèche menace des services majeurs comme Exchange ou SharePoint.",
+     "full": true
+    },
+    {
+     "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+     "titre": "Une faille Microsoft 365 a permis d'usurper plus de 100 marques en contournant l'authentification des e-mails",
+     "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+     "source": "The Hacker News",
+     "resume": "La campagne SoftSeal a détourné des connecteurs entrants hybrides d'organisations Microsoft 365 pour expédier des dizaines de millions de courriels frauduleux validant SPF et DMARC. Microsoft a déployé une règle de confinement mondiale pour bloquer cette technique d'usurpation.",
+     "full": true
+    },
+    {
+     "title": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
+     "titre": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
+     "source": "Le Monde Informatique",
+     "resume": "Microsoft a émis en urgence le correctif CVE-2026-105519 pour combler une brèche de contournement d'accès menant à l'exécution de code sur IIS. Déjà plus de 3 000 serveurs sont compromis, incitant l'éditeur à recommander la rotation des clés machines.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "AstraZeneca mise plus de 10 milliards de dollars sur les traitements des obésités rares avec Rhythm Pharmaceuticals, tandis que l'automobile allemande subit une hémorragie d'emplois inédite. Aux États-Unis, les incertitudes sur la politique monétaire de la Fed pèsent déjà sur les perspectives boursières pour 2027.",
+   "items": [
+    {
+     "title": "AstraZeneca rachète le spécialiste de l’obésité Rhythm Pharmaceuticals pour plus de 10 milliards de dollars",
+     "titre": "AstraZeneca rachète le spécialiste de l'obésité Rhythm Pharmaceuticals pour plus de 10 milliards de dollars",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/15/astrazeneca-rachete-le-specialiste-de-l-obesite-rhythm-pour-plus-de-10-milliards-de-dollars_6821808_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "AstraZeneca débourse 10,1 milliards de dollars en numéraire pour s'offrir Rhythm Pharmaceuticals, une biotech américaine ciblant les obésités rares. Cette acquisition permet au laboratoire britannique de diversifier son portefeuille hors du segment concurrentiel des GLP-1.",
+     "full": true
+    },
+    {
+     "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+     "titre": "JPMorgan et Jefferies abaissent leurs objectifs 2027 pour le S&P 500 face aux incertitudes entourant la Fed de Kevin Warsh",
+     "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "resume": "Avant même la fin de l'année, JPMorgan et Jefferies réduisent leurs prévisions pour le S&P 500 à l'horizon 2027. Ces ajustements traduisent les incertitudes croissantes des banques de Wall Street quant aux orientations futures de la Réserve fédérale.",
+     "full": false
+    },
+    {
+     "title": "En Allemagne, le modèle de l’industrie automobile remis en cause, après les annonces de dizaines de milliers de suppressions de postes",
+     "titre": "En Allemagne, le modèle de l'industrie automobile remis en cause, après les annonces de dizaines de milliers de suppressions de postes",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/15/en-allemagne-le-modele-de-l-industrie-automobile-remis-en-cause-apres-les-annonces-de-dizaines-de-milliers-de-suppressions-de-postes_6821797_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "L'industrie automobile allemande enregistre son plus bas niveau d'effectifs depuis 2005 avec 691 000 employés, plombée par ses difficultés sur le marché chinois. Les prévisions alertent sur la perte potentielle de plus de 200 000 emplois supplémentaires d'ici 2030 à 2035.",
+     "full": true
+    },
+    {
+     "title": "Les Français pourront choisir entre la Sécu et une assurance privée mais cotiseront toujours selon leurs revenus: David Lisnard s'éloigne encore du système néerlandais dont il dit s'inspirer",
+     "titre": "Les Français pourront choisir entre la Sécu et une assurance privée mais cotiseront toujours selon leurs revenus",
+     "link": "https://www.bfmtv.com/economie/economie-social/les-francais-pourront-choisir-entre-la-secu-et-une-assurance-privee-mais-cotiseront-toujours-selon-leurs-revenus-david-lisnard-s-eloigne-encore-du-systeme-neerlandais-dont-il-dit-s-inspirer_AD-202612150408.html",
+     "source": "BFM Business",
+     "resume": "David Lisnard a précisé son projet de santé en maintenant une cotisation proportionnelle aux revenus et une prise en charge dès le premier euro, même auprès d'assureurs privés. Il s'éloigne ainsi du modèle néerlandais à cotisations et franchises forfaitaires.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Alors qu'un vaste échange de prisonniers intervient entre l'Ukraine et la Russie, António Guterres fait ses adieux à une ONU fragilisée et financièrement menacée. Sur le plan diplomatique, le Maroc envoie sa première ambassadrice en Israël pour consolider leurs accords de normalisation.",
+   "items": [
+    {
+     "title": "EN DIRECT, guerre en Ukraine : un premier avion transportant des prisonniers de guerre ukrainiens a atterri en Biélorussie",
+     "titre": "Guerre en Ukraine : un premier avion transportant des prisonniers de guerre ukrainiens a atterri en Biélorussie",
+     "link": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-un-premier-avion-transportant-des-prisonniers-de-guerre-ukrainiens-a-atterri-en-bielorussie_6821338_3210.html",
+     "source": "Le Monde International",
+     "resume": "Moscou et Kiev ont entamé un échange historique record de 3 404 prisonniers négocié à Abou Dhabi, tandis que l'OTAN commande 2,42 milliards d'euros de missiles Patriot GEM-T. Le président finlandais a pour sa part souligné les très lourdes pertes subies par l'armée russe.",
+     "full": true
+    },
+    {
+     "title": "Morocco appoints first ambassador to Israel to deepen ties",
+     "titre": "Le Maroc nomme sa première ambassadrice en Israël pour approfondir leurs relations",
+     "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+     "source": "The Guardian World",
+     "resume": "Le roi Mohammed VI a désigné Zineb Bentahila comme première ambassadrice du Maroc en Israël, officialisant le rapprochement diplomatique amorcé en 2020. Cette étape intervient au lendemain de l'investiture du gouvernement de Gadi Eisenkot et de frappes israéliennes au Liban.",
+     "full": true
+    },
+    {
+     "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+     "titre": "Paul Martin, ancien Premier ministre canadien et « père du G20 », est mort à l'âge de 88 ans",
+     "link": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+     "source": "The Guardian World",
+     "resume": "L'ancien dirigeant libéral canadien Paul Martin, Premier ministre de 2003 à 2006 et figure clé de la mise en place du G20, est décédé à 88 ans. Ancien ministre des Finances, il avait notamment redressé les comptes publics de son pays dans les années 1990.",
+     "full": true
+    },
+    {
+     "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+     "titre": "Guterres déplore l'aggravation des conflits et des divisions lors de ses adieux aux Nations unies",
+     "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "António Guterres a prononcé son dernier discours devant l'Assemblée générale de l'ONU, alertant sur l'impunité géopolitique, l'IA non régulée et les risques d'asphyxie financière de l'institution. Sa succession demeure dans l'impasse au Conseil de sécurité après dix tours de scrutin infructueux.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, les discussions autour du calendrier de la présidentielle de 2027 soulèvent des craintes d'abstention, pendant que Paris projette d'alourdir ses tarifs de stationnement pour ses finances. Au Canada, le gouvernement assouplit l'attribution de ses visas professionnels pour renforcer ses échanges avec l'Inde.",
+   "items": [
+    {
+     "title": "Présidentielle 2027 : les dates de l'élection font encore débat au sein de l'échiquier politique",
+     "titre": "Présidentielle 2027 : les dates de l'élection font encore débat au sein de l'échiquier politique",
+     "link": "https://www.franceinfo.fr/elections/presidentielle-2027-les-dates-de-l-election-font-encore-debat-au-sein-de-l-echiquier-politique_8330094.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Le ministre de l'Intérieur Laurent Nuñez consulte les partis pour trancher entre fin avril ou début mai pour le scrutin présidentiel de 2027. Certains élus redoutent des tensions le 1er mai, tandis que d'autres s'inquiètent d'une baisse de participation liée aux congés scolaires.",
+     "full": true
+    },
+    {
+     "title": "Sommet du G20 | Mark Carney appelle à la « discipline budgétaire »",
+     "titre": "Sommet du G20 | Mark Carney appelle à la « discipline budgétaire »",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-14/sommet-du-g20/mark-carney-appelle-a-la-discipline-budgetaire.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "L’économie mondiale est confrontée à des menaces considérables, mais aussi à de grandes opportunités, a déclaré le premier ministre Mark Carney aux dirigeants des principales économies réunis lundi en Floride pour le…",
+     "full": false
+    },
+    {
+     "title": "100 euros les quatre heures : la Ville de Paris revoit ses tarifs de stationnement pour gagner 100 millions d’euros",
+     "titre": "100 euros les quatre heures : la Ville de Paris revoit ses tarifs de stationnement pour gagner 100 millions d'euros",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/15/100-euros-les-quatre-heures-la-ville-de-paris-revoit-ses-tarifs-de-stationnement-pour-gagner-100-millions-d-euros_6821809_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "La mairie de Paris soumet une refonte tarifaire majeure du stationnement en surface pour les visiteurs, ciblant aussi les véhicules hybrides et électriques. Cette hausse vise à libérer la voirie tout en dégageant environ 100 millions d'euros de recettes supplémentaires en 2027.",
+     "full": true
+    },
+    {
+     "title": "Ottawa pledges to speed up processing of business visas from India after Modi visit",
+     "titre": "Ottawa s'engage à accélérer le traitement des visas d'affaires en provenance d'Inde après la visite de Modi",
+     "link": "https://www.theglobeandmail.com/politics/article-ottawa-pledge-india-business-visa-processing-modi-visit/",
+     "source": "The Globe and Mail",
+     "resume": "Le gouvernement canadien met en place un programme pilote promettant de délivrer des visas d'affaires sous quatorze jours à certaines entreprises sélectionnées en Inde. Cette initiative bilatérale vise à stimuler les investissements malgré des réserves sur la pression exercée sur les services publics.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
