@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "14:40",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Accord commercial historique entre l'Union européenne et l'Inde",
+   "resume": "Après près de vingt ans de négociations, l'UE et l'Inde ont signé à Bruxelles un traité de libre-échange visant à réduire leur dépendance envers la Chine face aux droits de douane américains. Le texte baisse les tarifs douaniers sur l'industrie et le vin européens contre le textile indien, tout en excluant les produits agricoles sensibles. L'accord reste toutefois soumis au vote du Parlement européen début 2027, et des divergences persistent sur les investissements, l'environnement et le « Made in Europe ».",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2026/12/16/l-union-europeenne-celebre-son-accord-du-siecle-avec-l-inde_6822252_3210.html"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  },
+  {
+   "titre": "Échange massif de prisonniers entre la Russie et l'Ukraine sous médiation américaine",
+   "resume": "La Russie et l'Ukraine ont échangé 2 004 prisonniers de guerre en deux jours au Bélarus, en présence des émissaires américains Jared Kushner et Steve Witkoff, sur un total annoncé de 3 404 personnes d'ici la fin de l'année. Alors que les médiateurs louent une avancée vers la paix, le sommet du G20 sans délégation ukrainienne et les critiques visant leur proximité supposée avec Moscou alimentent les doutes sur l'impartialité de Washington.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Google cède face à la FTC et verse un milliard de dollars sur l'IA à l'école",
+   "resume": "Google a accepté de payer une amende record d'un milliard de dollars à la FTC pour avoir déployé Gemini auprès des moins de 13 ans sans consentement parental, en violation de la loi COPPA. L'entreprise renonce également à imposer ses fonctions d'IA dans Google Search aux établissements scolaires, qui pourront bientôt les désactiver. Les détails définitifs de l'accord doivent encore être déposés devant le tribunal, et les nouveaux contrôles ne seront déployés que dans les prochains mois.",
+   "sources": [
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+    },
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Sinkholing",
+  "explication": "Le sinkholing est une technique défensive consistant à détourner le trafic destiné aux serveurs de contrôle d'un malware vers une infrastructure gérée par des autorités. En modifiant le routage chez les opérateurs ou les entrées DNS, les machines infectées se connectent à ce « puits » plutôt qu'aux pirates. Ce procédé coupe les attaquants de leur botnet, recense les victimes et bloque de nouveaux ordres. Aujourd'hui, l'agence allemande BSI l'exploite contre la porte dérobée Keenadu pour couper ses opérateurs et afficher directement une alerte sur les tablettes.",
+  "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "source": "The Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "« La bola negra », fresque queer plébiscitée en Espagne",
+  "texte": "Réalisé par Javier Ambrossi et Javier Calvo avec Penélope Cruz, « La bola negra » retrace un amour impossible entre deux hommes pendant la guerre civile espagnole. Couronné du prix de la mise en scène à Cannes en mai 2026 après une longue ovation, ce drame de deux heures quarante cartonne aujourd'hui au box-office ibérique. Son succès résonne comme un réconfort pour le camp progressiste après les législatives de novembre.",
+  "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/16/avec-la-bola-negra-le-cri-d-amour-de-javier-ambrossi-et-javier-calvo-nous-voulions-montrer-qu-un-grand-film-de-guerre-pouvait-etre-gay_6818764_4500056.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1971,
+  "titre": "Cessez-le-feu à Dacca et naissance du Bangladesh",
+  "texte": "En décembre 1971, au cours de la troisième guerre indo-pakistanaise liée à la guerre de libération du Bangladesh, l'armée indienne occupe Dacca, la capitale du Pakistan oriental. Les troupes pakistanaises déposent alors les armes, poussant l'Inde à proclamer un cessez-le-feu. Après des affrontements antérieurs autour du Cachemire en 1947-1948 et 1965, cette défaite constitue le prélude direct à l'indépendance du Bangladesh.",
+  "link": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_guerre_indo-pakistanaise",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Haïti",
+  "capitale": "Port-au-Prince",
+  "texte": "Situé dans les Grandes Antilles, Haïti occupe le tiers occidental d'Hispaniola qu'il partage avec la République dominicaine. Seul État francophone indépendant et pays le plus peuplé des Caraïbes, cette république née en 1804 reste la plus pauvre des Amériques. Il est aujourd'hui au cœur de l'actualité après une offensive policière appuyée par des soldats salvadoriens contre les gangs à Carrefour. L'ONU y recense près de 300 morts et plus de 16 000 déplacés début décembre, questionnant la conduite de l'opération.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Haiti_%28orthographic_projection%29.svg/langfr-330px-Haiti_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Ha%C3%AFti",
+  "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+  "source": "The Guardian World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "La course aux infrastructures s'accélère : Apple et STMicroelectronics signent des contrats géants avec Micron et AWS, tandis que Fervo Energy déploie la géothermie pour Google. Côté automobile, Volkswagen adopte l'électronique chinoise pour l'Europe, pendant qu'Anna's Archive annonce sa fermeture après un blocage serveur.",
+   "items": [
+    {
+     "title": "Apple s’offre pour 8,5 milliards de dollars de mémoire « made in USA »",
+     "titre": "Apple s’offre pour 8,5 milliards de dollars de mémoire « made in USA »",
+     "link": "https://next.ink/274288/apple-soffre-pour-85-milliards-de-dollars-de-memoire-made-in-usa/",
+     "source": "Next",
+     "resume": "Apple engage 8,5 milliards de dollars pour faire fabriquer dès 2028 en Virginie la mémoire LPDDR5X de ses modems 5G par Micron. Ce partenariat renforce sa chaîne d'approvisionnement américaine face aux restrictions visant la Chine, alors que Samsung étend son site texan.",
+     "full": true
+    },
+    {
+     "title": "STMicroelectronics conclut un accord « à plusieurs milliards de dollars » pour muscler les data centers d’Amazon",
+     "titre": "STMicroelectronics conclut un accord « à plusieurs milliards de dollars » pour muscler les data centers d’Amazon",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "Le fabricant franco-italien fournira à AWS des composants de calcul haute performance pour l'IA, via un second contrat pluriannuel de plusieurs milliards de dollars. En échange, Amazon pourra acquérir jusqu'à 4,3 % du capital grâce à des produits financiers dédiés.",
+     "full": true
+    },
+    {
+     "title": "Volkswagen va adapter son électronique chinoise à ses voitures européennes, mais garde quand même Rivian",
+     "titre": "Volkswagen va adapter son électronique chinoise à ses voitures européennes, mais garde quand même Rivian",
+     "link": "https://www.numerama.com/vroom/2402997-volkswagen-va-adapter-son-electronique-chinoise-a-ses-voitures-europeennes-mais-garde-quand-meme-rivian.html",
+     "source": "Numerama",
+     "resume": "Le directoire de Volkswagen a décidé d'adapter à l'Europe l'architecture zonale CEA co-développée avec Xpeng, visant 3 à 5 milliards d'euros d'économies. La technologie de Rivian reste toutefois maintenue pour la plateforme SSP de 2029, alors que les États-Unis bannissent les logiciels chinois dès 2027.",
+     "full": true
+    },
+    {
+     "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+     "titre": "Fervo Energy obtient un prêt de 4,8 milliards de dollars du DOE pour étendre sa centrale géothermique destinée à Google",
+     "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+     "source": "TechCrunch",
+     "resume": "Le département américain de l'Énergie accorde jusqu'à 4,8 milliards de dollars à Fervo Energy pour achever le premier gigawatt de sa centrale géothermique avancée dans l'Utah. Google achètera cette électricité pilotable en continu pour alimenter ses centres de données IA dès 2028.",
+     "full": true
+    },
+    {
+     "title": "The End of Anna's Archive",
+     "titre": "La fin d'Anna's Archive",
+     "link": "https://annas-archive.gl/",
+     "source": "Hacker News",
+     "resume": "Privée d'accès à ses serveurs et à ses dons après une probable mesure coercitive, l'équipe bénévole annonce la cessation de ses activités. Les données et le code source restent toutefois sauvegardés par des volontaires et des entreprises pour une préservation durable.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "La pression de l'IA sur le web s'intensifie : les bots dominent le trafic internet et le coût des serveurs triple pour Wikipédia. Face aux dérives, Adobe autorise la désactivation de l'IA générative, tandis que Sandflow ouvre une voie technique avec un modèle écrivant du code 3D modifiable.",
+   "items": [
+    {
+     "title": "Bots have taken over the internet. The data confirms it",
+     "titre": "Les bots ont pris le contrôle d'Internet. Les données le confirment",
+     "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+     "source": "MIT Technology Review",
+     "resume": "Selon le bilan annuel de Cloudflare, les requêtes automatisées représentent pour la première fois environ trois requêtes web sur cinq, les collecteurs pour l'IA rattrapant l'indexation des moteurs de recherche. Parallèlement, les requêtes d'agents IA augmentent fortement, avec Claude en tête devant ChatGPT.",
+     "full": true
+    },
+    {
+     "title": "Photoshop and Lightroom will let you disable generative AI",
+     "titre": "Photoshop et Lightroom vont permettre de désactiver l'IA générative",
+     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+     "source": "The Verge AI",
+     "resume": "Adobe intègre un interrupteur permettant de désactiver toutes les fonctions d'IA générative dans Photoshop et Lightroom, avant Illustrator et InDesign en janvier. Cette option répond aux critiques des créatifs et des médias face aux erreurs d'étiquetage et de métadonnées sur les plateformes en ligne.",
+     "full": true
+    },
+    {
+     "title": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+     "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+     "link": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+     "source": "ActuIA",
+     "resume": "Sandflow publie en open source Dust 9B, générant des scripts Python sous Sand3D pour construire des objets 3D paramétriques dans Blender. Entraîné par renforcement, ce modèle facilite les retouches dimensionnelles directes et l'exportation vers des formats CAO ou robotiques.",
+     "full": true
+    },
+    {
+     "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+     "titre": "Les déboires de Wikipédia face à l'IA : la demande matérielle triple les coûts tandis que le scraping sature les serveurs",
+     "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+     "source": "Ars Technica AI",
+     "resume": "La Fondation Wikimedia voit ses achats annuels de matériel tripler à 13 millions de dollars à cause de la demande des data centers IA. Confrontée aussi au scraping massif de ses 2 500 serveurs, elle pousse les géants de la tech à payer l'accès aux données.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les infrastructures critiques restent exposées : Cisco et Oracle patchent des failles sévères sur pare-feu et bases de données, et le langage Julia subit un vol de secrets CI. En riposte aux portes dérobées préinstallées, le BSI allemand utilise le propre réseau de Keenadu pour alerter ses victimes.",
+   "items": [
+    {
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "titre": "Cisco alerte sur une faille de gravité maximale exploitée sur ses pare-feu ASA et FTD",
+     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "resume": "La faille CVE-2026-131524 (CVSS 10,0) affecte le serveur web VPN de Cisco ASA et FTD, permettant une exécution de code root sans authentification. Activement exploitée depuis novembre sans contournement possible, elle exige d'appliquer les derniers correctifs SSL VPN.",
+     "full": true
+    },
+    {
+     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+     "titre": "L'Allemagne envoie des alertes de sécurité aux appareils Android infectés par Keenadu via la porte dérobée elle-même",
+     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+     "source": "The Hacker News",
+     "resume": "Le BSI allemand a redirigé le trafic de Keenadu, une porte dérobée intégrée au firmware de tablettes Android bon marché, afin d'afficher une alerte directe sur les écrans. Cette opération neutralise le contrôle des attaquants mais oblige les victimes à réinstaller un micrologiciel sain.",
+     "full": true
+    },
+    {
+     "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+     "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+     "source": "Le Monde Informatique",
+     "resume": "Baptisée Oracle24Shell (CVSS 9,8), une vulnérabilité présente depuis 2002 dans Oracle XML Database permet d'exécuter des commandes sans authentification via HTTP ou Oracle Net. Corrigée le 15 décembre, elle expose même les bases sur réseaux internes et fait déjà l'objet d'une démonstration publique.",
+     "full": true
+    },
+    {
+     "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+     "titre": "Des pirates compromettent les systèmes CI du langage Julia et dérobent des clés AWS et des jetons PyPI",
+     "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+     "source": "The Hacker News",
+     "resume": "Des pirates ont exploité une clé réutilisée pour dérober quatre clés AWS et deux jetons PyPI sur les systèmes CI du langage Julia. Si aucun paquet n'a été altéré, l'accès aux journaux serveurs reste incertain, entraînant la révocation d'anciens certificats de signature.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Les marchés restent sous tension : les banques américaines plongent en marché baissier face aux taux et aux cyberrisques, tandis que l'inflation britannique stagne à 3,6 %. Côté entreprises, Mistral AI emprunte 229 millions d'euros et la Fondation Armani ouvre son capital à L'Oréal et EssilorLuxottica.",
+   "items": [
+    {
+     "title": "L’Oréal et EssilorLuxottica entrent au capital d’Armani",
+     "titre": "L’Oréal et EssilorLuxottica entrent au capital d’Armani",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Quinze mois après la mort du couturier, la Fondation Armani cède 15 % du capital d'ici début 2027 à L'Oréal (10 %), EssilorLuxottica (2 %) et aux héritiers (3 %). Cette opération met fin aux incertitudes sur la gouvernance en appliquant le testament du fondateur.",
+     "full": true
+    },
+    {
+     "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+     "titre": "L'inflation britannique reste stable, la baisse des carburants compensant la hausse des prix alimentaires",
+     "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "L'inflation annuelle au Royaume-Uni s'est maintenue à 3,6 % en novembre après quatre mois de hausse, la chute des prix à la pompe compensant la progression de l'alimentation et de l'habillement. Ce répit inattendu complique la décision de la Banque d'Angleterre sur une hausse des taux.",
+     "full": true
+    },
+    {
+     "title": "Mistral emprunte 229 millions d'euros pour financer son IA souveraine – 16/12",
+     "titre": "Mistral emprunte 229 millions d'euros pour financer son IA souveraine – 16/12",
+     "link": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/mistral-emprunte-229-millions-d-euros-pour-financer-son-ia-souveraine-16-12_EN-202612160769.html",
+     "source": "BFM Business",
+     "resume": "Mistral AI a obtenu un prêt de 229 millions d'euros pour financer son infrastructure souveraine. Ce financement d'envergure était au cœur des échanges de l'émission économique de BFM Business ce mercredi 16 décembre.",
+     "full": false
+    },
+    {
+     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+     "titre": "Une série record de pertes plonge les banques en marché baissier face à deux inquiétudes majeures",
+     "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+     "source": "CNBC Finance",
+     "resume": "L'indice bancaire américain enchaîne douze séances de baisse record et entre en marché baissier, pénalisé par l'aplatissement de la courbe des taux et les risques informatiques. Ce décrochage alarme les marchés avant d'éventuelles hausses de taux de la Fed en 2027.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les crises militaires se doublent de tensions diplomatiques : des tirs israéliens tuent des Casques bleus en Syrie et les soldats ukrainiens préparent leurs adieux. À l'ONU, Londres réclame un rapport visant les Émirats au Soudan, alors qu'une banque somalienne garantit les prêts féminins par l'or.",
+   "items": [
+    {
+     "title": "« Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches",
+     "titre": "« Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches",
+     "link": "https://www.lemonde.fr/international/article/2026/12/16/salut-si-vous-lisez-ces-lignes-je-ne-suis-plus-en-ukraine-des-militaires-redigent-des-lettres-posthumes-pour-dire-adieu-a-leurs-proches_6822267_3210.html",
+     "source": "Le Monde International",
+     "resume": "Après près de cinq ans de conflit, des soldats ukrainiens rédigent à l'avance des lettres ou messages cachés pour dire adieu à leurs proches et planifier leurs funérailles. À l'image du pilote de drones Kostiantyn Youzviouk, ces dernières volontés mêlent gravité et second degré.",
+     "full": true
+    },
+    {
+     "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+     "titre": "Trois Casques bleus de l'ONU tués par l'artillerie israélienne dans le sud de la Syrie, selon le Népal",
+     "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Un tir d'artillerie israélien sur une position de la FNUOD au mont Hermon a tué trois Casques bleus népalais selon le Népal, et quatre selon Israël qui plaide l'erreur d'exercice. Le Népal, la Syrie et l'ONU condamnent gravement cette frappe dans la zone tampon.",
+     "full": true
+    },
+    {
+     "title": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
+     "titre": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-somalie-des-bijoux-en-or-en-garantie-pour-obtenir-un-pr%C3%AAt-bancaire",
+     "source": "France 24",
+     "resume": "En Somalie, une banque permet désormais aux femmes de déposer leurs bijoux en or comme garantie pour accéder à un prêt. Cette initiative répond aux obstacles rencontrés par les Somaliennes pour obtenir du crédit malgré leur rôle économique majeur.",
+     "full": false
+    },
+    {
+     "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+     "titre": "Des diplomates britanniques réclament la publication d'un rapport de l'ONU sur le rôle des Émirats arabes unis dans la guerre civile au Soudan",
+     "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+     "source": "The Guardian World",
+     "resume": "Londres réclame la publication d'un rapport onusien accusant les Émirats d'armer les FSR au Soudan via des mercenaires colombiens, malgré l'embargo et leurs démentis. Cette crise bloque les tractations au Conseil de sécurité sur la candidature émiratie à la succession d'António Guterres.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "L'action gouvernementale s'accélère des deux côtés de l'Atlantique : en France, les budgets passent par 49.3 et l'interdiction des réseaux sociaux avant 15 ans revient en janvier. Au Canada, le Sénat vote la loi phare C-39, tandis que le renseignement enquête sur des ingérences iraniennes armées à Toronto.",
+   "items": [
+    {
+     "title": "Grands projets | Le Sénat adopte le projet de loi C-39",
+     "titre": "Grands projets | Le Sénat adopte le projet de loi C-39",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-16/grands-projets/le-senat-adopte-le-projet-de-loi-c-39.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "Le Sénat canadien a adopté mercredi le projet de loi C-39 porté par le gouvernement fédéral. Cette mesure phare du premier ministre Mark Carney pourra ainsi entrer en vigueur avant la fin de l'année.",
+     "full": false
+    },
+    {
+     "title": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu déclenche les deux derniers 49.3",
+     "titre": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu déclenche les deux derniers 49.3",
+     "link": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Après le rejet des deux textes budgétaires par le Sénat, le premier ministre engage à nouveau la responsabilité du gouvernement pour faire adopter les budgets. Parallèlement, Marine Le Pen nie tout accord avec l'exécutif et conteste la tenue d'une décision judiciaire peu avant la présidentielle.",
+     "full": true
+    },
+    {
+     "title": "Toronto synagogue, U.S. Consulate shootings have 'hallmarks of Iran tradecraft,' says CSIS head",
+     "titre": "Les fusillades contre une synagogue et le consulat américain à Toronto portent la « marque du savoir-faire iranien », selon le chef du SCRS",
+     "link": "https://www.cbc.ca/news/politics/iran-synagogue-consulate-shootings-9.7464235?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Le directeur du renseignement canadien, Dan Rogers, estime que les fusillades visant des cibles juives et le consulat américain à Toronto rappellent les méthodes iraniennes, sans accuser formellement Téhéran. Le SCRS et la GRC ont intensifié leur coordination de 40 % et expulsé un agent présumé.",
+     "full": true
+    },
+    {
+     "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite que son projet de loi s'applique dès le 1er avril",
+     "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite que son projet de loi s'applique dès le 1er avril",
+     "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/le-gouvernement-souhaite-que-son-projet-de-loi-sur-l-interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-s-applique-des-le-1er-avril_8332449.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Retravaillé après censure, le texte examiné en janvier interdit les plateformes à défilement infini ou lecture automatique aux moins de 13 ans, avec accord parental jusqu'à 15 ans. Ce dispositif s'effacera dès l'entrée en vigueur du futur « Kids Act » européen.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
