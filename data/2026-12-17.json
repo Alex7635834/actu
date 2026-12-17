@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "11:07",
+ "ai": true,
+ "une": [
+  {
+   "titre": "L'Union européenne inflige une amende record de 1,9 milliard d'euros à TikTok",
+   "resume": "La Commission européenne a sanctionné TikTok d'une amende record de 1,91 milliard d'euros en vertu du Digital Services Act. Bruxelles reproche à la plateforme une conception volontairement addictive (défilement infini, lecture automatique) néfaste pour le bien-être des mineurs. TikTok conteste vivement une décision jugée politique et compte faire appel, tout en ayant jusqu'à mai 2027 pour soumettre un plan de remédiation sous peine d'astreintes supplémentaires.",
+   "sources": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+    },
+    {
+     "source": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/business/brussels-eu-tiktok-penalty-9.7465099?cmp=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Quatre États américains poursuivent les géants de l'IA pour activités ultra-dangereuses",
+   "resume": "Les procureurs généraux du Nouveau-Mexique, de Rhode Island, du Kentucky et du New Hampshire ont engagé des poursuites fédérales contre neuf entreprises d'IA, dont OpenAI, Google, Meta, SpaceX et DeepSeek. Sans réclamer d'argent, ils invoquent des doctrines centenaires sur les activités ultra-dangereuses et la négligence pour bloquer le développement des modèles avancés tant que des contrôles indépendants ne garantissent pas leur sécurité. Les entreprises n'ont que peu réagi publiquement, Anthropic se disant ouverte à des évaluations.",
+   "sources": [
+    {
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque"
+    },
+    {
+     "source": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    }
+   ]
+  },
+  {
+   "titre": "Scandale Nvidia : Howard Lutnick auditionné au Sénat américain",
+   "resume": "Le secrétaire américain au Commerce Howard Lutnick a défendu son action devant une commission sénatoriale enquêtant sur le détournement de puces Nvidia vers la Chine via Megaspeed. Pressé d'expliquer pourquoi Megaspeed n'a été bannie qu'en novembre, il a affirmé que le blocage privé décidé par Nvidia dès juin 2025 suffisait. Cette version est contredite par des élus républicains et démocrates, tandis que le calendrier exact de l'arrêt des ventes fait débat.",
+   "sources": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+    },
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1"
+    },
+    {
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "SAML (Security Assertion Markup Language)",
+  "explication": "SAML est un protocole standard d'authentification et d'autorisation basé sur XML permettant l'authentification unique (SSO) entre plusieurs domaines de sécurité. Il fonctionne par l'échange de jetons signés cryptographiquement entre un fournisseur d'identité et un fournisseur de services pour valider l'accès de l'utilisateur. Si la signature n'est pas rigoureusement vérifiée, un assaillant peut forger des assertions arbitraires pour usurper n'importe quel compte. Une vulnérabilité de ce type affecte actuellement SAP NetWeaver et permet la prise de contrôle d'infrastructures sensibles.",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+  "source": "BleepingComputer"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Triomphe espagnol pour La bola negra",
+  "texte": "Le long-métrage des cinéastes espagnols Javier Ambrossi et Javier Calvo rencontre un grand succès en salle après avoir reçu le prix de la mise en scène au Festival de Cannes. Cette fresque suit une passion homosexuelle impossible au cœur de la guerre civile espagnole. L'œuvre apporte un symbole d'espoir au public progressiste local.",
+  "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/16/avec-la-bola-negra-le-cri-d-amour-de-javier-ambrossi-et-javier-calvo-nous-voulions-montrer-qu-un-grand-film-de-guerre-pouvait-etre-gay_6818764_4500056.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1938,
+  "titre": "La découverte de la fission nucléaire",
+  "texte": "En 1938, les physiciens et chimistes Lise Meitner, Otto Hahn et Fritz Strassmann mettent en évidence la scission du noyau atomique sous l'effet de neutrons. Ce dégagement colossal d'énergie inaugure l'ère de l'énergie et des armements atomiques. La réaction en chaîne découverte révolutionnera la géopolitique et la production électrique mondiale.",
+  "link": "https://fr.wikipedia.org/wiki/Fission_nucl%C3%A9aire",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Thaïlande",
+  "capitale": "Bangkok",
+  "texte": "Situé en Asie du Sud-Est, le royaume de Thaïlande est frontalier de la Birmanie, du Laos, du Cambodge et de la Malaisie. Cette monarchie constitutionnelle est gouvernée par la dynastie régnante des Chakri. Le pays fait l'actualité à l'occasion des funérailles d'État grandioses de la reine mère Sirikit, décédée l'an passé, qui ont réuni des dizaines de milliers de personnes à Bangkok.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Thailand_%28orthographic_projection%29.svg/langfr-330px-Thailand_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Tha%C3%AFlande",
+  "link": "https://www.lemonde.fr/international/article/2026/12/17/un-an-apres-sa-mort-les-thailandais-rendent-hommage-a-la-reine-mere-sirikit-lors-d-une-ceremonie-grandiose_6822578_3210.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Microsoft modernise ses logiciels avec une version PC de l'application Xbox réécrite en Rust et un répit accordé à la version classique d'Outlook. En parallèle, les flux de matériel restent sous tension sur la PS5, tandis que Marathon Fusion pivote temporairement vers les isotopes médicaux.",
+   "items": [
+    {
+     "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+     "titre": "Prise en main de l'application PC Xbox de Microsoft, plus rapide, plus légère et réécrite en Rust",
+     "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+     "source": "Ars Technica",
+     "resume": "Microsoft a déployé pour les membres Xbox Insider une version réécrite en Rust de son application PC. Les tests mesurent une réduction du temps de démarrage d'environ 80 % et une consommation mémoire allégée.",
+     "full": true
+    },
+    {
+     "title": "☕️ Le nouvel Outlook recule, la version classique supportée jusqu’en 2035",
+     "titre": "Le nouvel Outlook recule, la version classique supportée jusqu'en 2035",
+     "link": "https://next.ink/brief-article/le-nouvel-outlook-recule-la-version-classique-supportee-jusquen-2035/",
+     "source": "Next",
+     "resume": "Microsoft prolonge le support de l'application Outlook classique pour Windows jusqu'en 2035 au moins et renonce à imposer la bascule vers le nouvel Outlook. Les entreprises conservent le choix de planifier leur transition sans contrainte calendaire.",
+     "full": true
+    },
+    {
+     "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+     "titre": "Marathon Fusion veut bâtir une centrale produisant de l'or, mais compte d'abord traiter le cancer",
+     "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+     "source": "TechCrunch",
+     "resume": "La jeune pousse Marathon Fusion a levé 25 millions de dollars en série A pour concevoir des réacteurs fabriquant de l'actinium 225 médical. Cette production d'isotopes doit financer son ambition ultérieure de centrales électriques à fusion.",
+     "full": true
+    },
+    {
+     "title": "Cdiscount remet en vente la PS5 Slim à son prix officiel, mais il faut faire vite",
+     "titre": "Cdiscount remet en vente la PS5 Slim à son prix officiel, mais il faut faire vite",
+     "link": "https://www.numerama.com/tech/2391311-cdiscount-remet-en-vente-la-ps5-slim-a-son-prix-officiel-mais-il-faut-faire-vite.html",
+     "source": "Numerama",
+     "resume": "Cdiscount a remis en vente des consoles PlayStation 5 Slim à leurs tarifs conseillés de 599 et 649 euros, avec des ruptures de stock quasi instantanées. Les revendeurs tiers continuent de spéculer avec des prix avoisinant 1 200 euros.",
+     "full": true
+    },
+    {
+     "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+     "titre": "Spotify va permettre de diffuser ses propres fichiers audio et podcasts partout dans le cloud",
+     "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+     "source": "The Verge",
+     "resume": "Spotify déploie une option permettant aux utilisateurs gratuits et payants de téléverser des fichiers locaux dans le cloud pour les écouter sur tous leurs appareils. Ces fichiers peuvent être partagés dans des listes avec dix personnes maximum.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "L'efficience opérationnelle progresse grâce à la mise à jour Flash de DeepSeek qui parallélise les requêtes de code. Du côté des infrastructures, Voltalis teste avec NVIDIA des effacements de consommation électrique pour adapter les calculs des centres de données aux saturations du réseau.",
+   "items": [
+    {
+     "title": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+     "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+     "link": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+     "source": "ActuIA",
+     "resume": "Voltalis a couplé sa centrale virtuelle à la plateforme DSX de NVIDIA pour moduler la puissance de milliers de GPU simulés en cas de pic électrique. Ce mécanisme d'effacement vise un raccordement accéléré et une valorisation financière.",
+     "full": true
+    },
+    {
+     "title": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+     "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+     "link": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+     "source": "ActuIA",
+     "resume": "DeepSeek a mis à jour son API avec la version DeepSeek-V4.1-Flash-1214, capable de paralléliser les appels d'outils sans surcoût. Les tâches d'agents de programmation s'exécutent nettement plus vite tout en conservant une taille de 763 milliards de paramètres.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les vulnérabilités critiques se multiplient avec des failles activement exploitées sans authentification dans les pare-feux Cisco et l'environnement SAP NetWeaver. En France, Floa subit une fuite d'IBAN d'origine interne, tandis qu'un exploit ciblant WeChat est attribué au créateur de logiciels espions Candiru.",
+   "items": [
+    {
+     "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
+     "titre": "Une faille critique dans les pare-feux Cisco activement exploitée",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+     "source": "Le Monde Informatique",
+     "resume": "Cisco signale l'exploitation de la vulnérabilité CVE-2026-131524, notée 10 sur 10, qui permet une exécution de code sans authentification sur ses pare-feux ASA et FTD. Quatre autres failles SSL VPN exigent l'application de correctifs récents.",
+     "full": true
+    },
+    {
+     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+     "titre": "Des pirates exploitent désormais une faille de sévérité maximale dans SAP NetWeaver",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+     "source": "BleepingComputer",
+     "resume": "Une faille de contournement d'authentification notée 10 sur 10, référencée CVE-2026-120017, est activement ciblée sur les composants SAML 2.0 de SAP NetWeaver. La CISA américaine ordonne aux agences fédérales d'appliquer le correctif sans délai.",
+     "full": true
+    },
+    {
+     "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+     "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+     "source": "Le Monde Informatique",
+     "resume": "Floa, filiale de BNP Paribas, a confirmé l'exfiltration interne de coordonnées bancaires et personnelles touchant potentiellement moins de 80 000 comptes. L'établissement a déposé plainte et notifié la CNIL de cet incident interne.",
+     "full": true
+    },
+    {
+     "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+     "titre": "Un exploit WeChat lié à Candiru permettait l'exécution de code sans clic sur Android via des demandes d'amis",
+     "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+     "source": "The Hacker News",
+     "resume": "Citizen Lab a révélé une chaîne de vulnérabilités permettant au logiciel espion Candiru de pirater WeChat sur Android sans aucune action de la victime. Tencent a déployé des correctifs en octobre pour corriger ces failles.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "La Banque d'Angleterre maintient ses taux directeurs à 4 % mais laisse présager de futures hausses face aux pressions sur les prix. Pendant que l'enseigne Poundland trouve un repreneur, le Brésil impose sa taxe CIDE-Digital et les syndicats de Société Générale dénoncent des externalisations massives.",
+   "items": [
+    {
+     "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+     "titre": "Les taux d'intérêt maintenus à 4 % lors d'un vote très serré mais une hausse en février reste possible",
+     "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "La Banque d'Angleterre a voté à 5 contre 4 le maintien de son taux directeur à 4 %, alors que l'inflation britannique stagne à 3,6 %. L'institution prévient toutefois qu'un relèvement des coûts d'emprunt demeure envisageable dès février.",
+     "full": true
+    },
+    {
+     "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+     "titre": "Poundland sauvé par un accord de dernière minute qui préserve plus de 10 000 emplois",
+     "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "L'investisseur immobilier Salim Patel a racheté l'enseigne discount Poundland, évitant la liquidation de 600 magasins au Royaume-Uni et en Irlande. Cet accord in extremis garantit la continuité de l'activité pour 10 500 salariés.",
+     "full": true
+    },
+    {
+     "title": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
+     "titre": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Le gouvernement brésilien a promulgué la taxe CIDE-Digital, ciblant les géants de la tech réalisant d'importants chiffres d'affaires mondiaux et locaux. Les revenus issus des données et de la publicité y seront imposés jusqu'à 5 %.",
+     "full": true
+    },
+    {
+     "title": "\"Une externalisation massive\": selon les syndicats, la banque Société Générale prévoit de supprimer 700 postes dans l'informatique dont près d'un tiers en France",
+     "titre": "« Une externalisation massive » : selon les syndicats, la banque Société Générale prévoit de supprimer 700 postes dans l'informatique dont près d'un tiers en France",
+     "link": "https://www.bfmtv.com/economie/emploi/une-externalisation-massive-selon-les-syndicats-la-banque-societe-generale-prevoit-de-supprimer-700-postes-dans-l-informatique-dont-pres-d-un-tiers-en-france_AD-202612170636.html",
+     "source": "BFM Business",
+     "resume": "Les syndicats de Société Générale dénoncent la suppression prévue de 700 postes informatiques dans le monde, dont 229 en France, pour confier ces activités à l'infogérance. La direction justifie cette réorganisation par les défis technologiques et de cybersécurité.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "La France et l'Allemagne approfondissent leur dialogue stratégique lors d'un exercice de raid nucléaire, sur fond de tensions accrues au Moyen-Orient le long du détroit d'Ormuz. Aux Philippines, la vice-présidente Sara Duterte a été destituée, tandis qu'Ottawa pointe des opérations de déstabilisation iraniennes.",
+   "items": [
+    {
+     "title": "Avec « Poker », un exercice de raid nucléaire avec l’Allemagne, la France poursuit pas à pas la construction de sa « dissuasion avancée » avec ses partenaires européens",
+     "titre": "Avec « Poker », un exercice de raid nucléaire avec l'Allemagne, la France poursuit pas à pas la construction de sa « dissuasion avancée » avec ses partenaires européens",
+     "link": "https://www.lemonde.fr/international/article/2026/12/17/avec-poker-un-exercice-de-raid-nucleaire-avec-l-allemagne-la-france-poursuit-pas-a-pas-la-construction-de-sa-dissuasion-avancee-avec-ses-partenaires-europeens_6822550_3210.html",
+     "source": "Le Monde International",
+     "resume": "Des représentants militaires allemands ont participé en tant qu'observateurs à l'exercice quadriennal Poker des forces aériennes stratégiques françaises. Cette présence marque une étape symbolique dans le projet de dissuasion avancée engagé par Paris.",
+     "full": true
+    },
+    {
+     "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+     "titre": "Le chef du renseignement canadien affirme que l'Iran est probablement derrière les attaques contre des synagogues et le consulat américain",
+     "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+     "source": "The Guardian World",
+     "resume": "Le Service canadien du renseignement de sécurité attribue à un réseau lié à l'Iran des tirs ayant visé le consulat des États-Unis et des synagogues à Toronto. L'agence alerte également sur l'ingérence accrue de la Chine et de la Russie.",
+     "full": true
+    },
+    {
+     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+     "titre": "Sara Duterte destituée de la vice-présidence des Philippines et bannie de la vie politique",
+     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Le Sénat philippin a voté la destitution et l'inéligibilité de la vice-présidente Sara Duterte pour avoir dissimulé son patrimoine financier. Ce verdict écarte la favorite déclarée de la course à l'élection présidentielle de 2028.",
+     "full": true
+    },
+    {
+     "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+     "titre": "À quoi pourrait ressembler la « nouvelle phase » de l'Iran pour le détroit d'Ormuz ?",
+     "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Téhéran a annoncé une nouvelle étape de gestion du détroit d'Ormuz, affirmant avoir frappé quatre pétroliers avec des mines et explosifs. Les analystes soulignent un flou sur les dégâts réels, Washington démentant la présence de mines actives.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Le Parlement canadien adopte définitivement la loi C-39 accélérant les projets d'infrastructures malgré de vives critiques écologistes, pendant que l'aviation militaire demande le remplacement de ses hélicoptères Cyclone. Au Québec, la ministre Anne Nguyen fait face à des demandes d'enquête électorale sur son parcours universitaire.",
+   "items": [
+    {
+     "title": "Major projects bill becomes law after passage in Senate without amendments",
+     "titre": "Le projet de loi sur les grands projets devient loi après son adoption au Sénat sans amendement",
+     "link": "https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Le Sénat canadien a définitivement adopté le projet de loi C-39 afin d'accélérer l'approbation des grands projets d'infrastructures et de limiter les délais administratifs. Le texte suscite l'enthousiasme du patronat mais l'opposition virulente d'organisations écologistes et autochtones.",
+     "full": true
+    },
+    {
+     "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters",
+     "titre": "L'Aviation royale canadienne souhaite abandonner les hélicoptères Cyclone en difficulté",
+     "link": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "L'armée de l'air canadienne préconise de retirer ses hélicoptères maritimes CH-148 Cyclone, jugés trop coûteux et défaillants, au profit d'appareils Sea Hawk américains. La Défense nationale accueille la proposition avec prudence et exige d'étudier d'autres constructeurs.",
+     "full": true
+    },
+    {
+     "title": "Doutes sur son CV | Trois partis demandent une enquête sur Anne Nguyen",
+     "titre": "Doutes sur son CV | Trois partis demandent une enquête sur Anne Nguyen",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-17/doutes-sur-son-cv/trois-partis-demandent-une-enquete-sur-anne-nguyen.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "Trois partis d'opposition québécois réclament une enquête électorale sur les diplômes déclarés par la ministre déléguée au Numérique Anne Nguyen. Le premier ministre la maintient en poste malgré l'absence confirmée de baccalauréat à son dossier.",
+     "full": true
+    },
+    {
+     "title": "Susan Holt dit vouloir faire progresser les droits linguistiques au Nouveau-Brunswick",
+     "titre": "Susan Holt dit vouloir faire progresser les droits linguistiques au Nouveau-Brunswick",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10838035/susan-holt-dit-vouloir-faire-progresser-droits-linguistiques-au-nouveau-brunswick",
+     "source": "Radio-Canada",
+     "resume": "La première ministre du Nouveau-Brunswick a affirmé son intention d'élargir les garanties et droits linguistiques offerts à la population de sa province. Elle a précisé ses orientations lors d'une entrevue accordée aux médias régionaux.",
+     "full": false
+    }
+   ]
+  }
+ ]
+}
