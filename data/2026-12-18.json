@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "10:58",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Démantèlement en cours de l'empire télécoms de Patrick Drahi",
+   "resume": "Aux États-Unis, Optimum Communications a déposé le bilan le 16 décembre pour réduire une dette d'environ 25 milliards de dollars à 7,4 milliards, cédant 95,55 % du capital aux créanciers. Les bilans divergent légèrement sur la base client, estimée à 4,1 ou 4,2 millions d'abonnés. En France, le rachat de SFR pour 20,35 milliards d'euros avance avec la signature de deux accords sociaux, mais l'opération reste soumise au feu vert de l'Autorité de la concurrence attendu au second semestre 2027.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/274857/telecoms-le-grand-demantelement-de-lempire-de-patrick-drahi/"
+    },
+    {
+     "source": "Le Monde Économie",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html"
+    }
+   ]
+  },
+  {
+   "titre": "Anthropic finance la vérification de ses pistes biologiques",
+   "resume": "Anthropic lance Claude Conjectures avec jusqu'à 100 millions de dollars de bourses, associant 120 000 dollars en numéraire et 100 000 dollars en crédits IA par projet, pour tester en laboratoire les pistes génomiques de ses agents. Les récits divergent sur l'ampleur, oscillant entre 270 conjectures et des dizaines de milliers de découvertes potentielles, un média contestant aussi l'usage du terme. Leur validité reste incertaine, Anthropic reconnaissant que certaines pourraient être fausses ou déjà connues.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/"
+    },
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html"
+    },
+    {
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Failles critiques dans la passerelle IA open-source LiteLLM",
+   "resume": "Cinq vulnérabilités dans le proxy LiteLLM, dont deux critiques notées 9,9 et 9,8, permettent à un utilisateur authentifié de dérober les clés API, lire la clé maître et exécuter du code dans le conteneur via une injection dans les journaux. D'autres failles visent la forge de budgets et les serveurs MCP en OAuth. Si les correctifs existent dans les versions 1.108.33, 1.112.9, 1.113.7 et 1.114.1, l'impact dépend du déploiement effectif des mises à jour sur les instances exposées.",
+   "sources": [
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "SRP (Secure Remote Password)",
+  "explication": "Le protocole SRP (Secure Remote Password) est un mécanisme d'authentification cryptographique à divulgation nulle de connaissance. Le client prouve au serveur qu'il connaît le mot de passe via un vérificateur mathématique et des clés éphémères, sans jamais envoyer ce secret sur le réseau. Le serveur ne stockant jamais le mot de passe lui-même, une fuite de sa base reste insuffisante pour ouvrir une session. On en parle aujourd'hui car des paramètres SRP ont été volés chez 1Password, sans suffire pour accéder aux coffres.",
+  "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "source": "The Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "« Avengers: Doomsday » bat un record au box-office",
+  "texte": "Le blockbuster de Marvel et Disney « Avengers: Doomsday » a récolté 75 millions de dollars en avant-premières jeudi en Amérique du Nord, battant le précédent record de « Spider-Man: Brand New Day ». Ce démarrage s'accompagne d'un phénomène de double séance baptisé « Dunesday » avec la sortie simultanée de « Dune: Part Three ». Les analystes anticipent un week-end nord-américain historique dépassant 400 millions de dollars pour le film Marvel.",
+  "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 2015,
+  "titre": "Officialisation du code erreur HTTP 451",
+  "texte": "En 2015, l'IESG officialise le code erreur HTTP 451 afin de signaler la censure d'un site web. Chargé de piloter les standards Internet au sein de l'IETF, cet organisme examine les projets techniques, tranche les appels sur les textes contestés et valide les processus de normalisation. Son accord final permet la publication des RFC en tant que standards officiels du réseau mondial.",
+  "link": "https://fr.wikipedia.org/wiki/Internet_Engineering_Steering_Group",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Turquie",
+  "capitale": "Ankara",
+  "texte": "Située entre l'Europe et l'Asie, la Turquie est une république présidentielle bordée par les mers Noire, Égée et Méditerranée, voisine de huit pays dont la Grèce, l'Iran, l'Irak et la Syrie. Sa capitale officielle est Ankara et sa langue le turc. Elle fait l'actualité par le renforcement de ses liens avec l'Irak, qui marginalise les mouvements kurdes et prévoit la restitution aux forces irakiennes de la base de Bachika-Zilkan, occupée depuis 2015, sans empressement apparent d'Ankara.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Turkey_%28orthographic_projection%29.svg/langfr-330px-Turkey_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Turquie",
+  "link": "https://www.lemonde.fr/international/article/2026/12/18/le-renforcement-des-liens-entre-l-irak-et-la-turquie-acte-la-marginalisation-des-mouvements-kurdes_6822851_3210.html",
+  "source": "Le Monde International"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les pliables larges comme le Z Fold 8 consacrent l'usage à deux mains, alors que le spatial européen patine entre les reports de Callisto et Themis et le bouclier coincé de BepiColombo. Parallèlement, la mise hors ligne d'Anna's Archive relance la critique des lois antipiratage face à l'IA.",
+   "items": [
+    {
+     "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+     "titre": "Les smartphones sont des appareils à deux mains depuis des années — les pliables larges l'officialisent",
+     "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+     "source": "Ars Technica",
+     "resume": "Inspiré de l'iPhone Duo au ratio 1,41:1, le Z Fold 8 de Samsung adopte un format large et accélère ses ventes. Cette géométrie améliore la vidéo et les applications Android, incitant les fabricants à dépasser l'usage à une main.",
+     "full": true
+    },
+    {
+     "title": "Long Live Anna's Archive",
+     "titre": "Longue vie à Anna's Archive",
+     "link": "https://murugappan.com/long-live-annas-archive/",
+     "source": "Hacker News",
+     "resume": "La bibliothèque Anna's Archive a été fermée indéfiniment par une action antipiratage bloquant l'accès à ses serveurs. Un créateur dénonce l'hypocrisie de lois qui entravent le partage public alors qu'Anthropic a numérisé des millions de livres pour entraîner Claude.",
+     "full": true
+    },
+    {
+     "title": "Télécoms : le grand démantèlement de l’empire de Patrick Drahi",
+     "titre": "Télécoms : le grand démantèlement de l’empire de Patrick Drahi",
+     "link": "https://next.ink/274857/telecoms-le-grand-demantelement-de-lempire-de-patrick-drahi/",
+     "source": "Next",
+     "resume": "Patrick Drahi perd le contrôle d'Optimum Communications, placé en faillite le 16 décembre avec 25,3 milliards de dollars de dette. En France, deux accords sociaux signés le 18 décembre rapprochent la cession de SFR à ses trois concurrents pour 20,35 milliards d'euros.",
+     "full": true
+    },
+    {
+     "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+     "titre": "Rapport sur les fusées : les projets européens de réutilisation patinent, peut-on résoudre la crise des lancements ?",
+     "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+     "source": "Ars Technica",
+     "resume": "L'Europe retarde ses démonstrateurs réutilisables : Callisto glisse à avril 2028 et Themis manque 2026 sans nouvelle date. Parallèlement, Rocket Lab peut racheter Iridium pour 8 milliards de dollars, promettant une forte demande interne pour Neutron.",
+     "full": true
+    },
+    {
+     "title": "Enfin arrivée autour de Mercure, la mission BepiColombo accumule les couacs : elle traîne maintenant un bouclier dont elle ne peut pas se débarrasser",
+     "titre": "Enfin arrivée autour de Mercure, la mission BepiColombo accumule les couacs : elle traîne maintenant un bouclier dont elle ne peut pas se débarrasser",
+     "link": "https://www.numerama.com/sciences/2404071-enfin-arrivee-autour-de-mercure-la-mission-bepicolombo-accumule-les-couacs-elle-traine-maintenant-un-bouclier-dont-elle-ne-peut-pas-se-debarrasser.html",
+     "source": "Numerama",
+     "resume": "Arrivée autour de Mercure, la sonde européenne MPO n'a pas réussi à larguer son pare-soleil MOSIF le 16 décembre malgré de premières mesures optimistes. L'ESA assure qu'elle reste en sécurité, mais cette masse superflue pourrait compliquer les manœuvres vers son orbite scientifique.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Faute de données et face au coût du calcul, l'IA privilégie des modèles plus compacts tandis que la Chine progresse en open-weight. Côté applications, Google lance EmbeddingGemma for Biomedicine en local et le design logiciel bascule de la construction à l'élagage de fonctions.",
+   "items": [
+    {
+     "title": "These 10 charts show what changed in AI in 2026",
+     "titre": "Ces 10 graphiques montrent ce qui a changé dans l'IA en 2026",
+     "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+     "source": "MIT Technology Review",
+     "resume": "Face au manque de données et au coût des centres de calcul, le développement de l'IA privilégie désormais des modèles plus compacts aux dépens de la taille. Pendant que la Chine progresse avec l'open-weight, les modèles commencent déjà à accélérer leur propre amélioration.",
+     "full": true
+    },
+    {
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "titre": "Anthropic veut que les scientifiques testent les milliers de « découvertes » biologiques de Claude",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "source": "The Verge AI",
+     "resume": "Anthropic propose jusqu'à 100 millions de dollars aux chercheurs pour vérifier en laboratoire les milliers d'hypothèses biologiques générées par ses agents Claude. Si quatre pistes montrent des résultats préliminaires, l'entreprise admet que certaines conjectures s'avéreront fausses ou déjà connues.",
+     "full": true
+    },
+    {
+     "title": "Introducing EmbeddingGemma for Biomedicine",
+     "titre": "Présentation d'EmbeddingGemma for Biomedicine",
+     "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+     "source": "Google AI",
+     "resume": "Google publie EmbeddingGemma for Biomedicine, un modèle ouvert et léger unifiant imagerie médicale, notes cliniques et profils unicellulaires. Exécutable localement ou hors ligne avec MedGemma 2, il facilite le RAG médical tout en conservant les données sensibles au sein des hôpitaux.",
+     "full": true
+    },
+    {
+     "title": "Quoting Hang Xu",
+     "titre": "Citation de Hang Xu",
+     "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+     "source": "Simon Willison",
+     "resume": "Contrairement aux méthodes traditionnelles partant d'un MVP simple, les outils de conception par IA génèrent d'emblée des produits vastes et complexes. Le rôle du designer s'inverse alors : il devient un déconstructeur chargé d'élaguer les fonctionnalités superflues.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Menacée par la cryptanalyse assistée par IA, l'Anssi relève les tailles minimales RSA et ECC en attendant le post-quantique. Les entreprises doivent aussi colmater d'urgence une faille maximale activement exploitée sur les pare-feu Cisco, tandis que 1Password dévoile comment un faux entretien d'embauche a compromis des métadonnées clients.",
+   "items": [
+    {
+     "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+     "titre": "Des failles critiques dans le proxy LiteLLM permettent une prise de contrôle administrateur et le vol de clés API de fournisseurs d'IA",
+     "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+     "source": "The Hacker News",
+     "resume": "Cinq failles dans la passerelle IA LiteLLM, dont deux critiques notées 9,9 et 9,8, permettent à un appelant de voler les clés API, lire la clé maître et prendre le contrôle admin. Les versions 1.108.33, 1.112.9, 1.113.7 et 1.114.1 corrigent l'ensemble.",
+     "full": true
+    },
+    {
+     "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+     "titre": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+     "source": "Le Monde Informatique",
+     "resume": "Face à la cryptanalyse assistée par IA, l'Anssi préconise le 18 décembre des clés RSA de 3 072 bits et des courbes elliptiques d'au moins 384 bits. Cette précaution transitoire accompagne l'hybridation post-quantique alors que Google et Cloudflare durcissent leurs exigences.",
+     "full": true
+    },
+    {
+     "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+     "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+     "source": "Le Monde Informatique",
+     "resume": "Le CERT-FR alerte sur la faille CVE-2026-131524, notée 10 sur 10 et exploitée depuis novembre, affectant les pare-feu Cisco ASA et FTD avec VPN activé. Sans contournement possible, les administrateurs doivent appliquer les derniers correctifs et vérifier l'absence de compromission préalable.",
+     "full": true
+    },
+    {
+     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+     "titre": "Le piratage de 1Password a commencé par un faux entretien d'embauche et mené au vol de données de comptes clients",
+     "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "source": "The Hacker News",
+     "resume": "Piégé par un faux recruteur LinkedIn, un développeur de 1Password a exécuté un test malveillant, livrant un jeton GitHub qui a permis un déploiement non relu. Des métadonnées de clients américains ont été dérobées, mais les coffres chiffrés restent intacts.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "La demande anémique frappe l'industrie : Stellantis suspend 40 % de ses usines début 2027 et Micron fait craindre un pic du marché de la mémoire. Chez Kering, de Meo critique durement les équipes de Gucci pour relancer la maison.",
+   "items": [
+    {
+     "title": "Kering boss de Meo turns on Gucci staff in blistering town hall",
+     "titre": "Le patron de Kering, de Meo, s'en prend au personnel de Gucci lors d'une réunion houleuse",
+     "link": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Lors d'une réunion interne virulente, le patron de Kering, de Meo, a attribué les difficultés de Gucci à ses employés qualifiés de « déprimés ». Il leur reproche de ne pas adopter une approche constructive pour redresser la marque.",
+     "full": false
+    },
+    {
+     "title": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
+     "titre": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Confronté à une demande anémique, Stellantis prévoit de multiplier les arrêts de production dans 19 de ses 45 usines mondiales au premier trimestre 2027. En France, les sites de Sochaux, Mulhouse, Rennes et Poissy ferment déjà temporairement entre décembre et janvier.",
+     "full": true
+    },
+    {
+     "title": "Après la France, Patrick Drahi en passe de quitter les Etats-Unis en lâchant les rênes d’Optimum, son câblo-opérateur lourdement endetté",
+     "titre": "Après la France, Patrick Drahi en passe de quitter les Etats-Unis en lâchant les rênes d’Optimum, son câblo-opérateur lourdement endetté",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Le 16 décembre, Optimum Communications a demandé sa mise en faillite au Texas pour restructurer une dette dépassant 25 milliards de dollars. L'accord avec les créanciers ramènera le passif à 7,4 milliards et mettra fin aux ambitions américaines de Patrick Drahi.",
+     "full": true
+    },
+    {
+     "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+     "titre": "Pourquoi l'action Micron recule après ses résultats — et pèse sur l'ensemble du secteur IA",
+     "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "resume": "Les résultats financiers de Micron n'ont pas suffi à rassurer Wall Street sur l'avenir du marché de la mémoire. Le repli du titre alimente les craintes d'un essoufflement du boom des puces et pèse sur les valeurs liées à l'IA.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "L'Ukraine frappe de nouveau le pont de Crimée alors que la Russie étend son influence diplomatique via le géant nucléaire Rosatom. Ailleurs, la Cour constitutionnelle sud-africaine censure une loi sur le viol jugée trop laxiste, et la vice-présidente philippine Sara Duterte devient inéligible à vie pour enrichissement inexpliqué.",
+   "items": [
+    {
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "titre": "L'Ukraine frappe le pont russe vers la Crimée, selon la Russie",
+     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Moscou rapporte une nouvelle attaque de drones sur le pont de Crimée, ayant brièvement stoppé les trains sans dégâts critiques. Sans confirmation de Kyiv, cette frappe survient un mois après la destruction d'une travée routière et avant de brèves trêves annoncées.",
+     "full": true
+    },
+    {
+     "title": "En Afrique du Sud, la loi sur le viol, trop favorable aux agresseurs, jugée contraire à la Constitution",
+     "titre": "En Afrique du Sud, la loi sur le viol, trop favorable aux agresseurs, jugée contraire à la Constitution",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/18/en-afrique-du-sud-la-loi-sur-le-viol-trop-favorable-aux-agresseurs-jugee-contraire-a-la-constitution_6822848_3212.html",
+     "source": "Le Monde International",
+     "resume": "Le 15 décembre, la Cour constitutionnelle sud-africaine a censuré une partie de la loi de 2007 sur le viol, jugeant qu'elle facilite l'acquittement d'agresseurs invoquant une croyance infondée au consentement. Le Parlement dispose de deux ans pour modifier ce texte dénoncé par des associations.",
+     "full": true
+    },
+    {
+     "title": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
+     "titre": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
+     "link": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
+     "source": "Le Monde International",
+     "resume": "Épargné par les sanctions occidentales, Rosatom conforte son rang de premier exportateur de réacteurs et de combustible nucléaires, de la Hongrie au Bangladesh. Depuis les sanctions sur le pétrole et l'explosion de Nord Stream, le groupe remplace Gazprom comme levier d'influence du Kremlin.",
+     "full": true
+    },
+    {
+     "title": "Philippines : vers la fin de la dynastie Duterte ?",
+     "titre": "Philippines : vers la fin de la dynastie Duterte ?",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261218-philippines-vers-la-fin-de-la-dynastie-duterte",
+     "source": "France 24",
+     "resume": "La vice-présidente philippine Sara Duterte a été destituée et condamnée à une inéligibilité à vie le 17 décembre par un tribunal sénatorial pour un enrichissement inexpliqué de plus de 12,8 millions de dollars. Ce verdict met un terme à ses ambitions présidentielles.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Au Canada, la Cour suprême abolit les contrôles aléatoires au Québec, où Anne Nguyen est écartée pour son CV, pendant que la loi C-22 impose le stockage des métadonnées. En France, certains milieux d'affaires songent à Thierry Breton pour crédibiliser Marine Le Pen en 2027.",
+   "items": [
+    {
+     "title": "Anne Nguyen écartée du Conseil des ministres",
+     "titre": "Anne Nguyen écartée du Conseil des ministres",
+     "link": "https://ici.radio-canada.ca/videos/1-10839229/anne-nguyen-ecartee-conseil-ministres",
+     "source": "Radio-Canada",
+     "resume": "Après une semaine de controverse touchant le Parti québécois, le premier ministre Paul St-Pierre Plamondon a écarté Anne Nguyen de son Conseil des ministres. Cette décision vise à faire la lumière sur des allégations concernant le CV de la ministre.",
+     "full": false
+    },
+    {
+     "title": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
+     "titre": "Les contrôles routiers aléatoires au Québec violent de façon injustifiée les droits des conducteurs noirs, tranche la Cour suprême",
+     "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Par sept voix contre une, la Cour suprême du Canada a invalidé l'article 636 du Code de la sécurité routière québécois autorisant les contrôles sans motif, jugeant qu'il favorise le profilage racial. Ce jugement historique pourrait contraindre d'autres provinces comme l'Ontario à réviser leurs lois.",
+     "full": true
+    },
+    {
+     "title": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
+     "titre": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Certains milieux d'affaires rêvent de voir Thierry Breton encadrer une éventuelle présidence Le Pen en 2027, à l'image de Mario Draghi en Italie. L'ancien patron de Thomson, France Telecom et Atos apporterait crédibilité budgétaire, engagement européen et expérience gouvernementale.",
+     "full": true
+    },
+    {
+     "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
+     "titre": "Le projet de loi des libéraux sur l'accès légal reçoit la sanction royale, mais ses difficultés ne sont pas terminées",
+     "link": "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "La loi C-22, sanctionnée mercredi au Canada, oblige les fournisseurs à conserver les métadonnées des utilisateurs jusqu'à six mois pour les forces de l'ordre munies d'un mandat. Déjà contestée devant les tribunaux pour atteinte à la vie privée, elle pousse une entreprise tech à s'expatrier.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
