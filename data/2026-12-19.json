@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "10:13",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Accord engageant pour le rachat de SFR",
+   "resume": "Bouygues Telecom, Free et Orange ont signé un accord engageant de 20,35 milliards d'euros avec Altice France pour racheter SFR à la découpe, versant une avance de 750 millions d'euros. Un accord social garantit l'emploi de 8 000 salariés pendant 24 mois : 5 000 basculeront chez les repreneurs et 3 000 assureront la migration technique des abonnés. L'issue reste toutefois incertaine au-delà de deux ans pour ces derniers, et l'opération demeure suspendue à l'aval de l'Autorité de la concurrence.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/"
+    },
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html"
+    },
+    {
+     "source": "Le Monde Économie",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
+    }
+   ]
+  },
+  {
+   "titre": "Condamnation d'un soldat américain pour des paris sur Polymarket",
+   "resume": "Un tribunal fédéral de New York a reconnu coupable de fraude électronique un militaire américain ayant parié plus de 33 000 dollars sur la plateforme Polymarket quant à la capture de Nicolás Maduro, générant plus de 400 000 dollars de profits. Le jury a cependant rejeté quatre autres chefs d'accusation, dont le délit d'initié et le vol d'informations non publiques. Alors que l'accusé affirmait s'être fondé sur les médias, cette décision conclut la première poursuite judiciaire de ce type.",
+   "sources": [
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html"
+    },
+    {
+     "source": "CNBC Finance",
+     "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+    },
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "titre": "Cargos marchands visés par des drones en mer Noire",
+   "resume": "Trois navires de commerce ont été frappés par des drones au large des côtes roumaines en mer Noire. Les autorités roumaines et l'Union européenne accusent formellement la Russie d'être à l'origine de cette escalade militaire menaçant les routes céréalières de l'Otan, tandis qu'un capitaine de navire est porté disparu en mer. Moscou dément avoir ciblé la navigation marchande civile, affirmant viser exclusivement les transports de matériel militaire destinés aux forces armées ukrainiennes.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Receive-Side Scaling (RSS)",
+  "explication": "Le Receive-Side Scaling est un mécanisme matériel présent sur les cartes réseau modernes pour répartir le traitement du trafic réseau entrant entre plusieurs cœurs de processeur. Il calcule généralement une empreinte cryptographique sur les adresses et ports IP des paquets afin de rattacher tous les flux d'une même connexion au même cœur. Cela évite les accès concurrents en mémoire et améliore les débits globaux du système. L'article 56 montre que des paquets fragmentés peuvent contourner cette attribution et exposer une condition de concurrence critique dans le noyau Linux.",
+  "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "source": "The Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "« Dune 3 » privé d'avant-première en Chine",
+  "texte": "L'avant-première officielle du film « Dune. Troisième partie » a été annulée par les autorités de diffusion en Chine continentale. La costumière Jacqueline West a indiqué s'être inspirée d'une tenue du dalaï-lama pour habiller Timothée Chalamet. Le gouvernement chinois considère la figure du chef spirituel tibétain comme séparatiste et strictement taboue.",
+  "link": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 2013,
+  "titre": "Lancement du satellite astrométrique Gaia",
+  "texte": "Le 19 décembre 2013, le satellite européen Gaia a décollé avec succès depuis le Centre spatial guyanais pour une mission de mesure de haute précision. Conçu par l'Agence spatiale européenne, l'appareil avait pour objectif de cartographier la position et le mouvement d'environ un milliard d'objets célestes. Cette mission a profondément transformé la compréhension de la structure de notre galaxie.",
+  "link": "https://fr.wikipedia.org/wiki/Gaia_(satellite)",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Roumanie",
+  "capitale": "Bucarest",
+  "texte": "La Roumanie est un État d'Europe de l'Est bordé par l'Ukraine, la Moldavie, la Hongrie, la Serbie et la Bulgarie, abritant les Carpates et l'embouchure du Danube. Sixième pays le plus peuplé de l'Union européenne, elle dispose d'une façade maritime stratégique sur la mer Noire. Elle se trouve aujourd'hui au cœur de l'actualité après que son président a accusé la Russie d'attaques de drones contre trois navires marchands.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/EU-Romania.svg/langfr-330px-EU-Romania.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Roumanie",
+  "link": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
+  "source": "France 24"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les tensions sur les infrastructures s'accentuent : alors que l'administration américaine prépare des règles assouplies sur le méthane pour les pétroliers, la France voit le contrôle de ses réseaux de télécommunications glisser vers l'étranger. Parallèlement, des responsables de la sécurité informatique alertent sur l'épuisement face aux cyberattaques.",
+   "items": [
+    {
+     "title": "Trump aims to cement lax methane rules for oil and gas",
+     "titre": "Trump vise à pérenniser des règles laxistes sur le méthane pour le pétrole et le gaz",
+     "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+     "source": "Ars Technica",
+     "resume": "L'administration Trump prépare des règles fédérales peu contraignantes sur les rejets de méthane des infrastructures d'hydrocarbures. Ce cadre vise à clore dix ans d'incertitudes réglementaires pour les industriels américains, qui doivent aussi rassurer leurs clients européens et asiatiques.",
+     "full": true
+    },
+    {
+     "title": "Cybersecurity leaders are not alright",
+     "titre": "Les responsables de la cybersécurité sont à bout de souffle",
+     "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+     "source": "TechCrunch",
+     "resume": "Les responsables de la sécurité informatique alertent sur un épuisement général face à une explosion d'attaques propulsées par des outils d'IA autonomes en libre accès. Débordées et manquant de ressources, les équipes de défense peinent à endiguer ces intrusions massives.",
+     "full": true
+    },
+    {
+     "title": "Rachat de SFR : engagements signés, y compris avec les syndicats",
+     "titre": "Rachat de SFR : engagements signés, y compris avec les syndicats",
+     "link": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
+     "source": "Next",
+     "resume": "Bouygues Telecom, Free et Orange ont signé un accord engageant de 20,35 milliards d'euros avec Altice France pour racheter SFR, versant 750 millions d'euros d'avance. Un volet social garantit l'emploi des 8 000 salariés concernés pendant 24 mois maximum.",
+     "full": true
+    },
+    {
+     "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+     "titre": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "Bien que les principaux opérateurs restent détenus par des intérêts français ou publics, des infrastructures stratégiques telles que les pylônes mobiles ont été cédées à des acteurs étrangers. Ce mouvement historique de cessions vers des fonds d'investissement fragilise l'autonomie souveraine du secteur.",
+     "full": true
+    },
+    {
+     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+     "titre": "Une station de PBS tire d'importantes leçons après avoir perdu l'accès à 50 To de données",
+     "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+     "source": "Ars Technica",
+     "resume": "La chaîne Nine PBS a récupéré en justice 50 To d'archives historiques bloquées dans un centre de données après la faillite soudaine de son prestataire cloud. Cet incident met en lumière les risques liés à l'absence de sauvegardes indépendantes et diversifiées.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "L'expansion des outils autonomes bouscule les organisations : la majorité des entreprises peinent à maîtriser les coûts imprévus de leurs agents d'IA, tandis que Google accélère le renouvellement de ses modèles avec Gemini Helium. En parallèle, Anthropic mobilise ses modèles pour suggérer de nouvelles conjectures en biologie moléculaire.",
+   "items": [
+    {
+     "title": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+     "link": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+     "source": "ActuIA",
+     "resume": "Selon Bain & Company, 77 % des grandes entreprises constatent des dépassements budgétaires imprévus engendrés par la consommation de tokens de leurs agents d'IA. Seules 17 % disposent d'un mécanisme d'arrêt automatique pour bloquer ces dépenses excessives.",
+     "full": true
+    },
+    {
+     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+     "titre": "Anthropic veut résoudre la biologie et sollicite l'aide des scientifiques",
+     "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "source": "Ars Technica AI",
+     "resume": "Anthropic a publié un catalogue de centaines de conjectures biologiques formulées par son modèle Claude et propose 100 millions de dollars de bourses de recherche. L'entreprise invite les scientifiques à mener des vérifications expérimentales en laboratoire pour valider ces hypothèses.",
+     "full": true
+    },
+    {
+     "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+     "titre": "Gemini Helium est disponible aujourd'hui et remplace Gemini 4 Hydrogen vieux d'un mois",
+     "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+     "source": "Ars Technica AI",
+     "resume": "Google lance Gemini Helium, un modèle allégé qui succède à Gemini 4 Hydrogen tout en maintenant les tarifs d'API inchangés. Cette déclinaison promet de meilleures performances sur les tâches complexes et le code avec une consommation réduite de tokens.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les vulnérabilités critiques et les compromissions frappent de larges secteurs : une faille Linux s'avère exploitable sans Multipath TCP et 2,45 millions de dossiers médicaux ont fuité chez Quest Diagnostics. Par ailleurs, des infrastructures énergétiques polonaises subissent d'importantes attaques, et Nvidia renforce le traçage de ses puces louées.",
+   "items": [
+    {
+     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+     "titre": "Une faille chez Quest Diagnostics expose les données de santé de 2,45 millions de patients",
+     "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+     "source": "BleepingComputer",
+     "resume": "Le géant américain des analyses Quest Diagnostics a notifié à la SEC la fuite de données personnelles et médicales concernant 2,45 millions de personnes. L'intrusion non autorisée a ciblé son système de gestion en ligne Quanum LSM.",
+     "full": true
+    },
+    {
+     "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+     "titre": "Google découvre un nouveau moyen de déclencher une faille critique du noyau Linux sans Multipath TCP",
+     "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+     "source": "The Hacker News",
+     "resume": "Jann Horn de Google Project Zero a démontré en laboratoire que la faille CVE-2026-98432 peut être déclenchée sur une simple connexion TCP IPv4 avec des paquets fragmentés. Désactiver Multipath TCP ne suffit donc pas pour protéger les serveurs non corrigés.",
+     "full": true
+    },
+    {
+     "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+     "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+     "source": "Le Monde Informatique",
+     "resume": "Nvidia impose aux fournisseurs de cloud louant ses puces d'identifier les clients finaux accédant à sa puissance de calcul à distance. L'initiative vise à empêcher le contournement des sanctions américaines interdisant l'exportation de composants avancés d'IA vers la Chine.",
+     "full": true
+    },
+    {
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "titre": "Les géants polonais de l'énergie visés par des cyberattaques perturbant les ventes en station-service",
+     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "source": "BleepingComputer",
+     "resume": "Des cyberattaques distinctes ont frappé les entreprises énergétiques polonaises Orlen et Tauron, perturbant notamment les paiements par carte en stations et exposant des données clients. Le gouvernement a déclenché des cellules de crise sans confirmer pour l'instant d'attribution officielle.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Les débats budgétaires et réglementaires s'intensifient : les collectivités locales françaises contestent les coupes adoptées par le gouvernement, tandis que le régulateur britannique dénonce un vaste cartel dans la construction. Par ailleurs, la Fed repense la pertinence de ses prévisions de taux et le fondateur de Tether domine le classement Forbes en Italie.",
+   "items": [
+    {
+     "title": "Leur effort est relevé à 5,4 milliards d'euros: les collectivités locales dénoncent un budget 2027 \"inédit\" par ses coupes",
+     "titre": "Leur effort est relevé à 5,4 milliards d'euros : les collectivités locales dénoncent un budget 2027 « inédit » par ses coupes",
+     "link": "https://www.bfmtv.com/economie/economie-social/leur-effort-est-releve-a-5-4-milliards-d-euros-les-collectivites-locales-denoncent-un-budget-2027-inedit-par-ses-coupes_AD-202612190268.html",
+     "source": "BFM Business",
+     "resume": "L'Association des maires de France critique vivement le projet de loi de finances adopté via le 49.3, imposant 5,4 milliards d'euros d'effort aux collectivités locales. Les élus alertent sur les risques de coupes dans les investissements civils et d'augmentations d'impôts.",
+     "full": true
+    },
+    {
+     "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+     "titre": "Un cartel d'entreprises du bâtiment a surfacturé des écoles et des hôpitaux, selon le régulateur",
+     "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "L'autorité britannique de la concurrence accuse treize entreprises de construction d'avoir truqué plus de 1 100 appels d'offres publics et associatifs pour gonfler leurs tarifs. Les firmes risquent des pénalités financières pouvant atteindre 10 % de leur chiffre d'affaires annuel.",
+     "full": true
+    },
+    {
+     "title": "Giovanni Ferrero n'est plus l'homme le plus riche d'Italie: lui, ses rochers, ses Kinder et son Nutella se font détrôner par Giancarlo Devasini, fondateur de la cryptomonnaie Tether",
+     "titre": "Giovanni Ferrero n'est plus l'homme le plus riche d'Italie : lui, ses rochers, ses Kinder et son Nutella se font détrôner par Giancarlo Devasini, fondateur de la cryptomonnaie Tether",
+     "link": "https://www.bfmtv.com/economie/giovanni-ferrero-n-est-plus-l-homme-le-plus-riche-d-italie-lui-ses-rochers-ses-kinder-et-son-nutella-se-font-detroner-par-giancarlo-devasini-fondateur-de-la-cryptomonnaie-tether_AN-202612190266.html",
+     "source": "BFM Business",
+     "resume": "Giancarlo Devasini, fondateur de Tether, est devenu la première fortune d'Italie avec 89,3 milliards de dollars selon Forbes, devançant nettement Giovanni Ferrero. L'essor massif de sa valorisation découle de la rentabilité colossale du géant des stablecoins.",
+     "full": true
+    },
+    {
+     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+     "titre": "La Fed repense la communication de ses taux d'intérêt : qu'est-ce qui pourrait remplacer le « dot plot » ?",
+     "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+     "source": "CNBC Finance",
+     "resume": "Le nouveau président de la Fed, Kevin Warsh, remet en cause le traditionnel graphique à points qui compile les prévisions de taux des membres du comité. Une réflexion est engagée pour 2027 afin d'éviter d'enfermer l'institution dans des projections jugées contraignantes.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les tensions internationales pèsent sur les sociétés et les flux humains : le Hezbollah organise des blocages à Beyrouth contre l'exécutif, l'ONU s'alarme de l'expulsion d'un réfugié depuis la Guinée équatoriale et un nouveau naufrage au large de Lampedusa a causé la mort de 19 migrants.",
+   "items": [
+    {
+     "title": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
+     "titre": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
+     "link": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html",
+     "source": "Le Monde International",
+     "resume": "Le Hezbollah multiplie les blocages et les manifestations à Beyrouth afin de contester les décisions gouvernementales ciblant son dispositif militaire. Cette épreuve de force accentue les clivages communautaires et confessionnels au sein d'une population déjà frappée par la crise financière.",
+     "full": true
+    },
+    {
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "titre": "La Roumanie accuse la Russie d'avoir attaqué trois cargos dans les eaux d'un pays de l'Otan",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Le président roumain Nicușor Dan a attribué à la Russie des frappes de drones ayant visé trois cargos civils près de ses côtes en mer Noire. Les attaques menacent un corridor maritime indispensable aux exportations de céréales ukrainiennes vers les marchés internationaux.",
+     "full": true
+    },
+    {
+     "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+     "titre": "La Guinée équatoriale pourrait renvoyer en Érythrée un homme expulsé par les États-Unis, avertit l'ONU",
+     "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+     "source": "The Guardian World",
+     "resume": "Des experts de l'ONU dénoncent le renvoi imminent vers l'Érythrée d'un demandeur d'asile expulsé par les États-Unis vers la Guinée équatoriale. Il y risque la persécution malgré une décision judiciaire américaine lui accordant une protection contre toute expulsion.",
+     "full": true
+    },
+    {
+     "title": "A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 19 morts",
+     "titre": "A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 19 morts",
+     "link": "https://www.lemonde.fr/international/article/2026/12/19/a-lampedusa-deux-nouveaux-corps-retrouves-apres-le-naufrage-d-un-canot-contre-les-rochers-de-l-ile-portant-le-bilan-a-17-morts_6823417_3210.html",
+     "source": "Le Monde International",
+     "resume": "Le naufrage d'un canot pneumatique transportant 49 migrants en provenance de Libye a fait au moins 19 morts près de Lampedusa, tandis que 32 rescapés ont été secourus. Le drame illustre une nouvelle fois la mortalité critique sur la route méditerranéenne centrale.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Les agendas politiques se heurtent à de vives controverses : Anne Nguyen est suspendue au Québec suite à des doutes sur son parcours, et les pompiers fédéraux canadiens déplorent le manque de soutien psychiatrique. De leur côté, Ottawa et les démocrates au Congrès américain préparent d'importantes négociations douanières.",
+   "items": [
+    {
+     "title": "Doutes sur son CV | Paul St-Pierre Plamondon suspend Anne Nguyen",
+     "titre": "Doutes sur son CV | Paul St-Pierre Plamondon suspend Anne Nguyen",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-18/doutes-sur-son-cv/paul-st-pierre-plamondon-suspend-anne-nguyen.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "Le premier ministre Paul St-Pierre Plamondon a suspendu Anne Nguyen de ses fonctions de ministre déléguée à l’Intelligence artificielle et au Numérique. Cette sanction fait suite à des révélations de La Presse mettant en doute son curriculum vitæ.",
+     "full": false
+    },
+    {
+     "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
+     "titre": "Les pompiers de la BFC Wainwright paient de leur poche leurs soins pour traumatismes après un incendie mortel",
+     "link": "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Des pompiers civils intervenus sur un incendie meurtrier en Alberta doivent financer eux-mêmes leurs soins psychologiques spécialisés. Leur syndicat accuse le ministère de la Défense nationale d'abandonner ses personnels après les opérations de secours.",
+     "full": true
+    },
+    {
+     "title": "Carney says he will be working on U.S. trade deal over the holidays",
+     "titre": "Carney dit qu'il travaillera sur l'accord commercial avec les États-Unis pendant les vacances",
+     "link": "https://www.cbc.ca/news/politics/carney-trump-trade-negotiations-interview-9.7467811?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Le premier ministre Mark Carney a annoncé que le Canada approchait d'un accord commercial avec Washington pour alléger les tarifs douaniers américains. Il poursuivra les négociations bilatérales pour protéger les secteurs industriels clés face aux menaces de hausses imminentes.",
+     "full": true
+    },
+    {
+     "title": "U.S. House Democratic Leader Hakeem Jeffries unveils agenda for first 100 hours of new Congress",
+     "titre": "Le chef démocrate de la Chambre des représentants des États-Unis Hakeem Jeffries dévoile l'ordre du jour des 100 premières heures du nouveau Congrès",
+     "link": "https://www.theglobeandmail.com/business/article-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+     "source": "The Globe and Mail",
+     "resume": "Hakeem Jeffries a présenté un calendrier d'action prioritaire visant à annuler les hausses tarifaires de Donald Trump et à rétablir des aides de santé. La nouvelle majorité démocrate à la Chambre entend aussi légiférer rapidement sur l'intelligence artificielle.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
