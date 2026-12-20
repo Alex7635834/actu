@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "10:28",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Un projet d'attentat politique déjoué en France",
+   "resume": "Deux adolescents de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste. Les suspects envisageaient de s'en prendre à des figures politiques, dont le siège de La France insoumise, ainsi qu'à des médias. L'enquête met en avant une radicalisation sur internet mêlant des références néonazies, nihilistes et djihadistes. Les deux prévenus nient à ce stade les faits qui leur sont reprochés.",
+   "sources": [
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "source": "Franceinfo Politique",
+     "link": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+     "source": "Le Monde Politique",
+     "link": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html"
+    }
+   ]
+  },
+  {
+   "titre": "Heurts violents lors de manifestations de l'opposition en Israël",
+   "resume": "Plusieurs milliers de partisans de Benyamin Nétanyahou ont manifesté à Tel-Aviv contre le gouvernement de Gadi Eisenkot, contestant la légitimité d'une coalition soutenue par des députés arabes. Les rassemblements ont dégénéré en violences urbaines, faisant plus de quarante blessés parmi les forces de l'ordre. Si Nétanyahou a formellement appelé ses troupes à éviter les violences, le pouvoir l'accuse d'encourager le désordre pour affaiblir les institutions de l'État.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/videos/video/2026/12/20/les-images-des-tensions-lors-d-une-manifestation-pro-netanyahou-a-tel-aviv_6823740_1669088.html"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2308668/emeutes-israel-appel-opposition-responsabilite"
+    }
+   ]
+  },
+  {
+   "titre": "Soupçons d'espionnage russe dans l'explosion d'une usine serbe",
+   "resume": "Une explosion survenue le 12 décembre dans l'usine d'armement Prva Iskra a tué 16 personnes et dévasté la localité de Barič. Le renseignement américain pointe la responsabilité des services secrets russes du GRU, alors que des munitions serbes alimenteraient l'Ukraine. Moscou rejette formellement toute implication et dénonce une manipulation politique, tandis que Belgrade sollicite l'assistance d'experts judiciaires internationaux pour mener l'enquête.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2308650/explosion-serbie-renseignement-americain-pointe-russie"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "JSON-RPC",
+  "explication": "JSON-RPC est un protocole de communication léger qui permet d'appeler des fonctions distantes en échangeant des messages structurés en JSON. Le client transmet une requête indiquant la méthode souhaitée et ses arguments, puis reçoit une réponse explicite ou une erreur sur le même canal de transmission. Cette approche s'exécute souvent sur des flux standards comme stdio, éliminant la complexité de piles réseau lourdes. TypeScript 7.1 l'adopte dans ses Content Mappers pour déléguer l'analyse syntaxique de fichiers non-JavaScript à des processus externes rapides.",
+  "link": "https://colinhacks.com/essays/typescript-content-mappers",
+  "source": "Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Dune 3 sous tension en Chine",
+  "texte": "Les avant-premières du film Dune. Troisième partie ont été déprogrammées dans plusieurs grandes salles chinoises. Cette décision fait suite aux déclarations de la cheffe costumière indiquant s'être inspirée d'une tenue du dalaï-lama pour le héros Paul Atréides. Pékin considérant le chef spirituel tibétain comme un séparatiste, ces annulations fragilisent la sortie officielle du long-métrage.",
+  "link": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1989,
+  "titre": "Invasion américaine du Panama",
+  "texte": "Le 20 décembre 1989, les forces armées des États-Unis ont lancé une intervention militaire d'envergure sur le territoire panaméen pour renverser le général Manuel Noriega. L'opération a abouti à la capture du dirigeant et à la dissolution des forces armées du pays. Cette intervention a marqué durablement les relations diplomatiques interaméricaines au terme de la guerre froide.",
+  "link": "https://fr.wikipedia.org/wiki/Invasion_du_Panama_par_les_%C3%89tats-Unis",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Liban",
+  "capitale": "Beyrouth",
+  "texte": "Le Liban est un État du Proche-Orient bordé au nord et à l'est par la Syrie, au sud par Israël et à l'ouest par la mer Méditerranée. Ce pays montagneux compte parmi les nations fondatrices de la Ligue arabe et abrite un système politique fondé sur la représentation confessionnelle. Il traverse de fortes tensions internes alors que le gouvernement tente de faire respecter le monopole des armes de l'État face aux démonstrations de force du Hezbollah.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Lebanon_%28orthographic_projection%29.svg/langfr-330px-Lebanon_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Liban",
+  "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les bancs d'essai de téléviseurs révèlent des ajustements logiciels douteux chez certains fabricants, tandis que SpaceX poursuit ses tests d'atterrissage complet pour Starship. TypeScript franchit de son côté une étape technique majeure en facilitant l'intégration directe de formats tiers au compilateur.",
+   "items": [
+    {
+     "title": "SpaceX va tenter d’attraper les 2 étages de la fusée Starship ce soir : voici comment suivre ce 16e vol en direct",
+     "titre": "SpaceX va tenter d’attraper les deux étages de la fusée Starship ce soir",
+     "link": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-soir-voici-comment-suivre-ce-16e-vol-en-direct.html",
+     "source": "Numerama",
+     "resume": "SpaceX prévoit de rattraper pour la première fois les deux étages de son Starship lors de son seizième vol d'essai. Une réussite marquerait une avancée majeure vers la réutilisabilité intégrale des lanceurs orbitaux lourds.",
+     "full": true
+    },
+    {
+     "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+     "titre": "Il semblerait bien que LG ait tenté de tricher sur les tests de performances de téléviseurs plus tôt cette année",
+     "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+     "source": "The Verge",
+     "resume": "Le site spécialisé Rtings a découvert des références explicites à ses protocoles de test dans le microprogramme de téléviseurs LG. Le fabricant a publié un correctif pour ajuster le comportement de ses écrans hors conditions de banc d'essai.",
+     "full": true
+    },
+    {
+     "title": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
+     "titre": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html",
+     "source": "Le Monde Pixels",
+     "resume": "Le régulateur iranien du jeu vidéo a prohibé la commercialisation du titre Grand Theft Auto VI en raison de ses contenus jugés immoraux et délictuels. Cette interdiction officielle risque toutefois d'être contournée via les boutiques numériques dématérialisées.",
+     "full": true
+    },
+    {
+     "title": "TypeScript's new Content Mapper API is a big deal",
+     "titre": "La nouvelle API Content Mapper de TypeScript est une avancée majeure",
+     "link": "https://colinhacks.com/essays/typescript-content-mappers",
+     "source": "Hacker News",
+     "resume": "TypeScript 7.1 intègre les Content Mappers, un mécanisme permettant d'importer et de typer directement des formats externes comme SQL ou Vue. Les développeurs n'ont désormais plus besoin de recourir à des générateurs de code ou des serveurs LSP dédiés.",
+     "full": true
+    },
+    {
+     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+     "titre": "Cloudflare bloque les utilisateurs qui tentent d'éviter le traçage par empreinte numérique",
+     "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+     "source": "Hacker News",
+     "resume": "L'entreprise restreint l'accès aux internautes qui cherchent à masquer l'empreinte de leur navigateur. Cette politique pénalise les mesures de protection de la vie privée.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les outils d'assistance au code s'imposent dans les pratiques professionnelles des ingénieurs, contrastant avec les réserves formulées par les sciences humaines. Ces technologies d'automatisation gagnent le quotidien des utilisateurs tout en transformant les méthodes de développement logiciel.",
+   "items": [
+    {
+     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+     "titre": "Comment datasette.io (et le calendrier de l'Avent Datasette) sont construits sur Datasette",
+     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "source": "Simon Willison",
+     "resume": "Simon Willison détaille l'architecture de son site déployé avec Datasette et l'utilisation conjointe d'outils d'IA pour transcrire des vidéos. Ce retour d'expérience illustre l'intégration de flux automatisés dans la publication de données.",
+     "full": true
+    },
+    {
+     "title": "Quoting Maciej Cegłowski",
+     "titre": "Citation de Maciej Cegłowski",
+     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "source": "Simon Willison",
+     "resume": "Le développeur observe une divergence profonde entre les utilisateurs qui codent avec l'IA et ceux cantonnés au texte. L'adhésion technique contraste nettement avec le scepticisme des sciences humaines envers ces technologies.",
+     "full": true
+    },
+    {
+     "title": "Our favorite Installer things of 2026",
+     "titre": "Nos coups de cœur Installer de 2026",
+     "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+     "source": "The Verge AI",
+     "resume": "La sélection annuelle met en avant les usages quotidiens d'assistants comme Claude ou Gemini et l'émergence des objets connectés portables. Ces retours confirment l'installation durable des agents intelligents dans les flux de travail personnels.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les pirates multiplient les campagnes sophistiquées, ciblant les dépôts GitHub de projets d'IA avec de faux correctifs et diffusant des applications frauduleuses sur l'App Store. En parallèle, des intrusions majeures compromettent des millions de données chez Konami ainsi que des serveurs d'hébergement Linux.",
+   "items": [
+    {
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "titre": "De faux correctifs sur les tickets GitHub d'OpenAI Codex et Claude Code diffusent des malwares",
+     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "source": "BleepingComputer",
+     "resume": "Des cybercriminels publient sur GitHub des réponses sur mesure incitant les développeurs à exécuter une commande malveillante PowerShell. Ce procédé compromet directement les machines des contributeurs sans déclencher les alertes de sécurité usuelles.",
+     "full": true
+    },
+    {
+     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+     "titre": "Une fuite de données chez Konami touche jusqu'à 2,24 millions de comptes depuis 2003",
+     "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+     "source": "BleepingComputer",
+     "resume": "L'éditeur japonais Konami a subi une intrusion exposant les données personnelles de millions de comptes et bordereaux d'expédition de sa boutique en ligne. Les mots de passe et données bancaires n'auraient toutefois pas été dérobés.",
+     "full": true
+    },
+    {
+     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+     "titre": "Des pirates exploitent deux failles dans le plugin de sauvegarde Acronis menaçant les serveurs d'hébergement Linux",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+     "source": "The Hacker News",
+     "resume": "Le CISA a signalé l'exploitation active de vulnérabilités permettant l'élévation de privilèges dans le module Acronis pour cPanel et WHM. L'application immédiate des correctifs est requise pour protéger les serveurs Linux exposés.",
+     "full": true
+    },
+    {
+     "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+     "titre": "Cinq fausses applications Meta Muse sur l'App Store d'Apple détournent des comptes Facebook malgré la double authentification",
+     "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+     "source": "The Hacker News",
+     "resume": "Des logiciels malveillants usurpant l'identité de l'agent d'IA Muse interceptent les sessions de connexion légitimes des utilisateurs sur iOS. Le pirate accède ainsi aux pages et budgets publicitaires en neutralisant l'authentification à deux facteurs.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "L'expansion des dépenses technologiques pèse sur le financement des pionniers de l'IA face à des créanciers exigeants, alors que les fabricants de mémoire affichent des marges solides. Les États s'inquiètent en outre d'un recul structurel des impôts sur le travail.",
+   "items": [
+    {
+     "title": "350.000 personnes pourraient être concernées par cet incident: le gouvernement de la province canadienne de l'Alberta touché par une cyberattaque",
+     "titre": "350 000 personnes pourraient être concernées par cet incident : le gouvernement de la province canadienne de l'Alberta touché par une cyberattaque",
+     "link": "https://www.bfmtv.com/economie/international/350-000-personnes-pourraient-etre-concernees-par-cet-incident-le-gouvernement-de-la-province-canadienne-de-l-alberta-touche-par-une-cyberattaque_AD-202612200153.html",
+     "source": "BFM Business",
+     "resume": "Une intrusion dans les systèmes provinciaux d'Alberta a exposé des données sensibles, dont des numéros d'assurance maladie et sociale. Les autorités renforcent la vigilance alors que les incidents ciblant les services publics canadiens se multiplient.",
+     "full": true
+    },
+    {
+     "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+     "titre": "OpenAI fait face à des exigences plus strictes de la part des prêteurs face aux doutes croissants sur son avenir",
+     "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Les créanciers durcissent les conditions financières accordées au créateur de ChatGPT en raison de la hausse vertigineuse de ses dépenses. Ce resserrement met en lumière l'incertitude pesant sur la rentabilité du modèle économique des grands modèles.",
+     "full": false
+    },
+    {
+     "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+     "titre": "Comment Micron est devenu l'une des entreprises les plus rentables d'Amérique — en trois graphiques",
+     "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "resume": "Micron enregistre une forte progression de ses bénéfices opérationnels au sein de l'indice S&P 500, rivalisant avec Nvidia. Cette dynamique est tirée par la demande industrielle croissante en puces mémoires spécialisées.",
+     "full": false
+    },
+    {
+     "title": "Europe warned of threat to tax revenues from AI revolution",
+     "titre": "L'Europe mise en garde contre la menace pesant sur les recettes fiscales face à la révolution de l'IA",
+     "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Des experts alertent sur le risque d'érosion des impôts sur le travail provoqué par l'automatisation croissante des emplois. Les gouvernements doivent repenser d'urgence la fiscalité pour compenser d'éventuelles pertes de revenus budgétaires.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "L'Australie fait face à une vague d'intrusions numériques contre ses commerces et ministères, pendant que l'Équateur affronte des inondations destructrices dues à El Niño. En Asie du Sud, le Bangladesh mobilise ses forces de sécurité face au regain de heurts politiques.",
+   "items": [
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "titre": "Le ministère de l'Intérieur, Aldi et Kmart parmi les dernières cibles d'attaques cyber tandis que l'Australie se prépare au pire",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "source": "The Guardian World",
+     "resume": "De multiples enseignes et agences gouvernementales australiennes ont été compromises, entraînant l'interruption préventive de services en ligne. Les autorités craignent une intensification des offensives à la faveur des effectifs réduits de la période des fêtes.",
+     "full": true
+    },
+    {
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "titre": "Des dizaines de milliers de partisans du Hezbollah manifestent en masse dans le centre de Beyrouth",
+     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Une foule imposante a défilé à Beyrouth pour protester contre la décision gouvernementale de désarmer la milice chiite. Cette mobilisation accentue la crise politique entre le pouvoir libanais et le mouvement pro-iranien.",
+     "full": true
+    },
+    {
+     "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+     "titre": "Au moins 12 morts en Équateur après des pluies catastrophiques alimentées par El Niño",
+     "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+     "source": "The Guardian World",
+     "resume": "Des inondations et coulées de boue ont frappé la côte équatorienne, provoquant de nombreuses victimes et d'importants dégâts matériels. Les autorités maintiennent l'état d'urgence face aux intempéries extrêmes qui affectent des dizaines de milliers de résidents.",
+     "full": true
+    },
+    {
+     "title": "Le Bangladesh déploie des forces de sécurité après des violences meurtrières qui ont fait huit morts",
+     "titre": "Le Bangladesh déploie des forces de sécurité après des violences meurtrières qui ont fait huit morts",
+     "link": "https://www.lemonde.fr/international/article/2026/12/20/le-bangladesh-deploie-des-forces-de-securite-apres-des-violences-meurtrieres-qui-ont-fait-huit-morts_6823754_3210.html",
+     "source": "Le Monde International",
+     "resume": "Des affrontements entre militants de la Ligue Awami et forces de l'ordre ont fait plusieurs victimes dans les fiefs de Sheikh Hasina. Le pouvoir déploie des milliers d'hommes pour tenter d'endiguer cette résurgence de troubles politiques.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, les concertations se précisent sur la fixation du calendrier de l'élection présidentielle de 2027. Sur la scène diplomatique, le Canada, le Brésil et le Mexique cherchent des synergies commerciales communes pour diversifier leurs échanges face aux incertitudes régionales.",
+   "items": [
+    {
+     "title": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+     "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant « des personnalités de LFI et de tout autre bord politique », annonce Laurent Nuñez",
+     "link": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Deux individus liés à la mouvance du nihilisme violent ont été écroués pour avoir planifié des attaques armées ciblées. Les perquisitions ont mis en évidence la fabrication potentielle d'armes et d'explosifs artisanaux.",
+     "full": true
+    },
+    {
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "titre": "Des milliers de personnes se rassemblent pour la plus grande manifestation en Israël depuis l'investiture du Premier ministre Eisenkot",
+     "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "source": "NPR Politics",
+     "resume": "Les partisans de Benyamin Nétanyahou ont bloqué les axes routiers de Tel-Aviv lors de rassemblements contestataires émaillés de violences. Le nouveau gouvernement dénonce une tentative délibérée de déstabilisation de l'ordre public.",
+     "full": true
+    },
+    {
+     "title": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
+     "titre": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Le ministère de l'Intérieur a achevé ses consultations avec les partis pour déterminer le calendrier électoral de 2027. Un éventuel avancement du premier tour vise à éviter la tenue du second tour au lendemain des mobilisations syndicales.",
+     "full": true
+    },
+    {
+     "title": "Canada-Brazil-Mexico partnership puts very different players on 1 team",
+     "titre": "Le partenariat Canada-Brésil-Mexique réunit des acteurs très différents au sein d'une même équipe",
+     "link": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Les dirigeants canadien, brésilien et mexicain s'accordent sur un cadre de coopération commerciale élargi en marge du sommet du G20. L'initiative reflète des sensibilités variées face aux politiques protectionnistes et diplomatiques des États-Unis.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
