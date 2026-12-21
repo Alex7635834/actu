@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "14:32",
+ "ai": true,
+ "une": [
+  {
+   "titre": "OpenAI lance Voyager et son modèle expérimental GPT-Ada",
+   "resume": "OpenAI inaugure le programme Voyager pour offrir à des chercheurs et entreprises partenaires un accès anticipé à ses IA expérimentales, à commencer par GPT-Ada. Ce modèle affiche des gains majeurs en conception de puces RISC-V, en programmation et sur deux recherches en physique théorique. Ces avancées restent toutefois au stade de la prépublication et la communauté scientifique peine parfois à vérifier les démonstrations produites par ces outils.",
+   "sources": [
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html"
+    },
+    {
+     "source": "Hacker News",
+     "link": "https://openai.com/index/voyager/"
+    }
+   ]
+  },
+  {
+   "titre": "Vague de cyberattaques et fuites de données en France",
+   "resume": "Une série d'intrusions a frappé médias, institutions et entreprises en France ces derniers jours. Les Jours et le JDD ont subi des attaques à motivation politique, tandis que le fichier de la CCIJP couvrant 139 000 cartes de presse a été mis en ligne. E.Leclerc et Eurostar signalent aussi des fuites via prestataires, et le préjudice d'Arkéa atteint 220 millions d'euros. L'exacte étendue des données exposées et des commanditaires reste encore en cours d'enquête.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/"
+    },
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m"
+    }
+   ]
+  },
+  {
+   "titre": "Soupçons de sabotage en Serbie et réseaux russes sous le feu des projecteurs",
+   "resume": "L'explosion de l'usine d'explosifs Prva Iskra en Serbie le 12 décembre, faisant 16 morts et plus de 1 600 à 1 700 blessés, divise les chancelleries. Les États-Unis soupçonnent le renseignement militaire russe d'avoir saboté ce fournisseur indirect de l'Ukraine, ce que Moscou dément. Alors qu'Eurojust aide Belgrade, des sources européennes jugent ces conclusions prématurées faute de preuves. Parallèlement, Roman Abramovich aurait aidé le Kremlin à bâtir A7, un réseau de blanchiment contournant les sanctions.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+    },
+    {
+     "source": "Politico Europe",
+     "link": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Perplexité (Perplexity)",
+  "explication": "La perplexité est une métrique statistique utilisée en traitement du langage naturel pour évaluer la qualité prédictive d'un modèle de langage. Elle mesure mathématiquement à quel point le modèle est « surpris » par la suite réelle d'un texte, en calculant l'exponentielle de la perte moyenne sur les probabilités des mots suivants. Plus le score est bas, mieux le système maîtrise le langage lors du pré-entraînement. On en parle aujourd'hui car OpenAI propose d'en faire un plafond de sécurité industrielle, malgré ses limites face au raisonnement.",
+  "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "TechCrunch AI"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Timothée Chalamet alerte sur les dangers de l'IA",
+  "texte": "En pleine promotion de « Dune : Troisième partie », Timothée Chalamet a profité de son passage à Saturday Night Live le 19 décembre pour réclamer des garde-fous sur l'intelligence artificielle. Sans se dire spécialiste, l'acteur exhorte les responsables à encadrer cette technologie avant qu'elle n'échappe au contrôle humain. Ses propos font écho à Denis Villeneuve, qui refuse que l'IA remplace les auteurs et les décors réels.",
+  "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238194.html",
+  "source": "AlloCiné"
+ },
+ "histoire": {
+  "annee": 1968,
+  "titre": "Lancement d'Apollo 8 vers l'orbite lunaire",
+  "texte": "En 1968, la mission Apollo 8 devient le premier véhicule spatial habité à quitter l'orbite terrestre basse et à orbiter autour de la Lune. À bord, Frank Borman, James Lovell et William Anders sont les premiers humains à échapper à l'attraction d'un corps céleste. Ils deviennent aussi les premiers à observer et photographier un lever de Terre depuis la proximité lunaire.",
+  "link": "https://fr.wikipedia.org/wiki/Apollo_8",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Mali",
+  "capitale": "Bamako",
+  "texte": "Situé en Afrique de l'Ouest, le Mali partage ses frontières avec sept pays, dont l'Algérie, le Niger et le Sénégal. L'aire urbaine de sa capitale Bamako comptait 2,529 millions d'habitants en 2019, et le pays est suspendu de l'Union africaine depuis le coup d'État militaire de mai 2021. Les autorités militaires viennent d'interdire 22 associations et ONG locales, souvent critiques, en invoquant des infractions réglementaires. Cette mesure vise la société civile après les partis politiques et plusieurs médias.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mali_%28orthographic_projection%29.svg/langfr-330px-Mali_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Mali",
+  "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
+  "source": "France 24"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Earendil lance le système agentique open source Pi Roam avec une levée de 25 millions de dollars. Pendant que la NASA réorganise son contrôle des missions lunaires privées, la France ajuste avec prudence son projet d'interdiction des réseaux sociaux aux moins de 15 ans.",
+   "items": [
+    {
+     "title": "Earendil releases Pi Roam, an open source agentic operating system",
+     "titre": "Earendil lance Pi Roam, un système d'exploitation agentique open source",
+     "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+     "source": "TechCrunch",
+     "resume": "La start-up viennoise Earendil lance Pi Roam pour créer, partager et exécuter collectivement des agents IA à distance, et lève 25 millions de dollars en amorçage. Basé sur Pi, cet outil réduit les coûts et évite aux entreprises la dépendance envers un modèle unique.",
+     "full": true
+    },
+    {
+     "title": "« Obtenir des résultats jusqu’ici impossibles » : OpenAI dévoile GPT-Ada et entrouvre les portes de ses laboratoires à une poignée de privilégiés",
+     "titre": "« Obtenir des résultats jusqu’ici impossibles » : OpenAI dévoile GPT-Ada et entrouvre les portes de ses laboratoires à une poignée de privilégiés",
+     "link": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html",
+     "source": "Numerama",
+     "resume": "OpenAI lance le programme Voyager pour offrir à certains partenaires scientifiques et industriels un accès anticipé à ses modèles expérimentaux. Déjà sollicité sur deux études en physique théorique, ce dispositif vise à accélérer les découvertes malgré des débats sur leur vérifiabilité.",
+     "full": true
+    },
+    {
+     "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+     "titre": "Des entreprises privées poseront des astronautes sur la Lune, mais qui commande ?",
+     "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+     "source": "Ars Technica",
+     "resume": "L'administrateur de la NASA Jared Isaacman a rappelé que l'agence doit garder le contrôle des opérations lunaires, malgré les contrats d'alunissage confiés à SpaceX et Blue Origin. Houston modernisera donc ses infrastructures pour intégrer ces partenaires dans une architecture unifiée.",
+     "full": true
+    },
+    {
+     "title": "Cyberattaques en série contre des médias et la Commission de la carte de presse",
+     "titre": "Cyberattaques en série contre des médias et la Commission de la carte de presse",
+     "link": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/",
+     "source": "Next",
+     "resume": "Les médias Les Jours et le JDD ont subi des cyberattaques par motivation idéologique, accompagnées d'indisponibilités et de vols de données d'abonnés. La Commission de la carte d'identité des journalistes professionnels a aussi été piratée, son fichier principal étant proposé à la vente.",
+     "full": true
+    },
+    {
+     "title": "Interdiction des réseaux sociaux aux mineurs : l’avis mitigé du Conseil d’État",
+     "titre": "Interdiction des réseaux sociaux aux mineurs : l’avis mitigé du Conseil d’État",
+     "link": "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/",
+     "source": "Next",
+     "resume": "Présenté le 17 décembre, le projet de loi interdisant les réseaux sociaux aux moins de 15 ans s'appuie sur le DSA pour vérifier l'âge et exclut les plateformes éducatives. Le Conseil d'État approuve la nullité des contrats mais juge l'étude d'impact incomplète.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "L'essor de l'IA rencontre des freins concrets : les électeurs américains bloquent plus de 260 milliards de dollars de centres de données, tandis que la perplexité peine à mesurer les capacités de raisonnement. Sur le terrain applicatif, NVIDIA simule des agents robotiques et Instinct accède aux fiches d'Amazon.",
+   "items": [
+    {
+     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+     "titre": "« La réponse est non » : quelle suite après le vote des Américains contre les centres de données ?",
+     "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "source": "Ars Technica AI",
+     "resume": "En 2026, l'opposition des citoyens américains face aux nuisances environnementales et énergétiques a perturbé plus de 260 milliards de dollars de projets de centres de données. Sept États et 428 collectivités imposent désormais des moratoires, contraignant les géants technologiques à revoir leurs ambitions.",
+     "full": true
+    },
+    {
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "titre": "Du prompt à l'action : contrôle agentique de Microduck dans Isaac Sim et Jetson Orin Nano",
+     "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+     "source": "Hugging Face",
+     "resume": "NVIDIA Isaac Sim supporte les API natives de Microduck avec un Jetson Orin Nano exécutant localement les modèles Nemotron 3.5 Bolt et Cosmos 3 Edge. Cette simulation en boucle matérielle permet de tester des agents robotiques via l'interface du robot réel.",
+     "full": true
+    },
+    {
+     "title": "Instinct is the first AI agent given access to Amazon listings",
+     "titre": "Instinct est le premier agent IA à obtenir l'accès aux fiches produits d'Amazon",
+     "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+     "source": "The Verge AI",
+     "resume": "Instinct devient le premier assistant IA personnel tiers autorisé à intégrer les fiches d'Amazon dans ses recommandations d'achat. Pour contourner les blocages liés à la sécurité, l'agent n'automatise pas le paiement et redirige l'utilisateur vers le site ou l'application Amazon.",
+     "full": true
+    },
+    {
+     "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+     "titre": "OpenAI pense que la « perplexité » pourrait limiter la vitesse de l'IA, mais les chercheurs y voient des angles morts",
+     "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "source": "TechCrunch AI",
+     "resume": "OpenAI propose d'utiliser la perplexité pour plafonner collectivement les progrès de l'IA, en publiant ses mesures internes comme Anthropic. L'évaluateur METR montre pourtant que GPT-4o et o1 partagent le même score initial malgré des capacités de raisonnement très distinctes.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "La menace s'automatise avec la campagne ARTEX, où des agents IA ciblent fabricants de puces et agences américaines via des failles d'identité. Côté fuites de données, Quest Diagnostics expose 2,45 millions de dossiers médicaux et Coinbase subit les répercussions d'un piratage chez son sous-traitant AU10TIX.",
+   "items": [
+    {
+     "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+     "titre": "Des attaques ARTEX pilotées par l'IA ciblent des fabricants de puces et des agences fédérales américaines",
+     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+     "source": "BleepingComputer",
+     "resume": "Une campagne liée aux intérêts chinois, suivie sous le nom O-UNC-103, utilise le framework offensif ARTEX et des agents IA contre des fabricants de semi-conducteurs, médias et agences américaines. Exploitant identifiants volés et failles OAuth, ces intrusions automatisées accélèrent la compromission des systèmes.",
+     "full": true
+    },
+    {
+     "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+     "titre": "Quest Diagnostics annonce que les données volées lors d'une cyberattaque touchent plus de 2,4 millions de personnes",
+     "link": "https://therecord.media/quest-cyberattack-data-sec",
+     "source": "The Record",
+     "resume": "Le laboratoire américain Quest Diagnostics révèle que le piratage de son système Quanum Lab Services Manager en octobre a exposé les données médicales et numéros de sécurité sociale de 2,45 millions de personnes. L'incident illustre la vague d'attaques visant les acteurs de santé américains.",
+     "full": true
+    },
+    {
+     "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+     "titre": "Coinbase révèle une fuite de données chez un prestataire exposant des informations de vérification KYC",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+     "source": "BleepingComputer",
+     "resume": "Une vulnérabilité exploitée le 25 novembre chez le prestataire AU10TIX a exposé les documents d'identité et photos KYC de clients de Coinbase, dont 17 382 Texans. Bien que les mots de passe restent intacts, ces données facilitent des campagnes d'hameçonnage ciblées.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "L'armateur MSC envisage de reprendre le chantier naval allemand Meyer Werft tout en lui commandant quatre paquebots pour 10 milliards d'euros. En France, l'AMF alerte sur les risques des produits structurés en assurance-vie, tandis qu'aux États-Unis Medicare Advantage réduit ses remboursements de produits de pharmacie.",
+   "items": [
+    {
+     "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+     "titre": "Abramovich a aidé le Kremlin à bâtir un réseau de contournement des sanctions, selon des sources internes",
+     "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "L'oligarque Roman Abramovich aurait joué un rôle clé dans l'essor d'A7, une entreprise de blanchiment d'argent constituant le principal canal de paiements étrangers de la Russie. Ce dispositif permettrait à Moscou de contourner les sanctions financières internationales.",
+     "full": false
+    },
+    {
+     "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+     "titre": "Medicare Advantage va réduire ses avantages en pharmacie, des pansements aux vitamines : quelle est la suite ?",
+     "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "resume": "Les régimes Medicare Advantage réduisent la prise en charge d'articles courants en pharmacie, comme les fournitures de premiers secours, les équipements de sécurité ou les vitamines. Les produits d'optique figurent également parmi les prestations les plus touchées par ces coupes.",
+     "full": false
+    },
+    {
+     "title": "Sauvé de la faillite par Berlin il y a deux ans, le chantier naval allemand Meyer Werft pourrait être repris par l'armateur italo-suisse MSC",
+     "titre": "Sauvé de la faillite par Berlin il y a deux ans, le chantier naval allemand Meyer Werft pourrait être repris par l'armateur italo-suisse MSC",
+     "link": "https://www.bfmtv.com/economie/economie-social/union-europeenne/sauve-de-la-faillite-par-berlin-il-y-a-deux-ans-le-chantier-naval-allemand-meyer-werft-pourrait-etre-repris-par-l-armateur-italo-suisse-msc_AD-202612210613.html",
+     "source": "BFM Business",
+     "resume": "Nationalisé à 80 % fin 2024 pour éviter la faillite, le chantier naval Meyer Werft a signé un protocole d'accord en vue d'une entrée au capital de MSC. Parallèlement, MSC Cruises commande quatre paquebots pour 10 milliards d'euros, garantissant l'activité de 20 000 emplois.",
+     "full": true
+    },
+    {
+     "title": "Assurance-vie : les produits structurés, une martingale coûteuse",
+     "titre": "Assurance-vie : les produits structurés, une martingale coûteuse",
+     "link": "https://www.lemonde.fr/argent/article/2026/12/21/assurance-vie-les-produits-structures-une-martingale-couteuse_6824076_1657007.html",
+     "source": "Le Monde Économie",
+     "resume": "Les encours des produits structurés en assurance-vie ont atteint 79,7 milliards d'euros fin 2025, séduisant par des promesses de rendement protégé. L'AMF et l'ACPR mettent toutefois en garde contre ces titres complexes exposés au risque de défaut bancaire et aux pertes.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "La tempête Diane frappe l'Espagne avec des vagues record alors que la BCE conseille de garder du liquide face aux cyberrisques. Ailleurs, le Rwanda développe une filière locale sans plastique, tandis que le Danemark peine à convaincre malgré l'élargissement du service militaire aux femmes.",
+   "items": [
+    {
+     "title": "Au Rwanda, où les sacs en plastique sont interdits, une filière industrielle alternative se dessine",
+     "titre": "Au Rwanda, où les sacs en plastique sont interdits, une filière industrielle alternative se dessine",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/21/au-rwanda-ou-les-sacs-en-plastique-sont-interdits-une-filiere-industrielle-alternative-se-dessine_6824133_3212.html",
+     "source": "Le Monde International",
+     "resume": "En interdisant les plastiques à usage unique dès 2008 puis en 2019, le Rwanda a fait émerger une filière locale d'emballages en papier, illustrée par l'entreprise Bonus Industries. Cette politique environnementale stricte soutient l'image touristique et la reconstruction nationale du pays.",
+     "full": true
+    },
+    {
+     "title": "Storm Diane batters Spain with 20-metre waves",
+     "titre": "La tempête Diane frappe l'Espagne avec des vagues de 20 mètres",
+     "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+     "source": "The Guardian World",
+     "resume": "La tempête Diane a balayé l'Espagne et le Portugal avec des rafales à 156 km/h et des vagues dépassant 21 mètres en Galice, déclenchant des alertes rouges. Parallèlement, des inondations ont fait huit morts en Tanzanie et une tempête hivernale menace les États-Unis.",
+     "full": true
+    },
+    {
+     "title": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide en cas de perturbations",
+     "titre": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide en cas de perturbations",
+     "link": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations",
+     "source": "France 24",
+     "resume": "Un responsable de la Banque centrale européenne a conseillé lundi aux consommateurs de l'Union européenne de conserver une réserve d'espèces à domicile. Cette recommandation vise à pallier d'éventuelles pannes des systèmes de paiement face à la hausse des cyberattaques.",
+     "full": false
+    },
+    {
+     "title": "Au Danemark, la réforme du service militaire, désormais obligatoire pour les femmes, n’a pas fait ses preuves",
+     "titre": "Au Danemark, la réforme du service militaire, désormais obligatoire pour les femmes, n’a pas fait ses preuves",
+     "link": "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html",
+     "source": "Le Monde International",
+     "resume": "Entrée en vigueur en 2026, la réforme danoise porte le service militaire à onze mois et l'étend aux femmes si les volontaires manquent. Malgré cet effort de défense, seuls 34 % des Danois se déclarent aujourd'hui prêts à défendre leur pays.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, le budget 2027 adopté par 49.3 attend le verdict constitutionnel, alors que l'accord avec LFI provoque des démissions chez Les Écologistes. À l'étranger, le Canada relance l'achat d'hélicoptères américains et Prague limoge le patron de sa cybersécurité après un piratage.",
+   "items": [
+    {
+     "title": "Le Congrès américain approuve l’achat d’hélicoptères Black Hawk par le Canada",
+     "titre": "Le Congrès américain approuve l’achat d’hélicoptères Black Hawk par le Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2308846/congres-achat-delicopteres-black-hawk-canada",
+     "source": "Radio-Canada",
+     "resume": "Le Congrès américain a approuvé la vente au Canada de 16 hélicoptères UH-60M Black Hawk de Sikorsky pour 1,8 milliard de dollars canadiens. Malgré les tensions commerciales avec Washington et sa volonté de diversifier ses achats, Ottawa relance ce contrat vital pour ses forces spéciales.",
+     "full": true
+    },
+    {
+     "title": "Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole",
+     "titre": "Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Les budgets 2027 de l'État et de la Sécurité sociale ont été adoptés sans vote grâce à l'article 49.3 et à l'abstention du Rassemblement national. Les deux textes sont désormais soumis à l'examen du Conseil constitutionnel avant leur promulgation d'ici au 31 décembre.",
+     "full": true
+    },
+    {
+     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+     "titre": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+     "link": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Opposé à l'alliance présidentielle conclue par Marine Tondelier avec La France insoumise, Amine Kessaci démissionne de son poste de porte-parole des Écologistes. La trésorière Samia Lakehal quitte également ses fonctions, dénonçant une perte d'indépendance et de pluralisme au sein du parti.",
+     "full": true
+    },
+    {
+     "title": "Czech government fires cyber chief following interior ministry hack",
+     "titre": "Le gouvernement tchèque limoge le chef de la cybersécurité après le piratage du ministère de l'Intérieur",
+     "link": "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "Andrej Babiš a limogé Lukáš Kintr de la direction de l'agence tchèque de cybersécurité NÚKIB après le piratage du ministère de l'Intérieur. Son successeur Tomáš Krejčí supervisera un nouveau groupe de coordination donnant la priorité absolue à la protection du secteur de la santé.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
