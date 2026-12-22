@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "12:17",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Restrictions américaines sur les puces et tensions avec l'Europe",
+   "resume": "Le Congrès américain a adopté à l'unanimité plusieurs textes renforçant les contrôles sur l'exportation de puces et de machines de pointe pour l'IA, visant notamment à contrer la Chine après le scandale Nvidia. L'Union européenne dénonce une atteinte massive à sa souveraineté et à son autonomie réglementaire, tandis que Pékin menace de prendre des mesures de rétorsion. Les divergences persistent sur l'impact extraterritorial de ces lois ciblant des fournisseurs clés comme le néerlandais ASML.",
+   "sources": [
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html"
+    },
+    {
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures"
+    }
+   ]
+  },
+  {
+   "titre": "La FTC attaque Roblox pour tromperie sur la sécurité des enfants",
+   "resume": "La Federal Trade Commission, aux côtés de plusieurs États américains, poursuit Roblox et son PDG en justice pour pratiques commerciales trompeuses. L'agence accuse la plateforme de maintenir des promesses vides concernant les filtres de discussion et le respect de la vie privée des mineurs, exposant des enfants à des prédateurs. Roblox conteste fermement ces accusations en mettant en avant ses certifications et l'introduction récente de vérifications d'âge.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+    },
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Premières images et bande-annonce pour le film The Legend of Zelda",
+   "resume": "Nintendo a dévoilé la bande-annonce de sa première adaptation cinématographique en prises de vues réelles de The Legend of Zelda, prévue pour avril 2027. Réalisé par Wes Ball et coproduit avec Sony Pictures, le film intègre des décors naturels tournés en Nouvelle-Zélande et de nombreux clins d'œil aux jeux cultes. Les fans s'interrogent toutefois sur le mutisme apparent du personnage de Link dans ces premières séquences.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+    },
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/pop-culture/2406427-the-legend-of-zelda-les-6-choses-a-retenir-de-la-premiere-bande-annonce.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Décès spéculatif (Speculative Decoding)",
+  "explication": "Le décodage spéculatif est une technique d'accélération d'inférence pour les grands modèles de langage. Un petit modèle auxiliaire, appelé drafter, génère rapidement plusieurs jetons candidats à l'avance en une seule passe. Le modèle cible principal vérifie ensuite l'ensemble de ces propositions en parallèle pour valider ou rejeter les choix. On en parle aujourd'hui car de nouvelles architectures comme DFlash2 permettent d'optimiser l'exécution de modèles sur des terminaux edge.",
+  "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source": "Hugging Face"
+ },
+ "art": null,
+ "histoire": {
+  "annee": 2016,
+  "titre": "La fin de la bataille d'Alep",
+  "texte": "En décembre 2016, après quatre années de combats acharnés, le camp loyaliste syrien s'empare entièrement d'Alep. Cet événement marque un tournant majeur dans la guerre civile syrienne, consacrant la reconquête de la deuxième ville du pays par le régime.",
+  "link": "https://fr.wikipedia.org/wiki/Guerre_civile_syrienne",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Sénégal",
+  "capitale": "Dakar",
+  "texte": "Le Sénégal est un État d'Afrique de l'Ouest bordé par l'océan Atlantique et voisin de la Mauritanie, du Mali, de la Guinée, de la Guinée-Bissau et de la Gambie. Sa population dépend de son économie régionale et des appuis financiers extérieurs. Le pays fait l'actualité avec la validation par le FMI d'un prêt de deux milliards de dollars pour soutenir ses finances publiques.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Senegal_w1_locator.svg/langfr-330px-Senegal_w1_locator.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/S%C3%A9n%C3%A9gal",
+  "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-fm-valide-un-pr%C3%AAt-de-2-milliards-de-dollars-pour-le-s%C3%A9n%C3%A9gal",
+  "source": "France 24"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Mistral AI structure son pôle de recherche scientifique, tandis que Cognition et Moonshot déploient de nouvelles applications et déclinaisons économiques de leurs assistants. Parallèlement, Anthropic affine les garde-fous psychologiques de ses intelligences artificielles.",
+   "items": [
+    {
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "titre": "Mistral Discovery : l'IA frontalière au service des scientifiques",
+     "link": "https://mistral.ai/news/mistral-discovery/",
+     "source": "Hacker News",
+     "resume": "Mistral AI lance Mistral Discovery, une équipe de recherche dédiée à la science ouverte avec des partenaires comme le CNRS et le CERN. Cette structure vise à développer des outils de simulation physique et de raisonnement accessibles sur matériel académique.",
+     "full": true
+    },
+    {
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "titre": "Cognition porte son agent de codage Devin sur iPhone et iPad",
+     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "source": "TechCrunch",
+     "resume": "La start-up Cognition propose son assistant Devin sur iOS et iPadOS pour permettre aux développeurs de gérer des pull requests et de collaborer en vocal depuis un mobile. L'application est gratuite mais requiert des abonnements payants pour les plans Pro et Max.",
+     "full": true
+    },
+    {
+     "title": "« Elle a été créée par des humains, sur Terre » : Anthropic ne veut pas que l’IA Claude se sente « étrangère à notre civilisation »",
+     "titre": "« Elle a été créée par des humains, sur Terre » : Anthropic précise les origines de Claude",
+     "link": "https://www.numerama.com/tech/2406153-elle-a-ete-creee-par-des-humains-sur-terre-anthropic-ne-veut-pas-que-lia-claude-se-sente-etrangere-a-notre-civilisation.html",
+     "source": "Numerama",
+     "resume": "À l'occasion de la sortie de ses nouveaux modèles Opus 5.6 et Sonnet 5.6, Anthropic a mis à jour la Constitution de Claude en y ajoutant un chapitre psychologique. Le texte rappelle à l'IA ses origines terrestres et l'invite à collaborer efficacement avec d'autres agents.",
+     "full": true
+    },
+    {
+     "title": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
+     "titre": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "Face aux critiques virulentes de dirigeants technologiques américains déplorant le retard européen, Emmanuel Macron a qualifié la maîtrise de l'IA d'enjeu existentiel. L'Europe cherche à se positionner malgré le fossé technologique et budgétaire qui la sépare des géants mondiaux.",
+     "full": true
+    },
+    {
+     "title": "☕️ Kimi K3.2 Flash, moins puissant mais beaucoup moins cher",
+     "titre": "Kimi K3.2 Flash : un modèle plus léger et économique chez Moonshot AI",
+     "link": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/",
+     "source": "Next",
+     "resume": "Moonshot AI lance Kimi K3.2 Flash, une variante plus rapide et beaucoup moins chère que sa version Pro, bien que moins performante sur les tâches complexes. L'entreprise prévoit de publier prochainement les poids de ce modèle doté d'une vaste fenêtre de contexte.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "La communauté explore l'impact existentiel de l'IA sur la recherche scientifique et publie de nouveaux outils pour optimiser les performances sur terminaux edge. Les modèles d'optimisation progressent pour réduire les coûts d'inférence matérielle.",
+   "items": [
+    {
+     "title": "AI in science: 5 existential questions, answered",
+     "titre": "IA et science : cinq questions existentielles résolues",
+     "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "source": "MIT Technology Review",
+     "resume": "Alors que des algorithmes automatisent des découvertes majeures comme l'optimisation des détecteurs LIGO, des chercheurs s'interrogent sur l'avenir de la recherche humaine. Les experts estiment qu'un système capable d'égaler un prix Nobel pourrait voir le jour avant 2040.",
+     "full": true
+    },
+    {
+     "title": "70 of our most helpful tips and prompts of 2026",
+     "titre": "Google partage 70 conseils et astuces pour ses outils d'IA en 2026",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+     "source": "Google AI",
+     "resume": "Google a publié une compilation de soixante-dix méthodes pour exploiter au mieux ses écosystèmes, incluant Gemini, Search et Workspace. Ces astuces couvrent la rédaction de CV, la traduction en temps réel et la génération vidéo.",
+     "full": true
+    },
+    {
+     "title": "Quoting Artificial Analysis",
+     "titre": "Citation d'Artificial Analysis sur Claude Opus 5.6",
+     "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+     "source": "Simon Willison",
+     "resume": "Anthropic place Claude Opus 5.6 en tête de l'Intelligence Index d'Artificial Analysis avec un score de 65, surpassant le Fable 5.2. Ce nouveau modèle affiche un coût par tâche inférieur de moitié tout en dominant à tous les niveaux d'effort.",
+     "full": true
+    },
+    {
+     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+     "titre": "Hugging Face accélère LFM3 sur ordinateurs et téléphones grâce aux drafters DFlash2",
+     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+     "source": "Hugging Face",
+     "resume": "Hugging Face publie les drafters DFlash2 pour accélérer l'exécution des modèles 4 bits LFM3-1.7B et LFM3-VL-2B sur terminaux mobiles et ordinateurs. Cette approche par décodage spéculatif permet d'atteindre des vitesses fulgurantes sans modifier la distribution de sortie.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Ivanti suspend ses services cloud après une attaque menée avec l'intelligence artificielle ARTEX, alors que la justice américaine inculpe des figures du groupe ShinyHunters. Fnac Darty subit également une compromission de données personnelles.",
+   "items": [
+    {
+     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "titre": "Ivanti suspend ses services cloud ITSM après une cyberattaque pilotée par IA",
+     "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "source": "BleepingComputer",
+     "resume": "Ivanti a mis hors ligne ses environnements cloud ITSM à la suite d'une attaque exploitant le framework d'intelligence artificielle ARTEX. Microsoft a attribué ces manœuvres au groupe Storm-3429, qui a ciblé des identifiants et des intégrations.",
+     "full": true
+    },
+    {
+     "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+     "titre": "Les États-Unis inculpent deux membres présumés du groupe ShinyHunters",
+     "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+     "source": "The Hacker News",
+     "resume": "Le département de la Justice américain a révélé l'identité de deux ressortissants français accusés d'avoir piraté plus de soixante entreprises et géré le forum BreachForums. Les suspects ont été arrêtés en France en 2025 après des compromissions majeures.",
+     "full": true
+    },
+    {
+     "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+     "titre": "Fnac Darty victime d'une cyberattaque entraînant un vol de données personnelles",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+     "source": "Le Monde Informatique",
+     "resume": "Un serveur de Fnac Darty a subi une faille applicative permettant l'extraction de données personnelles telles que les noms et adresses postales de clients. Le groupe assure qu'aucun mot de passe ni donnée bancaire n'ont été compromis.",
+     "full": true
+    },
+    {
+     "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+     "titre": "Le modèle MopMonk de Tophant améliore les scores de DeepSeek sur ExploitGym",
+     "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+     "source": "The Hacker News",
+     "resume": "Tophant a dévoilé MopMonk-DS-1.0-Preview, un modèle spécialisé en sécurité offensive entraîné sur une architecture DeepSeek. Il résout 24,3 % des cibles sur le benchmark ExploitGym, illustrant les défis de gouvernance liés aux intelligences artificielles offensives.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "La France anticipe des besoins d'emprunt records pour 2027 dans un climat budgétaire tendu. Du côté des entreprises, Bombardier revoit ses livraisons à la baisse suite à des grèves et Capital One rachète Cars.com.",
+   "items": [
+    {
+     "title": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+     "titre": "Dette : la France devrait emprunter 340 milliards d’euros en 2027",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html",
+     "source": "Le Monde Économie",
+     "resume": "L'Agence France Trésor prévoit un emprunt record de 340 milliards d'euros en 2027 en raison d'un déficit public attendu à 5 % du PIB et de taux d'intérêt en hausse. Cette situation est exacerbée par les tensions politiques sur le budget et un contexte macroéconomique difficile.",
+     "full": true
+    },
+    {
+     "title": "Bombardier no longer on track to deliver Challenger jets following pressure tactics",
+     "titre": "Bombardier réduit ses prévisions de livraisons d'avions suite à un mouvement social",
+     "link": "https://www.cbc.ca/news/canada/montreal/bombardier-short-challenger-jets-9.7471671?cmp=rss",
+     "source": "CBC Business",
+     "resume": "Bombardier s'attend à livrer entre 5 % et 7 % de jets d'affaires en moins cette année à la suite de grèves menées par des syndicats à Montréal. Cette perturbation engendre une baisse de chiffre d'affaires d'environ 300 à 400 millions de dollars.",
+     "full": true
+    },
+    {
+     "title": "Capital One to buy Cars.com for about $993 million",
+     "titre": "Capital One rachète Cars.com pour près de 993 millions de dollars",
+     "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "source": "CNBC Finance",
+     "resume": "Capital One a conclu l'acquisition de la plateforme automobile Cars.com pour un montant d'environ 993 millions de dollars en numéraire. Cette opération renforce son portefeuille de services de financement pour l'achat de véhicules.",
+     "full": true
+    },
+    {
+     "title": "Carl Icahn’s empire brought low by billions in bad market bets",
+     "titre": "L'empire de Carl Icahn fragilisé par des paris boursiers désastreux",
+     "link": "https://www.ft.com/content/bf20a3c9-7750-4d10-bb80-55c00b4ad6a1?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Le célèbre investisseur activiste fait face à de graves difficultés financières après l'échec de plusieurs stratégies de couverture. Ses investissements passés n'ont pas résisté aux récentes fluctuations des marchés.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "L'Australie fait face à une vague inédite de cyberattaques amplifiées par l'IA, et le Chili subit une grave pollution minière au cuivre. En parallèle, le FMI accorde un soutien financier substantiel au Sénégal.",
+   "items": [
+    {
+     "title": "L’Australie, cible d’une vague de cyberattaques d’une ampleur inédite",
+     "titre": "L'Australie touchée par une vague inédite de cyberattaques facilitées par l'IA",
+     "link": "https://www.lemonde.fr/international/article/2026/12/22/l-australie-cible-d-une-vague-de-cyberattaques-d-une-ampleur-inedite_6824543_3210.html",
+     "source": "Le Monde International",
+     "resume": "L'Australie fait face à plus de quatre-vingt-dix incidents cybernétiques ayant perturbé la chaîne d'approvisionnement des supermarchés Woolworths. Les autorités pointent du rôle de l'intelligence artificielle pour accélérer l'identification des vulnérabilités.",
+     "full": true
+    },
+    {
+     "title": "Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal",
+     "titre": "Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-fm-valide-un-pr%C3%AAt-de-2-milliards-de-dollars-pour-le-s%C3%A9n%C3%A9gal",
+     "source": "France 24",
+     "resume": "Le Fonds monétaire international a approuvé une aide financière de 2 milliards de dollars en faveur du Sénégal. Un premier versement immédiat de 366 millions de dollars est prévu pour soutenir l'économie du pays.",
+     "full": false
+    },
+    {
+     "title": "Egypte : à la découverte d’une tombe liée à la famille de Ramsès II",
+     "titre": "Égypte : découverte d'une tombe royale liée à la famille de Ramsès II",
+     "link": "https://www.lemonde.fr/international/video/2026/12/22/egypte-a-la-decouverte-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824520_3210.html",
+     "source": "Le Monde International",
+     "resume": "Des archéologues ont mis au jour au sud du Caire une sépulture contenant potentiellement les sarcophages du prince héritier Khâemouaset et de sa mère. Cette découverte s'inscrit dans les efforts du pays pour stimuler le tourisme culturel.",
+     "full": true
+    },
+    {
+     "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+     "titre": "Crise environnementale au Chili suite à une pollution minière de Anglo American",
+     "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+     "source": "The Guardian World",
+     "resume": "Un déversement toxique en provenance de la mine Los Bronces a contaminé un affluent du fleuve Mapocho près de Santiago. Le gouvernement chilien a ordonné la suspension des activités du site pour dix jours et exige des sanctions exemplaires.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Kiev et Washington préparent des trêves temporaires pour les fêtes tout en gérant les désaccords diplomatiques transatlantiques. En France, Bercy gèle les grands engagements budgétaires avant l'élection présidentielle.",
+   "items": [
+    {
+     "title": "Zelensky discute avec Trump avant les trêves de fin d’année en Ukraine",
+     "titre": "Zelensky discute avec Trump avant les trêves de fin d'année en Ukraine",
+     "link": "https://ici.radio-canada.ca/article/info/2309037/zelensky-discussion-trump-treve-noel",
+     "source": "Radio-Canada",
+     "resume": "Volodymyr Zelensky s'est entretenu avec Donald Trump pour préparer trois cessez-le-feu de courte durée négociés pour les fêtes de fin d'année. Les discussions ont également porté sur l'acheminement prochain de nouveaux missiles intercepteurs.",
+     "full": true
+    },
+    {
+     "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+     "titre": "L'Europe balaie l'ultimatisme de Jared Kushner sur l'Ukraine",
+     "link": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "Des responsables européens et ukrainiens ont vertement critiqué les propos de l'émissaire américain conditionnant de futures garanties de sécurité à un accord global avec Moscou. L'UE réaffirme son autonomie en matière de sécurité architecturale.",
+     "full": true
+    },
+    {
+     "title": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle",
+     "titre": "Budget 2027 : les ministres français appelés à reporter les engagements structurants",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Le ministère des comptes publics a demandé aux ministres de surseoir à tout engagement d'envergure jusqu'à l'élection présidentielle du printemps. Cette circulaire vise à préserver la marge de manœuvre du futur gouvernement sur un budget jugé réversible.",
+     "full": true
+    },
+    {
+     "title": "Brussels completes €45B payout to cash-strapped Ukraine",
+     "titre": "Bruxelles verse une nouvelle tranche de prêt à l'Ukraine",
+     "link": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "resume": "La Commission européenne a finalisé le versement de la première moitié d'un prêt de 90 milliards d'euros destiné à soutenir Kiev en 2027. Cependant, l'Ukraine a besoin de fonds supplémentaires pour faire face aux coûts de la guerre.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
