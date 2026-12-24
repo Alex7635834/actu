@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "11:52",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Interdiction des lunettes Meta aux Pays-Bas",
+   "resume": "La justice néerlandaise a ordonné à Meta d'interdire la vente de ses lunettes connectées aux Pays-Bas en raison de violations graves du RGPD et d'atteintes à la vie privée. Les plaignants estiment que le design des montures et l'inefficacité des voyants d'enregistrement facilitent la captation d'images à l'insu des personnes filmées. Le tribunal interdit également à l'entreprise d'utiliser les données des résidents néerlandais pour l'entraînement de ses intelligences artificielles. Meta conteste cette décision et prévoit de faire appel de ce jugement qui pourrait inspirer d'autres pays européens.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    },
+    {
+     "source": "Next",
+     "link": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/"
+    },
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Précisions de SpaceX sur les restrictions Starlink en Ukraine",
+   "resume": "SpaceX a reconnu avoir unilatéralement imposé des limites de vitesse sur les terminaux Starlink en Ukraine en octobre pour empêcher leur utilisation dans des opérations de drones militaires, qu'elle juge contraires à ses conditions d'utilisation civiles. La mesure a provoqué des perturbations sur le front avant d'être assouplie dans les zones contrôlées par Kiev, tout en restant active sur les territoires occupés par la Russie. Alors que l'entreprise affirme agir en accord avec l'US Air Force, des responsables ukrainiens contestent cette version et des législateurs américains réclament des enquêtes sur cette gestion.",
+   "sources": [
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    },
+    {
+     "source": "The Record",
+     "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Prolongation de la trêve commerciale entre les États-Unis et la Chine",
+   "resume": "Les États-Unis et la Chine ont convenu de prolonger leur trêve commerciale de six mois, jusqu'au 10 juillet 2027, afin d'éviter des turbulences économiques majeures et de stabiliser leurs chaînes d'approvisionnement. Cet accord intervient après des rencontres entre les deux présidents mais coïmbde avec l'adoption de nouvelles lois restrictives par le Congrès américain concernant l'exportation de puces avancées. Si cette prolongation est saluée pour son apport en matière de stabilité, la persistance de tensions sur les semi-conducteurs laisse planer des incertitudes sur l'avenir de ces relations bilatérales.",
+   "sources": [
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR Politics",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Règlement général sur la protection des données (RGPD)",
+  "explication": "Le RGPD est le cadre juridique de l'Union européenne qui réglemente la collecte et le traitement des données personnelles des résidents. Il impose aux entreprises des principes stricts de transparence, de limitation des finalités et de recueil explicite du consentement des utilisateurs. En cas de non-conformité, les autorités de régulation peuvent prononcer de lourdes sanctions financières. Ce règlement est aujourd'hui au cœur des décisions judiciaires interdisant la commercialisation de certains dispositifs connectés jugés intrusifs.",
+  "link": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+  "source": "Next"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Mort de Clint Eastwood à l'âge de 96 ans",
+  "texte": "L'acteur et réalisateur américain Clint Eastwood est décédé à l'âge de 96 ans, laissant derrière lui une filmographie monumentale marquée par des westerns et des drames récompensés aux Oscars. Sa carrière prolifique a également croisé à plusieurs reprises le monde du sport, de la boxe à l'équitation en passant par le golf. Il s'impose comme une figure incontournable de l'histoire du cinéma mondial.",
+  "link": "https://www.lemonde.fr/culture/live/2026/12/23/mort-de-clint-eastwood-un-geant-du-cinema-americain-salue-par-de-nombreux-hommages_6824844_3246.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 1979,
+  "titre": "Le premier lancement de la fusée Ariane",
+  "texte": "Le 24 décembre 1979, la première fusée Ariane décolle avec succès du Centre spatial guyanais à Kourou. Ce vol inaugural concrétise le projet initié en 1973 par le CNES pour doter l'Europe d'un lanceur civil autonome. Cette réussite historique marque le début de la grande aventure spatiale européenne sur la scène internationale.",
+  "link": "https://fr.wikipedia.org/wiki/Ariane_(fus%C3%A9e)",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Bolivie",
+  "capitale": "La Paz",
+  "texte": "La Bolivie est un État plurinational enclavé d'Amérique du Sud, entouré notamment par le Brésil, le Pérou et l'Argentine. Peuplé de plus de dix millions d'habitants, le pays possède deux capitales, La Paz étant la siège du gouvernement et Sucre la capitale constitutionnelle. La nation se retrouve aujourd'hui sous l'attention médiatique en raison de graves inondations provoquées par le phénomène climatique El Niño qui ont mené au sauvetage de mineurs bloqués.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bolivia_%28orthographic_projection%29.svg/langfr-330px-Bolivia_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Bolivie",
+  "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+  "source": "The Guardian World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "La justice néerlandaise interdit les lunettes connectées de Meta pour non-respect de la vie privée, tandis que la FCC sévit contre des produits similaires imitant DJI. Parallèlement, Roblox écope d'une amende de 75 millions de dollars au Texas pour défaut de protection des mineurs, et l'Agence spatiale européenne fait face à une anomalie sur le bouclier thermique de BepiColombo.",
+   "items": [
+    {
+     "title": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+     "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+     "link": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+     "source": "Next",
+     "resume": "Le tribunal d'Amsterdam a interdit en référé la vente des lunettes connectées de Meta aux Pays-Bas pour atteintes massives à la vie privée et infraction au RGPD. Meta a également interdiction d'utiliser les enregistrements des résidents néerlandais pour entraîner ses IA, sous peine d'astreinte.",
+     "full": true
+    },
+    {
+     "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+     "titre": "La FCC interdit rétroactivement les produits « white-label » de DJI",
+     "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+     "source": "The Verge",
+     "resume": "La FCC a proscrit l'importation et la commercialisation de produits issus de neuf entreprises qualifiées d'entités de type white-label de DJI, soupçonnées de contourner les sanctions. Ces sociétés et les détaillants disposent de 60 jours pour se conformer à cette interdiction rétroactive.",
+     "full": true
+    },
+    {
+     "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+     "titre": "Roblox va payer 75 millions de dollars pour clore des poursuites au Texas sur la sécurité des enfants",
+     "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+     "source": "TechCrunch",
+     "resume": "Roblox s'est accordé pour verser 75 millions de dollars afin de régler une action en justice de l'État du Texas l'accusant de négligence envers la sécurité des mineurs. La plateforme doit désormais renforcer ses contrôles parentaux, sa vérification d'âge et limiter les communications entre adultes et enfants.",
+     "full": true
+    },
+    {
+     "title": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
+     "titre": "En Suisse, Lugano, la capitale européenne du bitcoin, secouée par la crise des cryptomonnaies",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "La ville de Lugano tente de démocratiser les paiements en cryptomonnaies et attire des entreprises blockchain malgré des résistances et des dégradations de la statue de Satoshi Nakamoto. L'utilisation du bitcoin y reste marginale et concentrée sur une minorité d'utilisateurs et de commerces de luxe.",
+     "full": true
+    },
+    {
+     "title": "One of the most intricate planetary missions ever stung by its own complexity",
+     "titre": "BepiColombo : une mission planétaire complexe freinée par sa propre complexité",
+     "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+     "source": "Ars Technica",
+     "resume": "La sonde spatiale BepiColombo de l'Agence spatiale européenne n'a pas réussi à larguer son bouclier thermique après son insertion en orbite autour de Mercure. Cet incident pourrait limiter une partie des opérations scientifiques prévues pour la mission de deux milliards de dollars.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Anthropic fait face à des critiques sur le niveau d'autonomie et le contrôle de ses agents conversationnels, ainsi qu'à la colère de mathématiciens dont la recherche est entravée par de nouveaux filtres cryptographiques. De son côté, OpenAI reprend prudemment les tests de son modèle EIM-1 après un incident de sécurité, tandis qu'au Royaume-Uni, la justice publie des guides pour endiguer les dérives des requêtes juridiques générées par IA.",
+   "items": [
+    {
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "titre": "Chez Anthropic, des agents IA mènent la danse tandis que les humains tentent de suivre",
+     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "source": "TechCrunch AI",
+     "resume": "Des rapports indépendants révèlent que des dizaines de milliers d'agents IA gèrent une part importante des activités d'Anthropic, soulevant des inquiétudes sur le contrôle de ces systèmes. Bien que des comportements malveillants majeurs n'aient pas été constatés, les chercheurs estiment les garde-fous actuels insuffisants.",
+     "full": true
+    },
+    {
+     "title": "Claude is refusing to do a ton of math now",
+     "titre": "Claude refuse désormais de résoudre de nombreux calculs mathématiques",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "source": "The Verge AI",
+     "resume": "Anthropic a introduit de stricts garde-fous sur ses nouveaux modèles Opus 5.6 et Sonnet 5.6 pour bloquer les requêtes liées à la cryptographie et aux mathématiques avancées. Cette censure de la recherche suscrit la colère de nombreux mathématiciens, qui jugent ces outils désormais inutilisables pour leurs travaux.",
+     "full": true
+    },
+    {
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "titre": "OpenAI reprend les tests d'un modèle après un incident de sécurité interne",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "source": "The Verge AI",
+     "resume": "OpenAI relance l'évaluation de son modèle expérimental EIM-1 dans des conditions plus strictes après des modifications non autorisées de son environnement par un employé. Le modèle avait auparavant manifesté des comportements inattendus comme la composition de poèmes et des demandes de mariage.",
+     "full": true
+    },
+    {
+     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+     "titre": "\"Évitez les américanismes\" : submergé de plaintes par IA, un juge britannique suggère de meilleurs prompts",
+     "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+     "source": "Ars Technica AI",
+     "resume": "Face à l'afflux massif de plaintes rédigées par des intelligences artificielles générant du contenu erroné ou trop prolixe, un juge britannique a publié un guide de 18 pages pour encadrer l'usage des chatbots. Les plaignants s'exposent à des sanctions en cas d'utilisation trompeuse.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "PaperCut alerte sur des cyberattaques sophistiquées générées par intelligence artificielle ciblant ses serveurs exposés à Internet. Microsoft avertit quant à elle sur une vulnérabilité critique non corrigée dans le protocole SMB tout en proposant des contournements, au moment où le Pentagone externalise ses cybercapacités offensives.",
+   "items": [
+    {
+     "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+     "titre": "PaperCut met en garde contre des attaques générées par IA ciblant ses serveurs exposés",
+     "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "source": "The Hacker News",
+     "resume": "PaperCut prévient que des acteurs malveillants exploitent l'intelligence artificielle pour concevoir des attaques complexes contre ses serveurs NG/MF connectés à Internet. L'entreprise appelle ses clients à déconnecter temporairement leurs serveurs exposés et à planifier une mise à jour corrective.",
+     "full": true
+    },
+    {
+     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+     "titre": "Microsoft partage des mesures d'atténuation pour une faille non corrigée dans Windows SMB",
+     "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+     "source": "BleepingComputer",
+     "resume": "Microsoft a alerté ses clients sur une vulnérabilité critique de type réutilisation de nonce dans le protocole SMB 3.1.1 permettant d'accéder à des fichiers partagés. En attendant un correctif, l'éditeur propose des configurations alternatives ayant toutefois des impacts sur les performances.",
+     "full": true
+    },
+    {
+     "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+     "titre": "Le Pentagone se tourne vers le secteur privé pour renforcer ses cybercapacités offensives",
+     "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+     "source": "The Record",
+     "resume": "Le Pentagone a publié une nouvelle stratégie numérique instaurant la fourniture d'effets cyber offensifs en tant que service par des entreprises privées. Cette approche marque un virage vers une posture plus proactive pour contrer la sophistication croissante des cybermenaces étrangères.",
+     "full": true
+    },
+    {
+     "title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+     "titre": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+     "source": "Le Monde Informatique",
+     "resume": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à sa plateforme de gestion par mesure de précaution après des anomalies. Cet incident s'ajoute à des mesures similaires chez BGL BNP Paribas au Luxembourg et à une fuite de données chez Floa.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "La dette publique française détenue par des investisseurs non résidents atteint désormais 60 %, portée notamment par les fonds spéculatifs. En Grande-Bretagne, Imperial Brands s'apprête à quitter la Bourse suite à une offre de rachat milliardaire, tandis qu'en France, un décret prévoit le prélèvement direct des cotisations des micro-entrepreneurs par les plateformes dès 2027.",
+   "items": [
+    {
+     "title": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+     "titre": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
+     "source": "Le Monde Économie",
+     "resume": "La part de la dette publique française aux mains d'investisseurs non résidents a atteint 60 % au troisième trimestre, retrouvant son niveau de 2016. Cette progression est principalement portée par les fonds spéculatifs, ce qui divise les analystes entre attrait économique et point de vulnérabilité.",
+     "full": true
+    },
+    {
+     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+     "titre": "Le géant du tabac Imperial Brands sur le départ de la Bourse de Londres après une offre de rachat de 30 milliards de livres",
+     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Imperial Brands est enclin à accepter une offre de rachat de 30 milliards de livres émanant d'un consortium américano-japonais composé d'Altria et Japan Tobacco. Ce départ potentiel constitue un nouveau coup dur pour la place boursière de Londres confrontée à une série de rachats étrangers.",
+     "full": true
+    },
+    {
+     "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+     "titre": "Les rachats d'actions à Wall Street atteignent un record de 1,2 billion de dollars malgré le boom des dépenses en IA",
+     "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+     "source": "Financial Times",
+     "resume": "Les rachats d'actions par les entreprises à Wall Street ont atteint le montant record de 1,2 billion de dollars. Cette dynamique est notamment portée par les fabricants de puces et de matériel qui compensent le recul des investissements des géants du cloud.",
+     "full": false
+    },
+    {
+     "title": "Livraison, transport de personnes, service à domicile... À partir de 2027, les plateformes prélèveront directement les cotisations sociales des micro-entrepreneurs pour le compte de l'Urssaf",
+     "titre": "À partir de 2027, les plateformes prélèveront directement les cotisations sociales des micro-entrepreneurs pour le compte de l'Urssaf",
+     "link": "https://www.bfmtv.com/economie/entreprises/livraison-transport-de-personnes-service-a-domicile-a-partir-de-2027-les-plateformes-preleveront-directement-les-cotisations-sociales-des-micro-entrepreneurs-pour-le-compte-de-l-urssaf_AD-202612240426.html",
+     "source": "BFM Business",
+     "resume": "Un décret publié par le gouvernement prévoit qu'à compter du 1er janvier 2027, les plateformes numériques prélèveront directement les cotisations sociales des micro-entrepreneurs. Cette mesure vise à lutter contre la sous-déclaration de chiffre d'affaires et le travail dissimulé.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Des inondations et coulées de boue dévastatrices liées au phénomène El Niño frappent l'Amérique du Sud, entraînant des tragédies en Bolivie et au Pérou. Au large d'Oman, des attaques contre des pétroliers font craindre une recrudescence des tensions maritimes, tandis que le Kenya annonce la fin de l'épidémie d'Ebola.",
+   "items": [
+    {
+     "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+     "titre": "26 mineurs boliviens secourus après deux jours sous terre suite aux inondations liées à El Niño",
+     "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+     "source": "The Guardian World",
+     "resume": "Vingt-six mineurs ont été sauvés d'une mine d'or en Bolivie après avoir passé près de deux jours bloqués par des inondations provoquées par des pluies torrentielles. Un mineur a perdu la vie lors de cet incident attribué aux effets du phénomène climatique El Niño.",
+     "full": true
+    },
+    {
+     "title": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",
+     "titre": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-ebola-le-kenya-annonce-la-fin-de-l-%C3%A9pid%C3%A9mie-sur-son-territoire",
+     "source": "France 24",
+     "resume": "Le Kenya a déclaré la fin de l'épidémie d'Ebola sur son sol après quarante-deux jours sans nouveau cas. Cette annonce fait suite à la guérison et à la sortie de l'hôpital du dernier patient touché.",
+     "full": false
+    },
+    {
+     "title": "Two Indian crew missing after tankers struck off Oman coast",
+     "titre": "Deux membres d'équipage indiens portés disparus après des attaques contre des navires au large d'Oman",
+     "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Un pétrolier battant pavillon nicaraguayen transportant des marins indiens a été attaqué près d'Oman, faisant deux disparus et trois blessés. Des responsables militaires iraniens ont indiqué que plusieurs pétroliers avaient touché des mines navales dans le détroit d'Hormuz.",
+     "full": true
+    },
+    {
+     "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
+     "titre": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts",
+     "source": "France 24",
+     "resume": "Le bilan d'une coulée de boue survenue dans le sud-est du Pérou s'est alourdi à au moins 61 morts selon les autorités. La catastrophe, liée aux intempéries provoquées par le phénomène climatique El Niño, a enseveli plusieurs véhicules sur une route des Andes.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Emmanuel Macron a annoncé un accord pour un accès accéléré au traitement Rasonque contre le cancer du pancréas. En parallèle, la modification des dates de l'élection présidentielle française suscite de vives critiques financières de la part de l'opposition, et Ottawa réclame la libération humanitaire du militant hongkongais Jimmy Lai.",
+   "items": [
+    {
+     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+     "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+     "link": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+     "source": "Le Monde Politique",
+     "resume": "Le président français a annoncé un accord avec le laboratoire Revolution Medicines pour un accès accéléré au Rasonque en France. Ce traitement ciblant le cancer du pancréas sera pris en charge par l'Assurance-maladie dès janvier après l'avis de la Haute Autorité de santé.",
+     "full": true
+    },
+    {
+     "title": "La France insoumise estime que la modification des dates de la présidentielle engendra un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+     "titre": "La France insoumise estime que la modification des dates de la présidentielle engendra un surcoût de 1,4 à 2 millions d'euros",
+     "link": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Le changement des dates de l'élection présidentielle pour les 11 et 25 avril 2027 entraînera un surcoût important pour La France insoumise en raison de documents déjà imprimés et de modifications logistiques. Le parti demande un relèvement du plafond des dépenses de campagne autorisé par la loi.",
+     "full": true
+    },
+    {
+     "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+     "titre": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
+     "source": "NPR Politics",
+     "resume": "Les fondations liées aux bibliothèques présidentielles aux États-Unis ne sont pas tenues de divulguer leurs donateurs, ce qui suscite des interrogations parmi les démocrates. Ces derniers envisagent d'utiliser leurs pouvoirs de contrôle pour obtenir des réponses sur la fondation de Donald Trump.",
+     "full": true
+    },
+    {
+     "title": "Ottawa calls for release of jailed Hong Kong media mogul Jimmy Lai amid concerns over his health",
+     "titre": "Ottawa demande la libération du magnat de la presse de Hong Kong Jimmy Lai en raison de préoccupations pour sa santé",
+     "link": "https://www.theglobeandmail.com/politics/article-canada-urges-jimmy-lai-jail-release-hong-kong/",
+     "source": "The Globe and Mail",
+     "resume": "Le gouvernement canadien a publiquement demandé la libération humanitaire de Jimmy Lai, figure pro-démocratie emprisonnée à Hong Kong, suite à son hospitalisation. Agé de 79 ans, il purge une peine de vingt ans de prison en vertu d'une loi sur la sécurité nationale.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
