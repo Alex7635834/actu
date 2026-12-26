@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "10:56",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Loi américaine sur les puces et tensions mondiales",
+   "resume": "Le président américain Donald Trump a confirmé son intention de signer une législation restrictive limitant l'accès de la Chine aux puces informatiques avancées. Cette décision a immédiatement provoqué de vives réactions de Pékin, qui brandit la menace de représailles massives et de perturbations dans les chaînes d'approvisionnement mondiales. Bien que le texte vise à protéger le leadership technologique américain, Trump a indiqué qu'il userait de sa discrétion présidentielle pour autoriser la vente de composants standards.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR Politics",
+     "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+    }
+   ]
+  },
+  {
+   "titre": "Faille critique chez Coinbase et vol de fonds",
+   "resume": "La plateforme de cryptomonnaies Coinbase a été la cible d'une cyberattaque exploitant un bogue dans son système de traitement des dépôts. Si l'entreprise qualifie le montant dérobé de modeste, des chercheurs en blockchain estiment les retraits suspects à plus de 80 millions de dollars. La faille a rapidement été corrigée, mais les fonds subtilisés ont été en grande partie convertis en Ethereum et en DAI par les attaquants.",
+   "sources": [
+    {
+     "source": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    }
+   ]
+  },
+  {
+   "titre": "Reprise des frappes en Ukraine après la trêve de Noël",
+   "resume": "L'Armée russe a immédiatement relancé ses attaques balistiques et de drones contre plusieurs villes ukrainiennes dès l'expiration de la trêve de Noël. Ces bombardements ont notamment visé Kiev et Sloviansk, privant une grande partie de la capitale d'eau et faisant plusieurs victimes. En parallèle, les tensions géographiques se sont intensifiées avec de nouvelles accusations de incursions aériennes russes dans l'espace aérien de la Finlande.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl"
+    },
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Onduleur",
+  "explication": "Un onduleur est un dispositif électronique servant à convertir un courant électrique continu en un courant alternatif. Dans les véhicules électriques, il pilote l'alimentation du moteur en gérant la puissance transmise depuis la batterie. On en parle aujourd'hui car un défaut sur cette pièce chez un constructeur automobile oblige à immobiliser des milliers de véhicules pour risque d'incendie.",
+  "link": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+  "source": "Le Monde Économie"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Le triomphe de Dune : Troisième Partie",
+  "texte": "Le dernier volet de la trilogie de science-fiction signée Denis Villeneuve sort en salles et s'impose comme le film le mieux noté de l'année 2026. Porté par Timothée Chalamet, le long-métrage conclut la saga avec une intrigue plus sombre et psychologique. Les spectateurs saluent unanimement la puissance visuelle et la maîtrise technique de cette fresque.",
+  "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238688.html",
+  "source": "AlloCiné"
+ },
+ "histoire": {
+  "annee": 2004,
+  "titre": "Le séisme et le tsunami de l'océan Indien",
+  "texte": "Le 26 décembre 2004, un séisme sous-marin d'une magnitude exceptionnelle s'est produit au large de Sumatra, provoquant un gigantesque raz-de-marée à travers l'océan Indien. Cette catastrophe naturelle a entraîné la mort de plus de 220 000 personnes en Asie du Sud et du Sud-Est, marquant l'histoire par son bilan humain dévastateur.",
+  "link": "https://fr.wikipedia.org/wiki/S%C3%A9isme_et_tsunami_de_2004_dans_l'oc%C3%A9an_Indien",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Tchad",
+  "capitale": "N'Djaména",
+  "texte": "Le Tchad est un pays enclavé d'Afrique centrale, frontalier notamment de la Libye, du Soudan et du Nigeria. Peuplé de millions d'habitants, il fait face à d'importants défis sécuritaires liés aux actions de groupes armés djihadistes dans la région du lac. Le pays se retrouve dans l'actualité à la suite d'une offensive meurtrière menée par Boko Haram contre une patrouille militaire.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chad_%28orthographic_projection%29.svg/langfr-330px-Chad_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Tchad",
+  "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
+  "source": "France 24"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "L'actualité technologique est marquée par des débats juridiques autour de l'exploitation minière sous-marine et la mise en avant de nombreuses jeunes pousses innovantes dans les domaines de l'énergie et de l'agtech.",
+   "items": [
+    {
+     "title": "One company says Congress just gave it a green light for deep-sea mining",
+     "titre": "Une entreprise affirme que le Congrès vient de lui donner le feu vert pour l'exploitation minière en haute mer",
+     "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+     "source": "The Verge",
+     "resume": "Le Congrès américain a adopté une loi visant à accélérer les grands projets d'infrastructure, ce qui pourrait permettre l'exploitation minière en eaux internationales selon une entreprise. Les experts juridiques restent toutefois sceptiques quant à la validité de cette certification en dehors de la juridiction américaine.",
+     "full": true
+    },
+    {
+     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+     "titre": "Les 18 meilleures startups de l'agtech, de l'alimentation, de l'énergie et des technologies propres du Startup Battlefield",
+     "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+     "source": "TechCrunch",
+     "resume": "Le concours Startup Battlefield a mis en avant 18 startups innovantes dans des domaines allant des serres autonomes aux batteries à l'état solide. Ces jeunes entreprises se distinguent par leurs solutions technologiques face aux défis environnementaux et industriels actuels.",
+     "full": true
+    },
+    {
+     "title": "Flock : Petit Best-of Vol.1",
+     "titre": "Flock : Petit Best-of Vol.1",
+     "link": "https://next.ink/274046/flock-petit-best-of-vol-1/",
+     "source": "Next",
+     "resume": "Cette rétrospective en images revient sur les figures marquantes de la tech et leurs déclarations surréalistes au cours de l'année écoulée. Entre visions apocalyptiques et débats sur l'intelligence artificielle, l'actualité numérique n'a pas manqué de rebondissements.",
+     "full": true
+    },
+    {
+     "title": "Élection présidentielle 2027 : voici la date limite pour s’inscrire sur les listes électorales, et ce n’est pas la même pour tout le monde",
+     "titre": "Élection présidentielle 2027 : voici la date limite pour s’inscrire sur les listes électorales, et ce n’est pas la même pour tout le monde",
+     "link": "https://www.numerama.com/politique/2406181-election-presidentielle-2027-la-date-limite-pour-sinscrire-sur-les-listes-electorales-et-pourquoi-elle-pourrait-encore-changer.html",
+     "source": "Numerama",
+     "resume": "L'élection présidentielle française a été avancée au 11 avril pour le premier tour et au 25 avril pour le second. La date limite d'inscription sur les listes électorales est ainsi fixée au 5 mars 2027 pour la majorité des citoyens.",
+     "full": true
+    },
+    {
+     "title": "A look back at the European unicorns of 2026",
+     "titre": "Un regard rétrospectif sur les licornes européennes de 2026",
+     "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+     "source": "TechCrunch",
+     "resume": "L'écosystème technologique européen a vu naître 57 nouvelles licornes au cours de l'année 2026, soit plus d'une par semaine. Ces levées de fonds majeures concernent divers secteurs comme la cybersécurité, la défense et l'infrastructure d'intelligence artificielle.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les discussions autour de l'intelligence artificielle se concentrent sur la gestion rigide des consignes de sécurité par les modèles récents et leur capacité à générer des contenus créatifs complexes.",
+   "items": [
+    {
+     "title": "Quoting Sholto Douglas, Anthropic",
+     "titre": "Citation de Sholto Douglas, Anthropic",
+     "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "source": "Simon Willison",
+     "resume": "Un responsable d'Anthropic souligne que le modèle 5.6 est extrêmement performant mais excessivement paranoïaque face aux règles et aux consignes. Cette rigidité excessive constitue un frein majeur à la productivité interne de l'entreprise.",
+     "full": true
+    },
+    {
+     "title": "Pelican brass band Christmas carols",
+     "titre": "Chants de Noël par un fanfare de pélicans",
+     "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+     "source": "Simon Willison",
+     "resume": "Un utilisateur a partagé une scène animée générée par Claude illustrant une fanfare de pélicans interprétant des chants de Noël. Cette création met en avant les capacités artistiques et d'animation des derniers modèles de langage.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "La cybersécurité fait face à une recrudescence d'incidents, combinant des cyberattaques ciblant des prestataires institutionnels en France et la mise à disposition de nouvelles versions d'outils d'audit de sécurité.",
+   "items": [
+    {
+     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+     "titre": "Coinbase confirme une exploitation le jour de Noël après des retraits de cryptomonnaies de 80 millions de dollars",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+     "source": "BleepingComputer",
+     "resume": "La plateforme Coinbase a confirmé qu'une vulnérabilité de sa plateforme avait été exploitée le jour de Noël pour dérober des fonds d'entreprise. Le bug a été corrigé et l'entreprise poursuit les responsables pour récupérer les sommes détournées.",
+     "full": true
+    },
+    {
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "titre": "Une violation chez Nexi expose les données de cartes d'environ 42 000 transactions, y compris certains CVV",
+     "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "source": "The Hacker News",
+     "resume": "Le groupe de paiement italien Nexi a détecté un accès non autorisé à ses systèmes compromettant les données de 42 000 transactions. L'entreprise assure que les protocoles d'authentification forte empêchent l'utilisation directe de ces données volées.",
+     "full": true
+    },
+    {
+     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+     "titre": "Sortie de Kali Linux 2026.4 avec 5 nouveaux outils et GNOME 51",
+     "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+     "source": "BleepingComputer",
+     "resume": "La dernière version de Kali Linux intègre cinq nouveaux outils de test d'intrusions ainsi que l'environnement de bureau GNOME 51. Cette mise à jour apporte également des améliorations pour NetHunter et divers correctifs de sécurité.",
+     "full": true
+    },
+    {
+     "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+     "titre": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+     "source": "Le Monde Informatique",
+     "resume": "Plusieurs entités françaises, dont le ministère de l'Intérieur et le groupe Suez, ont fait l'objet de cyberattaques et de fuites de données autour de Noël. Une enquête a notamment été confiée à la DGSI pour évaluer une implication étrangère.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Le secteur financier observe un essoufflement prolongé de l'immobilier mondial et s'alarme des risques cybernétiques accrus pesant sur l'infrastructure bancaire et les marchés de cryptomonnaies.",
+   "items": [
+    {
+     "title": "Global real house prices suffer longest losing streak since 2008",
+     "titre": "Les prix immobiliers réels mondiaux connaissent leur plus longue série de baisses depuis 2008",
+     "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "La hausse des taux d'intérêt et les pressions sur le budget des ménages pèsent lourdement sur les marchés immobiliers de nombreuses économies mondiales. Cette situation inédite prolonge la phase de contraction du secteur depuis la crise financière.",
+     "full": false
+    },
+    {
+     "title": "Une banque suisse identifie 10 scénarios susceptibles de bouleverser les marchés financiers en 2027 et s’inquiète d’une cyberattaque contre une grande banque centrale via l’intelligence artificielle",
+     "titre": "Une banque suisse identifie 10 scénarios susceptibles de bouleverser les marchés financiers en 2027 et s'inquiète d'une cyberattaque contre une grande banque centrale via l'intelligence artificielle",
+     "link": "https://www.bfmtv.com/economie/une-banque-suisse-identifie-10-scenarios-susceptibles-de-bouleverser-les-marches-financiers-en-2027-et-s-inquiete-d-une-cyberattaque-contre-une-grande-banque-centrale-via-l-intelligence-artificielle_AV-202612260170.html",
+     "source": "BFM Business",
+     "resume": "La banque privée Syz redoute qu'une cyberattaque par IA ne paralyse le système de paiement d'une banque centrale en 2027. Ce scénario met en lumière la dépendance accrue du système financier mondial face aux technologies complexes.",
+     "full": true
+    },
+    {
+     "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+     "titre": "Renault immobilise plus de 1 100 Alpine A390 en raison d'un défaut faisant courir un risque d'incendie du moteur",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Le constructeur Renault demande l'arrêt immédiat de l'utilisation de plus de 1 100 véhicules électriques Alpine A390. Un défaut repéré sur l'onduleur du moteur arrière présente un risque avéré de surchauffe et de début d'incendie.",
+     "full": true
+    },
+    {
+     "title": "Boxing Day sales off to steady start, early data suggests",
+     "titre": "Les soldes du Boxing Day démarrent prudemment selon les premières données",
+     "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Les ventes du Boxing Day affichent une fréquentation globale stable au Royaume-Uni malgré des conditions météorologiques difficiles. Les centres commerciaux et les commerces de proximité tirent leur épingle du jeu grâce à la recherche de bonnes affaires.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "La situation internationale reste tendue, entre les répercussions d'une attaque de missile en Arabie saoudite et les difficultés économiques et sécuritaires qui pèsent sur le Nigeria avant les scrutins.",
+   "items": [
+    {
+     "title": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste",
+     "titre": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l'interception d'un missile houthiste",
+     "link": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html",
+     "source": "Le Monde International",
+     "resume": "La chute de débris consécutive à l'interception d'un missile tiré depuis le Yémen a causé la mort de deux femmes à Riyad. Cet événement marque la première frappe meurtrière dans la capitale saoudienne depuis le mois d'octobre.",
+     "full": true
+    },
+    {
+     "title": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
+     "titre": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+     "source": "France 24",
+     "resume": "Un correspondant au Tchad détaille la situation sécuritaire critique après de violents affrontements contre le groupe Boko Haram. L'armée tchadienne a payé un lourd tribut lors de cette offensive dans la région du lac Tchad.",
+     "full": false
+    },
+    {
+     "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+     "titre": "Difficultés économiques et réélection visée pour le président nigérian Tinubu",
+     "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+     "source": "The Guardian World",
+     "resume": "Le président nigérian Bola Tinubu fait face à un mécontentement croissant de la population sur fond de crise du coût de la vie. À l'approche des élections de janvier, les électeurs expriment leur frustration face à l'inflation et à l'insécurité.",
+     "full": true
+    },
+    {
+     "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison",
+     "titre": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison",
+     "link": "https://www.lemonde.fr/international/article/2026/12/26/en-russie-azat-miftakhov-un-doctorant-condamne-par-le-regime-de-poutine-resout-des-problemes-mathematiques-depuis-sa-prison_6825505_3210.html",
+     "source": "Le Monde International",
+     "resume": "Le mathématicien et militant Azat Miftakhov poursuit ses recherches depuis sa cellule malgré une détention politique prolongée. La communauté scientifique internationale continue de se mobiliser pour exiger sa libération imminente.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "La scène politique canadienne est rythmée par des réformes de gouvernance autochtone et les réactions fermes des dirigeants face aux violations de l'espace aérien allié.",
+   "items": [
+    {
+     "title": "Solde de l’Après-Noël : accueil mitigé pour les heures d’ouverture prolongées",
+     "titre": "Solde de l'Après-Noël : accueil mitigé pour les heures d'ouverture prolongées",
+     "link": "https://ici.radio-canada.ca/article/info/2309618/boxing-day-ouverture-strategies-commerces-projet-pilote",
+     "source": "Radio-Canada",
+     "resume": "Le projet pilote québécois permettant d'ouvrir les magasins dès l'aube pour le Boxing Day reçoit un accueil mitigé des commerçants. La majorité d'entre eux juge cette extension superflue et coûteuse en raison du manque de personnel.",
+     "full": true
+    },
+    {
+     "title": "Nouveau Parti démocratique | La folle année d’Avi Lewis",
+     "titre": "Nouveau Parti démocratique : La folle année d'Avi Lewis",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-26/nouveau-parti-democratique/la-folle-annee-d-avi-lewis.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "Le chef du Nouveau Parti démocratique, Avi Lewis, traverse une période politique particulièrement délicate et mouvementée. Ses récentes interventions illustrent les tensions au sein de l'opposition fédérale.",
+     "full": false
+    },
+    {
+     "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
+     "titre": "La ministre des Services aux Autochtones revient sur une année difficile et promet de s'éloigner de la loi sur les Indiens",
+     "link": "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Mandy Gull-Masty dresse le bilan d'une année éprouvante marquée par d'importants défis au sein de son ministère. Elle annonce pour 2027 une réforme majeure visant à reconnaître la juridiction des Premières Nations sur leur statut.",
+     "full": true
+    },
+    {
+     "title": "Likely Russian missile shot down over Finland an act of provocation, Carney says",
+     "titre": "Un missile probablement russe abattu en Finlande constitue un acte de provocation, selon Carney",
+     "link": "https://www.theglobeandmail.com/politics/article-carney-says-likely-downed-object-over-finland-russian-missile/",
+     "source": "The Globe and Mail",
+     "resume": "Le Premier ministre canadien Mark Carney a qualifié de provocation l'interception d'un missile de croisière russe au-dessus du territoire finlandais. Cet incident aérien renforce l'inquiétude des pays de l'OTAN face à l'escalade du conflit européen.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
