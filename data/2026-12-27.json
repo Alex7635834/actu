@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "11:41",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Tensions militaires et politiques extrêmes en Israël",
+   "resume": "Tsahal a éliminé au Liban le chef d'état-major du Hezbollah, Bilal Abu Issa, ainsi qu'un responsable du Hamas à Gaza, marquant les premières frappes majeures sous l'autorité du nouveau Premier ministre israélien Gadi Eisenkot. Le Liban dénonce des violations du cessez-le-feu de juin, tandis qu'Israël justifie une riposte préventive. Sur le plan intérieur, Tel Aviv est secouée par de violentes émeutes menées par des partisans de Benjamin Netanyahu, qui contestent la légitimité du nouvel exécutif minoritaire.",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html"
+    },
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Pressions et rumeurs d'intervention américaine contre Cuba",
+   "resume": "Les États-Unis ont massé plus de vingt avions ravitailleurs en Floride et déployé un navire de guerre au large des côtes cubaines, alimentant les spéculations sur une action militaire visant à renverser le régime communiste. Donald Trump a affirmé qu'il trancherait dans les prochaines semaines, pendant que Washington insiste sur la fragilité de La Havane. Le président cubain Miguel Díaz-Canel assure de son côté que le pays est prêt à se défendre et exclut toute capitulation.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2309637/armee-americaine-avions-cuba"
+    },
+    {
+     "source": "NPR Politics",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
+    }
+   ]
+  },
+  {
+   "titre": "Présidentielle en Serbie après l'explosion de l'usine de Baric",
+   "resume": "Les électeurs serbes votent pour désigner leur président, scrutin où le candidat du mouvement étudiant, Radomir Saicic, part grand favori face à un parti au pouvoir défait et boycottant l'élection. La campagne a été assombrie par l'explosion meurtrière de l'usine d'explosifs de Baric le 12 décembre, qui a fait 20 morts. Si des renseignements occidentaux évoquent la piste d'un sabotage russe, Moscou dément fermement et l'enquête judiciaire officielle n'a rendu aucune conclusion définitive.",
+   "sources": [
+    {
+     "source": "NPR Politics",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2309649/presidentielle-elections-serbie-liste-etudiante"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "WebRTC",
+  "explication": "WebRTC est un standard ouvert permettant des communications audio, vidéo et de données en temps réel directement entre navigateurs sans greffon externe. Il établit des canaux de données directs et chiffrés pour échanger des flux multimédias. Des pirates l'emploient désormais pour dissimuler des scripts d'écrémage et transférer clandestinement des coordonnées bancaires volées. Cette méthode contourne les contrôles habituels, car les flux WebRTC n'apparaissent pas dans les requêtes de journalisation web classiques.",
+  "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "source": "The Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Avengers: Doomsday écrase le box-office de Noël",
+  "texte": "Le dernier volet de la franchise Marvel a dominé les salles nord-américaines en enregistrant 118 millions de dollars durant le week-end des fêtes. Cette performance hisse le studio Disney au-delà des six milliards de dollars de recettes mondiales cette année. La comédie d'action Jumanji: Open World s'installe quant à elle en deuxième place.",
+  "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 1831,
+  "titre": "L'appareillage du HMS Beagle",
+  "texte": "Le navire britannique HMS Beagle a quitté le port de Plymouth avec à son bord le jeune naturaliste Charles Darwin. Ce voyage d'exploration scientifique autour du globe a duré près de cinq ans. Les observations de la faune et de la géologie accumulées par Darwin lors de cette expédition ont posé les fondements de sa théorie sur l'évolution des espèces.",
+  "link": "https://fr.wikipedia.org/wiki/Plymouth_(Royaume-Uni)",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Cuba",
+  "capitale": "La Havane",
+  "texte": "Cuba est un État insulaire situé dans les Caraïbes, à la confluence du golfe du Mexique et de l'océan Atlantique, à proximité immédiate de la Floride, des Bahamas et de la Jamaïque. Ce pays de tradition communiste traverse une sévère crise économique marquée par des pénuries de carburant. Il est aujourd'hui sous les projecteurs en raison de déploiements militaires américains au large de ses côtes et de spéculations quant à une possible intervention de Washington.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Cuba_%28orthographic_projection%29.svg/langfr-330px-Cuba_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Cuba",
+  "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "L'accélération de l'intelligence artificielle fragilise le modèle économique de Google et profite à des cybercriminels nord-coréens ciblant les cryptomonnaies. Pendant ce temps, Asahi Linux peaufine la prise en charge des puces Apple et la cryptographie évalue la résistance de SHA-512 face aux collisions.",
+   "items": [
+    {
+     "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+     "titre": "Nouvelles attaques par collision sur SHA-512 (collisions pratiques à 37 et 38 étapes)",
+     "link": "https://eprint.iacr.org/2026/3595",
+     "source": "Hacker News",
+     "resume": "Des chercheurs ont mis au point les premières attaques pratiques par collision sur SHA-512 réduites à 37 et 38 étapes, ainsi qu'une attaque théorique améliorée à 39 étapes. Ces résultats réduisent la marge de sécurité connue de la fonction de hachage standard du NIST.",
+     "full": true
+    },
+    {
+     "title": "How China’s EVs became an existential threat to the US",
+     "titre": "Comment les véhicules électriques chinois sont devenus une menace existentielle pour les États-Unis",
+     "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+     "source": "The Verge",
+     "resume": "Dans son livre Car Wars, Michael Dunne détaille l'essor fulgurant des véhicules électriques chinois, stimulé par l'implantation de la Gigafactory de Tesla à Shanghai. Les constructeurs traditionnels occidentaux peinent désormais face à des acteurs locaux transformant l'automobile en produit technologique grand public.",
+     "full": true
+    },
+    {
+     "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+     "titre": "Bousculé par ChatGPT, Google investit massivement dans l'IA quitte à fragiliser son modèle fondé sur la publicité",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "L'action de Google a chuté de 12 % après ses résultats trimestriels, illustrant des dépenses colossales face à l'essor de l'intelligence artificielle. Cette transition menace la rentabilité de son moteur de recherche traditionnel financé par la publicité.",
+     "full": true
+    },
+    {
+     "title": "Asahi Linux Progress Linux 7.4",
+     "titre": "Progrès d'Asahi Linux : Linux 7.4",
+     "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+     "source": "Hacker News",
+     "resume": "L'équipe d'Asahi Linux a publié son rapport pour Linux 7.4, intégrant des arbres de périphériques pour les puces M5 et des correctifs audio pour les gammes M1 à M3. Un bogue I2S déclenché à 96 kHz a notamment été résolu.",
+     "full": true
+    },
+    {
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "titre": "Les cyberattaques nord-coréennes contre les cryptomonnaies s'appuieraient sur l'IA et l'ingénierie sociale",
+     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source": "TechCrunch",
+     "resume": "Selon le Wall Street Journal, des pirates nord-coréens de l'opération « FaceStealer » ont dérobé plus de 400 millions de dollars en cryptomonnaies à 1 400 victimes. Ils combinent des outils d'IA américains avec des ruses sophistiquées en visioconférence.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Mistral AI a révélé une faille de sécurité ayant ciblé des environnements temporaires de code. Parallèlement, l'essor des agents d'ingénierie logicielle bouleverse le rapport des développeurs à la dette technique, tout en soulevant des interrogations sur la transmission de l'esprit du logiciel libre.",
+   "items": [
+    {
+     "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+     "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+     "link": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+     "source": "ActuIA",
+     "resume": "Mistral AI a notifié ses clients d'un accès non autorisé à des bacs à sable temporaires survenu les 3 et 4 novembre. Des dépôts de code GitHub et des secrets ont pu être exposés, incitant l'entreprise à recommander leur révocation.",
+     "full": true
+    },
+    {
+     "title": "Endings and Beginnings",
+     "titre": "Fins et commencements",
+     "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "source": "Simon Willison",
+     "resume": "Simon Willison relaie les réflexions d'Armin Ronacher sur l'essor de l'ingénierie par agents et ses conséquences pour l'open source. Il déplore le retrait des experts traditionnels de ces débats technologiques et moraux majeurs.",
+     "full": true
+    },
+    {
+     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "titre": "On ne peut pas forcer les gens à réparer les choses : un entretien avec Colin Percival",
+     "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "source": "Simon Willison",
+     "resume": "Simon Willison explique que l'usage d'agents de programmation réduit drastiquement sa tolérance pour la dette technique logicielle. Les tâches fastidieuses de refactorisation, de tests et de documentation peuvent désormais être déléguées en arrière-plan via de simples requêtes.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les hôpitaux d'Orlando Health ont été paralysés par une cyberattaque automatisée menée avec l'outil d'IA ARTEX. En parallèle, des skimmers de cartes bancaires exploitant WebRTC touchent le commerce en ligne et Vodafone confirme une fuite de données bancaires au Royaume-Uni.",
+   "items": [
+    {
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "titre": "Orlando Health confirme une perturbation causée par une cyberattaque propulsée par l'IA ARTEX",
+     "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "source": "BleepingComputer",
+     "resume": "Le réseau hospitalier floridien Orlando Health a basculé ses systèmes informatiques hors ligne à la suite d'une cyberattaque menée via le framework d'IA offensive ARTEX. Les soignants ont dû temporairement revenir au papier pour assurer la continuité des soins.",
+     "full": true
+    },
+    {
+     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+     "titre": "Un skimmer WebRTC pourrait avoir dérobé les données bancaires de plus de 32 000 clients de Supré",
+     "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+     "source": "The Hacker News",
+     "resume": "L'enseigne australienne Supré a subi une attaque de skimming ciblant les données bancaires de dizaines de milliers de clients. Le code malveillant exfiltrait les informations de paiement directement via WebRTC sans laisser de traces dans les journaux web ordinaires.",
+     "full": true
+    },
+    {
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "titre": "Une fuite de données chez Vodafone expose les coordonnées bancaires de clients britanniques",
+     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "source": "BleepingComputer",
+     "resume": "Vodafone a confirmé une intrusion ayant compromis des données bancaires et personnelles touchant moins de 25 000 clients au Royaume-Uni. L'opérateur a isolé les systèmes compromis et prévenu le régulateur britannique sans interruption de service.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "À Wall Street, les valeurs traditionnelles de rendement surpassent nettement les valeurs de croissance liées à l'IA. Par ailleurs, la Banque centrale européenne recommande d'accumuler des espèces face aux cyberattaques, tandis qu'à Paris, l'historique grand magasin BHV ferme définitivement ses portes.",
+   "items": [
+    {
+     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+     "titre": "Les actions de valeur de Wall Street battent les valeurs de croissance avec le plus grand écart depuis des décennies",
+     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "Les valeurs de rendement défensives ont fortement progressé à Wall Street alors que l'envolée boursière liée à l'intelligence artificielle s'est essoufflée. Ce basculement marque un revirement historique face aux valeurs technologiques de croissance.",
+     "full": false
+    },
+    {
+     "title": "Kremlin’s war against Ukraine spills across Nato borders",
+     "titre": "La guerre du Kremlin contre l'Ukraine déborde sur les frontières de l'OTAN",
+     "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "resume": "La Pologne a signalé la chute d'un drone suspecté russe sur son territoire tandis que la Finlande a abattu un missile de croisière. Ces incidents marquent un débordement inquiétant du conflit ukrainien chez des membres de l'Alliance atlantique.",
+     "full": false
+    },
+    {
+     "title": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
+     "titre": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
+     "link": "https://www.bfmtv.com/economie/economie-social/france/la-bce-conseille-de-garder-70-a-100-euros-en-especes-par-personne-dans-un-foyer-les-cyberattaques-a-repetition-pourraient-finalement-enrayer-le-declin-du-cash_AD-202612270156.html",
+     "source": "BFM Business",
+     "resume": "Face au doublement des incidents informatiques bancaires en 2026, la Banque centrale européenne invite les citoyens à conserver du liquide à domicile. Cette réserve d'urgence vise à assurer les achats indispensables en cas de paralysie numérique des paiements.",
+     "full": true
+    },
+    {
+     "title": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+     "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Faute de repreneur solide et après des désaccords sur les loyers avec son propriétaire immobilier, le BHV ferme définitivement ses portes après 170 ans d'activité. La liquidation judiciaire du magasin emblématique de Paris et de sa filiale sera prochainement actée.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Outre les tensions persistantes au Proche-Orient, le golfe d'Ormuz est touché par des attaques sur les voies maritimes. En Afrique subsaharienne, une embuscade de Boko Haram dans le bassin du lac Tchad a provoqué la mort de 56 militaires tchadiens.",
+   "items": [
+    {
+     "title": "EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces immédiates »",
+     "titre": "EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces immédiates »",
+     "link": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html",
+     "source": "Le Monde International",
+     "resume": "L'armée israélienne a abattu le chef d'état-major du Hezbollah au sud de Beyrouth et mené des frappes dans l'est du Liban. Cette opération d'envergure est la première ordonnée depuis la nomination de Gadi Eisenkot à la tête du gouvernement.",
+     "full": true
+    },
+    {
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "titre": "Des dizaines de blessés lors d'affrontements entre manifestants pro-Netanyahu et la police israélienne",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "De violents heurts à Tel Aviv ont fait 123 blessés, dont de nombreux policiers, lors de rassemblements de droite contestant le Premier ministre Gadi Eisenkot. L'opposition refuse un exécutif minoritaire appuyé par des élus arabes.",
+     "full": true
+    },
+    {
+     "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+     "titre": "Marins tués et marées noires en hausse alors que la guerre avec l'Iran embrase Ormuz",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Des navires commerciaux sont la cible d'attaques répétées dans le détroit stratégique d'Ormuz, provoquant des pertes humaines et des pollutions marines. Les tensions liées au conflit impliquant l'Iran menacent directement la sécurité du trafic pétrolier mondial.",
+     "full": false
+    },
+    {
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "titre": "Boko Haram tue 56 soldats tchadiens lors d'une flambée de violences djihadistes",
+     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "source": "The Guardian World",
+     "resume": "Une attaque de Boko Haram contre une patrouille militaire a causé la mort de 56 soldats tchadiens et blessé 145 personnes près du lac Tchad. L'armée a riposté en affirmant avoir tué plus de deux cents insurgés.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Aux États-Unis, le Congrès sortant vote l'encadrement des puces avant le départ d'élus historiques. En France, Teddy Riner tente d'obtenir ses parrainages présidentiels en Guadeloupe, alors que le département d'outre-mer de Mayotte subit toujours une grave crise de distribution d'eau potable.",
+   "items": [
+    {
+     "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+     "titre": "La semaine en politique : le Congrès adopte un projet de loi sur l'exportation de puces ; Pelosi et McConnell prennent leur retraite",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+     "source": "NPR Politics",
+     "resume": "Le 119e Congrès américain s'est conclu par l'adoption unanime d'une loi régissant l'exportation de semi-conducteurs. Cette session parlementaire marque également le départ officiel des figures historiques Nancy Pelosi et Mitch McConnell.",
+     "full": true
+    },
+    {
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "titre": "La Serbie vote pour l'élection présidentielle après des explosions meurtrières dans une usine",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "source": "NPR Politics",
+     "resume": "Les Serbes se rendent aux urnes pour une présidentielle dominée par le mouvement étudiant, deux semaines après l'explosion d'une usine de TNT à Baric ayant fait 20 morts. Des soupçons d'ingérence ou de sabotage russe pèsent sur l'enquête.",
+     "full": true
+    },
+    {
+     "title": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
+     "titre": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "La justice administrative a rejeté un recours environnemental, autorisant la reprise des travaux de l'usine de dessalement à Mayotte. Cependant, ce feu vert ne règle pas la pénurie immédiate aggravée par une pollution naturelle au manganèse.",
+     "full": true
+    },
+    {
+     "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+     "titre": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+     "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+     "source": "Le Monde Politique",
+     "resume": "Teddy Riner s'est rendu en Guadeloupe pour tenir son premier meeting et solliciter les parrainages d'élus en vue de l'élection présidentielle de 2027. Le champion cherche à surmonter les réticences et à donner un nouvel élan à son engagement.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
