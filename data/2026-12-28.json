@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "15:24",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Frappes militaires américaines contre Cuba",
+   "resume": "Donald Trump a ordonné des frappes aériennes sur une base navale à La Havane, affirmant sans preuves publiques que Cuba préparait des actions hostiles. Miguel Diaz-Canel a répliqué en refusant tout dialogue sous la contrainte, tandis que le Conseil de sécurité de l'ONU se réunit en urgence à la demande de Moscou et Pékin. À l'international, le Canada appelle à la retenue. L'éventualité d'une nouvelle escalade militaire américaine reste toutefois incertaine.",
+   "sources": [
+    {
+     "source": "Hacker News",
+     "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+    },
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html"
+    },
+    {
+     "source": "La Presse",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-28/frappes-americaines-contre-cuba/mark-carney-se-dit-fortement-preoccupe.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique"
+    }
+   ]
+  },
+  {
+   "titre": "Paralysie de l'éditeur scientifique Springer Nature après une cyberattaque",
+   "resume": "L'éditeur mondial Springer Nature a désactivé l'ensemble de ses sites web et outils éditoriaux après la détection d'une cyberattaque le 24 décembre. Cette mise hors service préventive prive la communauté scientifique internationale d'accès à des revues majeures comme Nature. Le groupe indique qu'aucune donnée de recherche ne semble compromise, mais refuse de préciser la nature exacte de l'incident. Un retour en ligne progressif est annoncé, sans calendrier ferme ni certitude sur de potentielles exfiltrations de données.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+    },
+    {
+     "source": "Next",
+     "link": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/"
+    },
+    {
+     "source": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    }
+   ]
+  },
+  {
+   "titre": "Tensions autour du contrôle américain des exportations de puces IA",
+   "resume": "Le Congrès américain a adopté à l'unanimité une législation durcissant les restrictions sur les ventes de processeurs graphiques avancés vers la Chine. Donald Trump a refusé de promulguer le texte, affirmant qu'il détériore les relations avec Pékin et pourrait précipiter un conflit armé autour de Taïwan, mais a choisi de ne pas y apposer son veto. La mesure entrera donc automatiquement en vigueur, malgré les contestations de Pékin et les incertitudes sur son applicabilité concrète.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "WebAssembly",
+  "explication": "WebAssembly est un format d'instructions binaires conçu pour exécuter du code à une vitesse proche du natif au sein des navigateurs ou d'environnements d'exécution légers. Les développeurs compilent des langages comme le C, le C++ ou Rust sous cette forme pour bénéficier de hautes performances et d'une portabilité totale. Le format s'exécute dans une machine virtuelle isolée garantissant des limites de sécurité strictes. Il est mis en lumière aujourd'hui car Anthropic l'a employé pour faire tourner localement son module d'inspection système sur Claude Desktop.",
+  "link": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+  "source": "Next"
+ },
+ "art": {
+  "rubrique": "Série",
+  "titre": "Démarrage historique pour Harry Potter sur HBO",
+  "texte": "La nouvelle adaptation télévisée de Harry Potter a cumulé 46,8 millions de spectateurs mondiaux en seulement trois jours après son lancement à Noël. Ce chiffre dépasse largement les précédents records de la plateforme HBO Max, surpassant le lancement de House of the Dragon. Malgré des critiques partagées sur l'originalité du projet, la franchise génère un pic historique d'abonnements pour Skydance et Warner.",
+  "link": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 1895,
+  "titre": "Découverte des rayons X par Wilhelm Röntgen",
+  "texte": "Le 28 décembre 1895, le physicien allemand Wilhelm Röntgen publie ses travaux décrivant l'existence d'un nouveau type de rayonnement électromagnétique capable de traverser la matière opaque. Cette découverte scientifique capitale révolutionne immédiatement la physique moderne et ouvre la voie à l'imagerie médicale contemporaine. Ses recherches fondatrices sur la radiographie ont transformé le diagnostic médical et lui ont valu le premier prix Nobel de physique en 1901.",
+  "link": "https://fr.wikipedia.org/wiki/Physicien",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Bangladesh",
+  "capitale": "Dacca",
+  "texte": "Le Bangladesh est un État d'Asie du Sud bordé par le golfe du Bengale, enclavé pour l'essentiel par l'Inde et frontalier de la Birmanie. Il se trouve au cœur de l'actualité après l'échec de l'ancienne dirigeante Sheikh Hasina, renversée en 2024 et condamnée à mort, à franchir la frontière terrestre depuis son exil indien. Les autorités en place maintiennent les passages verrouillés face aux affrontements meurtriers entre ses partisans et les forces de l'ordre.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bangladesh_%28orthographic_projection%29.svg/langfr-330px-Bangladesh_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Bangladesh",
+  "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "",
+   "items": [
+    {
+     "title": "☕️ Le code source de Windows 3.1, truffé de blagues de dev’ de 1992, a fuité sur archive.org",
+     "titre": "Le code source de Windows 3.1, truffé de blagues de dev’ de 1992, a fuité sur archive.org",
+     "link": "https://next.ink/brief-article/le-code-source-de-windows-3-1-truffe-de-blagues-de-dev-de-1992-a-fuite-sur-archive-org/",
+     "source": "Next",
+     "resume": "Une copie brute d'un CD contenant le code source de Windows 3.1 pour IBM OS/2 a été mise en ligne sur Internet Archive. La découverte offre un aperçu historique singulier du développement logiciel de l'époque, révélant de nombreux commentaires humoristiques laissés par les programmeurs en 1992.",
+     "full": true
+    },
+    {
+     "title": "Major breach of Ansible's official registry",
+     "titre": "Faille majeure dans le registre officiel d'Ansible",
+     "link": "https://lava.security/blog/ansible-galaxy-compromise",
+     "source": "Hacker News",
+     "resume": "Une vulnérabilité zero-day critique a permis la compromission de l'infrastructure de production d'Ansible Galaxy le 26 décembre. Red Hat a suspendu le registre pour enquêter, tandis que les organisations utilisatrices sont appelées à vérifier l'intégrité de toutes les collections téléchargées depuis le 7 décembre.",
+     "full": true
+    },
+    {
+     "title": "Anthropic collectait des données de configuration de certains ordinateurs via Claude",
+     "titre": "Anthropic collectait des données de configuration de certains ordinateurs via Claude",
+     "link": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+     "source": "Next",
+     "resume": "Un chercheur a découvert un module de télémétrie dissimulé dans l'application Claude Desktop pour Windows et macOS. L'éditeur affirme qu'il s'agissait d'une expérimentation temporaire contre la revente de comptes et a retiré ce composant dans sa dernière mise à jour.",
+     "full": true
+    },
+    {
+     "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+     "titre": "Les sites de Springer Nature indisponibles depuis plusieurs jours après une cyberattaque",
+     "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+     "source": "The Verge",
+     "resume": "L'éditeur académique a déconnecté préventivement plusieurs de ses plateformes suite à la détection d'une cyberattaque le 24 décembre. Cette mise hors ligne bloque l'accès aux revues comme Nature, mais l'entreprise précise qu'aucune donnée de recherche ne semble avoir été compromise.",
+     "full": true
+    },
+    {
+     "title": "La petite fusée Vega C a profité du couac d’Ariane 6 pour la doubler sur le pas de tir de Kourou",
+     "titre": "La petite fusée Vega C a profité du couac d’Ariane 6 pour la doubler sur le pas de tir de Kourou",
+     "link": "https://www.numerama.com/sciences/2408879-la-petite-fusee-vega-c-a-profite-du-couac-dariane-6-pour-la-doubler-sur-le-pas-de-tir-de-kourou.html",
+     "source": "Numerama",
+     "resume": "Le lanceur italien Vega C a décollé de Kourou avec succès pour placer en orbite six satellites du programme IRIDE. Son tir a pu être avancé après le report à janvier 2027 d'Ariane 6, provoqué par un problème technique sur les installations au sol.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "",
+   "items": [
+    {
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "titre": "L'Asie-Pacifique termine 2026 en état d'alerte cyber maximale",
+     "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "source": "TechCrunch AI",
+     "resume": "Plus de 50 sociétés de paiement en Chine et plusieurs entités publiques au Japon, en Corée du Sud et à Singapour ont subi des cyberattaques majeures assistées par IA. Ces incidents coordonnés ciblent notamment les logiciels de gestion d'entreprise connectés aux réseaux bancaires.",
+     "full": true
+    },
+    {
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "titre": "Google ajoute des garde-fous pour empêcher Gemini d'affaiblir la cryptographie",
+     "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "source": "TechCrunch AI",
+     "resume": "Google a restreint l'usage de ses modèles Gemini pour interdire toute tentative visant à briser les systèmes cryptographiques courants ou à affaiblir leurs hypothèses de sécurité. Cette initiative répond aux craintes gouvernementales et sectorielles entourant l'impact des modèles récents sur le chiffrement.",
+     "full": true
+    },
+    {
+     "title": "The AI race to where?",
+     "titre": "La course à l'IA, mais vers quoi ?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "source": "The Verge AI",
+     "resume": "Les géants technologiques rivalisent de dépenses records pour atteindre une intelligence artificielle générale dont la définition reste particulièrement floue. Cette course effrénée pousse les acteurs à reléguer les impératifs de sécurité et la viabilité économique au second plan.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "",
+   "items": [
+    {
+     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "titre": "HaloPSA exhorte ses clients auto-hébergés à se déconnecter après des attaques zero-day",
+     "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+     "source": "BleepingComputer",
+     "resume": "Une faille critique permettant l'exécution de code sans authentification fait l'objet d'exploitations actives sur les serveurs locaux de la plateforme d'automatisation HaloPSA. L'éditeur invite instamment les entreprises concernées à couper l'accès externe de leurs instances jusqu'à l'application du correctif.",
+     "full": true
+    },
+    {
+     "title": "University of Arizona delays classes after cyberattack",
+     "titre": "L'université de l'Arizona reporte ses cours après une cyberattaque",
+     "link": "https://therecord.media/arizona-cyberattack-university-ai",
+     "source": "The Record",
+     "resume": "Une intrusion informatique détectée le 24 décembre a contraint la plus grande université d'Arizona à couper ses systèmes numériques et à décaler la reprise des cours. Les experts lient cette perturbation à la recrudescence des attaques sophistiquées accélérées par l'intelligence artificielle contre le secteur éducatif.",
+     "full": true
+    },
+    {
+     "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+     "titre": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+     "source": "Le Monde Informatique",
+     "resume": "Le groupe cybercriminel WASP affirme détenir des données de la filiale XEFI Grand Lyon et menace de les divulguer d'ici deux semaines. Même sans confirmation technique de l'incident, la position d'infogéreur de la cible soulève des inquiétudes quant aux accès informatiques délégués de ses clients.",
+     "full": true
+    },
+    {
+     "title": "Mistral AI discloses breach, asks users to rotate credentials",
+     "titre": "Mistral AI signale une faille et invite ses utilisateurs à renouveler leurs identifiants",
+     "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "source": "BleepingComputer",
+     "resume": "Une intrusion non autorisée a ciblé des bacs à sable temporaires de la plateforme Vibe créés au début du mois de novembre chez Mistral AI. La jeune pousse européenne a rapidement isolé les environnements vulnérables et conseille à ses clients de révoquer leurs jetons d'accès.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "",
+   "items": [
+    {
+     "title": "Émission du 28 décembre 2026",
+     "titre": "Émission du 28 décembre 2026",
+     "link": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-emission-du-28-decembre-2026_VN-202612280473.html",
+     "source": "BFM Business",
+     "resume": "Les laboratoires pharmaceutiques UPSA et Opella ont officialisé leur engagement à s'approvisionner en paracétamol auprès de l'entreprise tricolore Seqens. Cette décision renforce la souveraineté sanitaire industrielle sur un segment pharmaceutique stratégique.",
+     "full": false
+    },
+    {
+     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+     "titre": "Des paris sur l'IA aux chocs pétroliers : l'année 2026 mouvementée en six graphiques",
+     "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+     "source": "CNBC Finance",
+     "resume": "Entre flambée du pétrole due au conflit iranien, hausses de taux de la Fed et chute du bitcoin, l'année boursière 2026 a été marquée par de violents soubresauts. Malgré des doutes sur les investissements massifs en infrastructure, le secteur de l'intelligence artificielle est resté le moteur central des marchés.",
+     "full": true
+    },
+    {
+     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+     "titre": "La Réserve fédérale est le « plus dangereux ennemi » des États-Unis selon Trump, qui exige des taux plus bas",
+     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "source": "CNBC Finance",
+     "resume": "Donald Trump a vivement attaqué la banque centrale américaine sur son réseau social, estimant que ses taux directeurs pénalisent la croissance économique du pays. Malgré ces pressions politiques insistantes, la Réserve fédérale maintient sa politique monétaire restrictive face à une inflation persistante.",
+     "full": true
+    },
+    {
+     "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
+     "titre": "Le secteur automobile américain craint les tarifs douaniers « catastrophiques » du 1er janvier voulus par Trump, tout comme les Canadiens",
+     "link": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss",
+     "source": "CBC Business",
+     "resume": "La menace de taxes à l'importation de 50 % brandie par Donald Trump sur les véhicules et pièces canadiennes inquiète vivement l'industrie nord-américaine. Les experts alertent sur le risque de paralysie des chaînes d'approvisionnement transfrontalières intégrées, même si l'application réelle de la mesure demeure incertaine.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "",
+   "items": [
+    {
+     "title": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel",
+     "titre": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel",
+     "link": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html",
+     "source": "Le Monde International",
+     "resume": "Le président cubain a rejeté toute négociation sous la contrainte après le bombardement américain d'un site portuaire militaire à La Havane. Tandis que des rassemblements de soutien s'organisent à l'étranger, une réunion d'urgence du Conseil de sécurité de l'ONU a été convoquée.",
+     "full": true
+    },
+    {
+     "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+     "titre": "« Chaos maîtrisé » : les adeptes sud-africains du spinning veulent hisser leur sport automobile vers de nouveaux sommets",
+     "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+     "source": "The Guardian World",
+     "resume": "Pratique née dans les townships de Soweto pour exhiber des véhicules volés, le spinning s'est transformé en une compétition de drift encadrée et populaire. Reconnue officiellement par les instances du sport automobile sud-africain, la discipline attire désormais un public familial, des sponsors et de nouveaux profils de pilotes.",
+     "full": true
+    },
+    {
+     "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+     "titre": "Pourquoi le Soudan accuse-t-il l'Éthiopie de soutenir les FSR ?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Les autorités soudanaises ont qualifié l'Éthiopie d'État agresseur en l'accusant de faciliter des incursions armées transfrontalières au profit des Forces de soutien rapide. Cette prise de position durcit considérablement les tensions diplomatiques régionales.",
+     "full": false
+    },
+    {
+     "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+     "titre": "Au moins 21 morts dans un mouvement de foule avant un concert du rappeur français Tiakola au Cameroun",
+     "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+     "source": "The Guardian World",
+     "resume": "Un mouvement de panique survenu aux portes d'un stade militaire de Yaoundé a coûté la vie à au moins 21 personnes et fait 31 blessés. Face à cette tragédie provoquée par l'engorgement des accès, les représentants de l'artiste ont annoncé l'annulation de sa tournée africaine.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "",
+   "items": [
+    {
+     "title": "Frappes américaines contre Cuba | Mark Carney se dit « fortement préoccupé »",
+     "titre": "Frappes américaines contre Cuba : Mark Carney se dit « fortement préoccupé »",
+     "link": "https://www.lapresse.ca/actualites/politique/2026-12-28/frappes-americaines-contre-cuba/mark-carney-se-dit-fortement-preoccupe.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=politique",
+     "source": "La Presse",
+     "resume": "Le premier ministre canadien a exprimé sa vive inquiétude suite aux frappes aériennes menées par les États-Unis sur la baie de La Havane. Il a publiquement appelé Washington à la retenue et au strict respect des règles du droit international.",
+     "full": false
+    },
+    {
+     "title": "Ultradroite : deux hommes condamnés à un an de prison avec sursis pour « violences volontaires » dans un bar du Gard proche du PCF",
+     "titre": "Ultradroite : deux hommes condamnés à un an de prison avec sursis pour « violences volontaires » dans un bar du Gard proche du PCF",
+     "link": "https://www.lemonde.fr/societe/article/2026/12/28/ultradroite-deux-hommes-condamnes-a-un-an-de-prison-avec-sursis-pour-violences-volontaires-dans-un-bar-du-gard-proche-du-pcf_6826078_3224.html",
+     "source": "Le Monde Politique",
+     "resume": "Le tribunal d'Alès a condamné deux militants d'ultradroite pour une expédition punitive organisée contre un bar associatif géré par le parti communiste. Bien que la préméditation ait été retenue en raison de leur préparation méthodique, la qualification politique de l'agression a été écartée.",
+     "full": true
+    },
+    {
+     "title": "Parité : le président du conseil départemental de l’Eure, mis à l’amende pour avoir nommé trop de femmes, dénonce une décision contraire à « l’esprit de la loi »",
+     "titre": "Parité : le président du conseil départemental de l’Eure, mis à l’amende pour avoir nommé trop de femmes, dénonce une décision contraire à « l’esprit de la loi »",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Le conseil départemental de l'Eure a reçu une amende de 90 000 euros pour avoir nommé trois femmes sur les quatre postes de sa direction générale. L'élu dénonce une application rigide des quotas minimaux de 40 %, pénalisant paradoxalement la promotion des femmes dans la fonction publique.",
+     "full": true
+    },
+    {
+     "title": "La course à la présidentielle des petits candidats",
+     "titre": "La course à la présidentielle des petits candidats",
+     "link": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "À l'approche de l'élection présidentielle française, les personnalités politiques émergentes s'activent pour recueillir leurs parrainages et gagner en crédibilité. Plusieurs figures issues de la société civile ou d'horizons divers tentent d'installer leur légitimité dans un espace médiatique particulièrement disputé.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
