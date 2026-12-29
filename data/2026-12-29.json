@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "12:35",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Vol de code des modèles Gemini 4 chez Google",
+   "resume": "Google a confirmé qu'un attaquant a compromis un environnement cloud de test les 24 et 25 décembre via les identifiants d'un employé, dérobant du code de Gemini 4 Hydrogen et Carbon. L'entreprise assure que les accès sont bloqués et qu'aucune donnée client, d'entraînement ou modèle futur n'a été touché. Toutefois, Google ne précise ni la faille exploitée ni si les poids des modèles, indispensables pour reproduire leurs performances, ont été exfiltrés.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/"
+    },
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4"
+    },
+    {
+     "source": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ]
+  },
+  {
+   "titre": "Soupçons de délits d'initiés sur Polymarket avant les frappes à Cuba",
+   "resume": "Avant les frappes américaines à Cuba, 61 nouveaux comptes Polymarket ont parié sur l'opération, dont l'un créé moins de deux heures avant pour empocher près de 10 000 dollars. BetInt précise que ce calendrier ne prouve pas un délit d'initié mais justifie une enquête, rappelant un précédent condamné lors de l'opération au Venezuela. Le Congrès souhaite interdire ces paris guerriers, tandis que le ministère de la Justice et la CFTC refusent de commenter d'éventuelles investigations.",
+   "sources": [
+    {
+     "source": "Next",
+     "link": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+    },
+    {
+     "source": "NPR Politics",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+    }
+   ]
+  },
+  {
+   "titre": "Anthropic retire un module de collecte caché dans Claude Desktop",
+   "resume": "Suite à sa découverte par des développeurs, Anthropic a désactivé Umber Finch, un module chiffré présent dans Claude Desktop et ses applications mobiles qui collectait des données système chez moins de 10 % des utilisateurs. L'entreprise explique avoir voulu détecter les fermes de comptes sans lire les conversations et promet de supprimer les données collectées. Des incertitudes persistent toutefois sur l'étendue réelle des informations transmises, certaines instructions restant indéchiffrées et Anthropic admettant un code plus intrusif que nécessaire.",
+   "sources": [
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Use-after-free",
+  "explication": "Un use-after-free est une faille mémoire survenant lorsqu'un programme utilise encore un pointeur vers une zone déjà libérée. Si cette zone est réallouée à d'autres données, un attaquant peut y écrire des valeurs malveillantes que le programme exploitera à tort, permettant d'exécuter du code arbitraire. Ce type de vulnérabilité concerne surtout les langages sans gestion automatique de la mémoire comme le C. On en parle aujourd'hui avec la faille CVE-2026-137688 dans QEMU, qui menace l'isolation des machines virtuelles.",
+  "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+  "source": "The Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Les bandes-annonces truquées d'Avengers Doomsday",
+  "texte": "Marvel Studios a effacé le personnage de Doom, joué par Robert Downey Jr., de plusieurs plans des bandes-annonces d'Avengers Doomsday, sorti le 16 décembre. Ce trucage visait à masquer son alliance temporaire avec les 4 Fantastiques et les Avengers avant de révéler sa véritable nature. Cette ruse promotionnelle, déjà employée sur d'autres films du studio, fait parler après la découverte des scènes complètes en salle.",
+  "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238008.html",
+  "source": "AlloCiné"
+ },
+ "histoire": {
+  "annee": 1911,
+  "titre": "L'indépendance de la Mongolie durant la révolution chinoise",
+  "texte": "En 1911, la Mongolie devient indépendante pendant la révolution Xinhai et forme le khaganat de Mongolie du Bogdo. Déclenchée par le soulèvement de Wuchang en octobre 1911, cette révolution renverse la dynastie des Qing après 268 ans de règne lors de l'abdication de l'empereur Puyi en février 1912. Ce bouleversement majeur met fin à un régime impérial millénaire en Chine pour laisser place à la république de Chine.",
+  "link": "https://fr.wikipedia.org/wiki/R%C3%A9volution_chinoise_de_1911",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Royaume-Uni",
+  "capitale": "Londres",
+  "texte": "Situé au nord-ouest de l'Europe continentale, le Royaume-Uni réunit l'Angleterre, l'Écosse, le pays de Galles et l'Irlande du Nord, et partage une frontière terrestre avec la république d'Irlande. Le pays est au cœur de l'actualité après les déclarations du Premier ministre Andy Burnham et d'Ed Miliband refusant de soutenir les frappes américaines à Cuba faute de preuves. Face aux appels de députés à condamner l'opération, le gouvernement britannique privilégie la diplomatie et la désescalade sans qualifier l'attaque d'illégale.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Europe-UK.svg/langfr-330px-Europe-UK.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Royaume-Uni",
+  "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+  "source": "The Guardian World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les infrastructures numériques et industrielles sont sous tension : OVH affronte une grève persistante à Gravelines, tandis que le nucléaire modulaire grossit pour alimenter les datacenters. Parallèlement, la Chine perce dans la DRAM malgré les restrictions américaines, alors que l'impression 3D grand public et Star Wars consolident leurs acquis.",
+   "items": [
+    {
+     "title": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
+     "titre": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
+     "link": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/",
+     "source": "Next",
+     "resume": "Douze salariés du datacenter de Gravelines poursuivent la grève après le rejet du protocole de la direction, alors que l'activité a crû de 20 % depuis 2022. Malgré 38 recrutements proposés, les revendications salariales sont reportées au printemps, laissant le conflit bloqué jusqu'en janvier.",
+     "full": true
+    },
+    {
+     "title": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
+     "titre": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
+     "link": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/",
+     "source": "Next",
+     "resume": "Le Pentagone a retiré le fabricant chinois de DRAM CXMT de sa liste noire Section 1260H suite à une décision de justice américaine. Ce répit permet à Dell, HP et Apple d'évaluer ces puces face à la pénurie, avant une nouvelle interdiction fédérale prévue fin 2027.",
+     "full": true
+    },
+    {
+     "title": "Bambu Lab P1S : l’excellente imprimante 3D dans sa version Combo avec l’AMS 2 Pro est à moins de 500 €",
+     "titre": "Bambu Lab P1S : l’excellente imprimante 3D dans sa version Combo avec l’AMS 2 Pro est à moins de 500 €",
+     "link": "https://www.numerama.com/tech/2409847-bambu-lab-p1s-lexcellente-imprimante-3d-dans-sa-version-combo-avec-lams-2-pro-est-a-moins-de-500-e.html",
+     "source": "Numerama",
+     "resume": "Le fabricant propose son imprimante 3D fermée à 499 € avec le module AMS 2 Pro, gérant quatre bobines avec séchage actif et atteignant 500 mm/s. Cette baisse de tarif rend l'impression multicolore et technique plus accessible malgré l'incompatibilité automatique avec le TPU.",
+     "full": true
+    },
+    {
+     "title": "Pour bâtir l’avenir de la saga Star Wars, Dave Filoni parie sur la formule de 1977",
+     "titre": "Pour bâtir l’avenir de la saga Star Wars, Dave Filoni parie sur la formule de 1977",
+     "link": "https://www.numerama.com/pop-culture/2409681-pour-batir-lavenir-de-la-saga-star-wars-dave-filoni-parie-sur-la-formule-de-1977.html",
+     "source": "Numerama",
+     "resume": "Le coprésident de Lucasfilm reprend l'opposition entre Empire, via Thrawn, et Nouvelle République pour structurer les récits après Le Retour du Jedi. Ce cadre alimentera la saison 2 d'Ahsoka en janvier 2027, même si aucune autre série n'est encore officialisée.",
+     "full": true
+    },
+    {
+     "title": "Why nuclear startups are supersizing their small modular reactors",
+     "titre": "Pourquoi les start-up du nucléaire surdimensionnent leurs petits réacteurs modulaires",
+     "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+     "source": "TechCrunch",
+     "resume": "Oklo, Holtec et NuScale augmentent la puissance de leurs SMR jusqu'à 320 MW ou 924 MW par centrale pour alimenter les datacenters. Ce regroupement vise des économies d'échelle sur les matériaux, mais interroge l'intérêt économique face aux réacteurs conventionnels.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Alors que les démocrates préparent une offensive législative au Congrès contre la Big Tech et Nvidia, les start-up d'IA apprennent à se différencier face aux géants généralistes. Côté usages, des agents comme AI Inbox promettent déjà d'automatiser la gestion des courriels au quotidien.",
+   "items": [
+    {
+     "title": "A guide to Congress’ big plans for Big Tech",
+     "titre": "Guide des grands projets du Congrès pour la Big Tech",
+     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "source": "The Verge AI",
+     "resume": "Majoritaires au Congrès dès le 3 janvier, les démocrates préparent lois et enquêtes sur l'IA, le département d'Elon Musk et Nvidia. Même face à un éventuel veto présidentiel, cette offensive veut imposer une régulation accrue et préparer 2028.",
+     "full": true
+    },
+    {
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "titre": "Quand OpenAI lance votre feuille de route : 5 leçons pour les fondateurs d'IA en 2027",
+     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "source": "TechCrunch AI",
+     "resume": "Cursor, ElevenLabs ou Webflow prospèrent face à OpenAI et Anthropic en ciblant des niches précises ou en intégrant leurs outils. Pour survivre aux géants généralistes, les start-up doivent miser sur des produits dont la valeur croît avec les modèles sous-jacents.",
+     "full": true
+    },
+    {
+     "title": "I’m ready to hand my inbox over to AI",
+     "titre": "Je suis prêt à confier ma boîte de réception à l'IA",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+     "source": "The Verge AI",
+     "resume": "AI Inbox de Gmail et l'agent Dot de ChatGPT trient les courriels en listes de tâches et préparent des réponses. Cette approche pourrait généraliser des échanges automatisés entre agents IA, laissant les conversations humaines aux messageries instantanées.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Des failles frappent secteur public, cloud et santé : le Wyoming déclare l'état d'urgence, Red Hat suspend Ansible Galaxy après une intrusion et QEMU impose le redémarrage de VPS. Parallèlement, Yale New Haven paie 7 millions de dollars suite à la désactivation du MFA sur son VPN.",
+   "items": [
+    {
+     "title": "Wyoming declares state of emergency after flood of cyberattacks",
+     "titre": "Le Wyoming déclare l'état d'urgence après une vague de cyberattaques",
+     "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+     "source": "BleepingComputer",
+     "resume": "Le gouverneur a mobilisé la Garde nationale après des attaques en décembre, dont un vol de données à Noël facilité par l'IA. Plus de 30 organismes publics reconstruisent leurs systèmes à neuf, allongeant les délais de rétablissement.",
+     "full": true
+    },
+    {
+     "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+     "titre": "Une faille d'évasion de VM dans QEMU force le redémarrage matériel de VPS chez un hébergeur qui avertit qu'un simple redémarrage ne suffit pas",
+     "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+     "source": "The Hacker News",
+     "resume": "La faille CVE-2026-137688 (CVSS 8,2) dans vhost-net de QEMU permet d'exécuter du code sur l'hôte depuis un VPS. Un simple redémarrage système étant inefficace, netcup et les utilisateurs de Proxmox doivent éteindre puis relancer complètement chaque machine virtuelle.",
+     "full": true
+    },
+    {
+     "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+     "titre": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
+     "source": "Le Monde Informatique",
+     "resume": "Une faille zero-day dans ansible-doc a permis dès le 7 décembre d'exécuter du code et d'exposer clés AWS et jetons GitHub dans les journaux publics. Red Hat a suspendu le registre, poussant les entreprises à auditer leurs pipelines CI/CD.",
+     "full": true
+    },
+    {
+     "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+     "titre": "Yale New Haven Health va payer 7 millions de dollars pour des failles de cybersécurité ayant mené à la fuite de 2025",
+     "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+     "source": "The Record",
+     "resume": "Après l'exposition des données de 5,83 millions de patients en 2025 suite à la désactivation du MFA sur son VPN, le réseau hospitalier verse 7 millions de dollars. L'accord impose cinq ans d'audits annuels et un vaste programme de sécurisation.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Les fragilités économiques s'accentuent tant pour les ménages que pour les entreprises, entre la précarité financière des femmes seules en France et la menace de faillite chez Poundstretcher. Face à ces crises, la solidarité avec les parties prenantes devient clé, tandis que la France relocalise timidement des médicaments.",
+   "items": [
+    {
+     "title": "Médicaments : des relocalisations au compte-gouttes",
+     "titre": "Médicaments : des relocalisations au compte-gouttes",
+     "link": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-medicaments-des-relocalisations-au-compte-gouttes_VN-202612290412.html",
+     "source": "BFM Business",
+     "resume": "Plusieurs projets de relocalisation pharmaceutique souhaités par Emmanuel Macron se concrétisent progressivement en France. Ces premières réalisations amorcent une nouvelle phase pour la capacité de production nationale de médicaments, dans un secteur en pleine transformation.",
+     "full": false
+    },
+    {
+     "title": "Discount retailer Poundstretcher on brink of administration",
+     "titre": "Le détaillant discount Poundstretcher au bord du redressement judiciaire",
+     "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Soutenu par Fortress, le discounter aux 300 magasins et 3 000 salariés s'est accordé dix jours face aux créanciers après 43,8 millions de livres de pertes. Cette crise de trésorerie complique l'approvisionnement, les fournisseurs exigeant désormais un paiement à la livraison.",
+     "full": true
+    },
+    {
+     "title": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+     "titre": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "En 2025, 55 % des 148 000 dossiers de surendettement déposés à la Banque de France concernaient des femmes, dont 80 % vivent seules. Ce déséquilibre traduit le poids financier de l'isolement et de la monoparentalité, avec des dettes centrées sur le quotidien.",
+     "full": true
+    },
+    {
+     "title": "« La capacité des entreprises à traverser les crises dépend aussi de la solidité des relations nouées avec leurs parties prenantes »",
+     "titre": "« La capacité des entreprises à traverser les crises dépend aussi de la solidité des relations nouées avec leurs parties prenantes »",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/29/la-capacite-des-entreprises-a-traverser-les-crises-depend-aussi-de-la-solidite-des-relations-nouees-avec-leurs-parties-prenantes_6826278_3232.html",
+     "source": "Le Monde Économie",
+     "resume": "Selon une analyse du BCG portant sur 836 défaillances depuis 2000, près d'une crise majeure sur trois résulte d'une rupture avec les parties prenantes. L'économie de la mutualité propose de dépasser la RSE classique pour créer conjointement de la valeur avec l'écosystème.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les tensions sécuritaires et politiques s'exacerbent sur plusieurs continents : la Côte d'Ivoire déploie ses soldats en Haïti et les combats soudanais menacent de déborder en Éthiopie. En parallèle, la Finlande renforce sa défense aérienne face à la Russie, tandis que la réunification libyenne achoppe sur des rivalités dynastiques.",
+   "items": [
+    {
+     "title": "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti",
+     "titre": "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/29/la-cote-d-ivoire-envoie-a-son-tour-des-militaires-pour-la-lutte-contre-les-gangs-en-haiti_6826279_3212.html",
+     "source": "Le Monde International",
+     "resume": "La Côte d'Ivoire déploie 750 soldats en Haïti dans la Force de répression des gangs, sa première mission hors d'Afrique. Cet envoi soutient une force internationale autorisée par l'ONU qui ne dispose encore que de la moitié des 5 500 hommes prévus.",
+     "full": true
+    },
+    {
+     "title": "Finland boosts air defences after shooting down Russian missile",
+     "titre": "La Finlande renforce sa défense aérienne après avoir abattu un missile russe",
+     "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "La Finlande acquiert un radar anti-drones néerlandais de 80 millions d'euros après l'interception d'un missile de croisière russe sur son territoire. Cet achat renforce la défense de l'OTAN face aux incursions aériennes, alors que Moscou évoque une panne technique.",
+     "full": true
+    },
+    {
+     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "titre": "L'ONU s'alarme des informations en provenance du Soudan face aux craintes d'un conflit transfrontalier",
+     "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "L'ONU redoute un embrasement régional après des combats dans l'État de Gedaref entre l'armée soudanaise et les FSR, accusées d'attaquer depuis l'Éthiopie. Cette escalade menace plus de 200 000 déplacés et réfugiés déjà présents dans cette région jusque-là épargnée.",
+     "full": true
+    },
+    {
+     "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
+     "titre": "Les dirigeants rivaux manœuvrent pour le pouvoir alors que les pourparlers d'unité en Libye s'enlisent",
+     "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Saddam Haftar a pris la tête de l'Armée nationale libyenne à la suite de son père, tandis qu'Abdul Hamid Dbeibah exige des élections immédiates pour partir. Ces rivalités fragilisent le plan de réunification soutenu par Washington et accentuent les divisions militaires.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "Entre la course aux parrainages lancée pour la présidentielle française de 2027 et l'installation du conseil de Build Canada Homes, la vie politique s'organise autour des priorités locales. À Winnipeg comme en Ontario, croissance industrielle, infrastructures et moratoires contre les centres de données d'IA animent les débats municipaux.",
+   "items": [
+    {
+     "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+     "titre": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+     "link": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Raphaël Glucksmann et Bruno Retailleau revendiquent chacun plus de 1 000 promesses de parrainage, le double du seuil légal, devant Marine Le Pen et Dominique de Villepin. L'Élysée ayant avancé la clôture au 5 mars 2027, la collecte s'accélère pour les candidats.",
+     "full": true
+    },
+    {
+     "title": "Le maire de Winnipeg compte miser sur l’économie pour son deuxième mandat",
+     "titre": "Le maire de Winnipeg compte miser sur l’économie pour son deuxième mandat",
+     "link": "https://ici.radio-canada.ca/article/info/2310115/scott-gillingham-economie-2e-mandat",
+     "source": "Radio-Canada",
+     "resume": "Réélu en octobre, Scott Gillingham crée un poste dédié à la croissance pour capter les dépenses militaires fédérales et priorise l'élargissement de la route 90. Il tempère en revanche les attentes sur la sécurité au centre-ville, dont la réforme dépassera 2027.",
+     "full": true
+    },
+    {
+     "title": "Ottawa appoints eight directors to Build Canada Homes board",
+     "titre": "Ottawa nomme huit administrateurs au conseil de Build Canada Homes",
+     "link": "https://www.theglobeandmail.com/politics/article-ottawa-appoints-eight-directors-to-build-canada-homes-board/",
+     "source": "The Globe and Mail",
+     "resume": "Le gouvernement canadien a nommé huit administrateurs au conseil d'administration de Build Canada Homes. D'autres postes restent encore à pourvoir afin de compléter la gouvernance de cet organisme.",
+     "full": false
+    },
+    {
+     "title": "Des moratoires locaux mettent à l’épreuve l’arrivée de centres de données en Ontario",
+     "titre": "Des moratoires locaux mettent à l’épreuve l’arrivée de centres de données en Ontario",
+     "link": "https://ici.radio-canada.ca/article/info/2310061/centre-donnee-moratoire-ia-ontario",
+     "source": "Radio-Canada",
+     "resume": "De Hamilton à Toronto, sept moratoires municipaux freinent l'implantation de centres de données d'IA en Ontario, malgré des recours devant la province. Cette fronde locale confronte la stratégie économique de Doug Ford aux inquiétudes sur la consommation électrique future.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
