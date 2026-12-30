@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "12:20",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Accord historique pour la protection des mineurs sur Snapchat",
+   "resume": "Snapchat a accepté de verser jusqu'à 500 millions de dollars pour solder des poursuites intentées par de nombreux États américains dénonçant l'addictivité de sa plateforme pour les enfants. L'accord prévoit l'introduction d'une limite quotidienne de 90 minutes pour les adolescents, des restrictions nocturnes, un renforcement du contrôle parental et une vérification accrue de l'âge. Cette décision emboîte le pas à des accords similaires conclus par Meta pour Instagram et Facebook.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/business/snapchat-settlement-claim-9.7477238?cmp=rss"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Vol de code informatique sur les modèles Gemini de Google",
+   "resume": "Google a révélé qu'un pirate informatique a exploité des identifiants d'employés pour s'introduire dans un environnement de test cloud et dérober du code source appartenant aux modèles d'intelligence artificielle Gemini 4 Hydrogen et Carbon. L'incident, survenu lors des fêtes de fin d'année, fait l'objet d'une enquête conjointe avec le FBI. Si la portée exacte du vol reste indéterminée, les experts s'interrogent sur un éventuel accès aux poids des modèles, qui représentent la valeur stratégique absolue de ces technologies.",
+   "sources": [
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Opération de sécurité d'envergure au Bangladesh",
+   "resume": "Le gouvernement bangladais a déployé une vaste opération militaire et policière pour éradiquer le terrorisme et rétablir l'ordre public après des affrontements meurtriers. Ces violences font suite à la tentative de retour avortée de l'ancienne dirigeante Sheikh Hasina, exilée en Inde. Cette situation met à l'épreuve l'autorité du premier ministre Tarique Rahman face aux partisans de la Ligue Awami.",
+   "sources": [
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2026/12/30/bangladesh-apres-le-retour-avorte-de-l-ancienne-dirigeante-sheikh-hasina-dacca-tente-de-reprendre-la-main_6826618_3210.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Exploitation de vulnérabilité et contournement d'authentification",
+  "explication": "Il s'agit d'une technique par laquelle un acteur malveillant exploite un défaut de conception ou un bogue dans un système informatique pour contourner les mécanismes de contrôle d'accès. En tirant parti de failles dans la gestion des sessions ou des identifiants, un attaquant peut obtenir des privilèges indus ou accéder directement à des données protégées sans fournir de justificatifs valides. On en parle aujourd'hui car des campagnes ciblent activement des équipements réseau et des plateformes cloud pour siphonner du code ou des sessions légitimes.",
+  "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+  "source": "The Hacker News"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Dune. Troisième partie sortira bien en Chine",
+  "texte": "Malgré l'annulation récente de son avant-première sur fond de polémique politique impliquant le dalaï-lama, la superproduction américaine sortira en salle en Chine. Les autorités ont confirmé sa projection, permettant ainsi au public chinois de découvrir le dernier volet de la saga de science-fiction.",
+  "link": "https://www.lemonde.fr/culture/article/2026/12/30/dune-troisieme-partie-sortira-en-chine-malgre-la-polemique-autour-du-dalai-lama-et-l-annulation-de-son-avant-premiere_6826573_3246.html",
+  "source": "Le Monde Cinéma"
+ },
+ "histoire": {
+  "annee": 2006,
+  "titre": "Exécution de Saddam Hussein",
+  "texte": "L'ancien dictateur irakien Saddam Hussein a été exécuté par pendaison après avoir été condamné à mort pour le massacre de villageois. Cette exécution a marqué un tournant historique pour l'Irak quelques années après la chute de son régime autoritaire.",
+  "link": "https://fr.wikipedia.org/wiki/Saddam_Hussein",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Slovaquie",
+  "capitale": "Bratislava",
+  "texte": "La Slovaquie est un État d'Europe centrale comptant plus de 5,4 millions d'habitants et membre de l'Union européenne. Elle est frontalière de la Pologne, de l'Ukraine, de la Hongrie, de l'Autriche et de la Tchéquie. Le pays fait l'actualité après avoir pris des mesures de précaution suite à une cyberattaque ayant touché ses systèmes gouvernementaux.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/EU-Slovakia.svg/langfr-330px-EU-Slovakia.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Slovaquie",
+  "link": "https://therecord.media/slovakia-cyberattack-government-office",
+  "source": "The Record"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Les services connectés font face à des difficultés de fiabilité logicielle tandis que les navigateurs alternatifs comme Firefox profitent des nouvelles réglementations européennes. Parallèlement, SpaceX dépose un projet de constellation lunaire.",
+   "items": [
+    {
+     "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+     "titre": "Snapchat va imposer une limite de temps de 90 minutes pour les adolescents dans le cadre d'un accord sur la sécurité des enfants",
+     "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+     "source": "The Verge",
+     "resume": "Snapchat a accepté de verser jusqu'à 500 millions de dollars à des États américains et d'introduire une limite de temps quotidienne de 90 minutes pour les adolescents. Cette mesure s'accompagne de restrictions nocturnes, de contrôles des flux algorithmiques et d'une vérification renforcée de l'âge.",
+     "full": true
+    },
+    {
+     "title": "Un anonyme affirme avoir résolu une partie de la « grande unification » des maths, et les ordinateurs n’ont trouvé aucune erreur pour l’instant",
+     "titre": "Un anonyme affirme avoir résolu une partie de la « grande unification » des maths, et les ordinateurs n’ont trouvé aucune erreur pour l’instant",
+     "link": "https://www.numerama.com/tech/2410587-un-anonyme-affirme-avoir-resolu-une-partie-de-la-grande-unification-des-maths-et-les-ordinateurs-nont-trouve-aucune-erreur-pour-linstant.html",
+     "source": "Numerama",
+     "resume": "Un contributeur anonyme a publié sur GitHub des travaux prétendant résoudre des volets majeurs du programme de Langlands et de l'hypothèse de Riemann. Pour l'instant, les vérifications informatiques n'ont détecté aucune erreur dans ces calculs complexes.",
+     "full": true
+    },
+    {
+     "title": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+     "titre": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+     "link": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/",
+     "source": "Next",
+     "resume": "Mozilla revendique plus de 8 millions d'utilisateurs supplémentaires en Europe grâce aux dispositions du Digital Markets Act. Cette croissance est portée par l'obligation d'afficher une fenêtre de choix du navigateur lors de la configuration initiale des appareils.",
+     "full": true
+    },
+    {
+     "title": "SpaceX veut lancer un réseau de satellites pour les communications lunaires : LunarLink",
+     "titre": "SpaceX veut lancer un réseau de satellites pour les communications lunaires : LunarLink",
+     "link": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/",
+     "source": "Next",
+     "resume": "SpaceX a formellement demandé l'autorisation à la FCC de déployer LunarLink, un réseau composé de 288 satellites en orbite lunaire et de 317 satellites cislunaires. Ce système vise à assurer les communications et la navigation sur la Lune et entre la Terre et son satellite.",
+     "full": true
+    },
+    {
+     "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+     "titre": "Les clients ont payé le prix des difficultés de croissance des entreprises de gadgets connectés en 2026",
+     "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+     "source": "Ars Technica",
+     "resume": "Plusieurs incidents survenus en 2026, comme des pannes de serveurs ou des bugs de mise à jour sur des réfrigérateurs et des mangeoires pour animaux, ont pénalisé les consommateurs. Ces défaillances rappellent la difficulté pour les fabricants de garantir la fiabilité locale de leurs objets connectés.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Le secteur de l'intelligence artificielle débat de la baisse des coûts d'inférence face à la flambée des infrastructures, alors que les technologies robotiques humanoïdes s'affirment comme de nouveaux relais de croissance industriels.",
+   "items": [
+    {
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "titre": "Le chef de l'IA de Meta qualifie les humains de « stupides » et prédit une société post-IA où les humains ne travaillent plus",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "source": "The Verge AI",
+     "resume": "Dans un enregistrement privé, l'exécutif de Meta Alexandr Wang a estimé que l'intelligence artificielle dépasserait les capacités humaines et remplacerait les travailleurs. Il a par la suite affirmé que ses propos, tenus pour explorer des scénarios provocateurs, avaient été sortis de leur contexte.",
+     "full": true
+    },
+    {
+     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "titre": "Le PDG d'XPeng affirme que les robots humanoïdes pourraient devenir plus rentables que ses voitures",
+     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "source": "TechCrunch AI",
+     "resume": "Le constructeur automobile XPeng prévoit de lancer la production de masse de son robot humanoïde IRON en janvier 2027. Son PDG anticipe que cette activité générera davantage de profits que les voitures d'ici trois à quatre ans grâce au partage de technologies physiques et d'IA.",
+     "full": true
+    },
+    {
+     "title": "AI will get cheaper to use, and pricier to build, in 2027",
+     "titre": "L'IA sera moins chère à utiliser et plus chère à construire en 2027",
+     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "source": "TechCrunch AI",
+     "resume": "La baisse des coûts d'inférence et la démocratisation des modèles ouverts réduisent la rentabilité des investissements massifs dans les modèles propriétaires. En parallèle, la flambée des coûts d'infrastructure et des prix des GPU accentue la pression sur les acteurs du secteur.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Plusieurs campagnes malveillantes exploitent des vulnérabilités non corrigées sur des infrastructures critiques, des bibliothèques logicielles et des terminaux mobiles à l'aide de techniques de contournement sophistiquées.",
+   "items": [
+    {
+     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+     "titre": "Un pirate exploite une faille critique de Citrix NetScaler pour obtenir 94 sessions non autorisées en 8 secondes",
+     "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+     "source": "The Hacker News",
+     "resume": "Une campagne de cyberattaque a ciblé des milliers de points de terminaison Citrix NetScaler en exploitant une vulnérabilité de contournement d'authentification. L'attaque a permis d'obtenir des cookies de session valides sur 94 équipements en seulement quelques secondes.",
+     "full": true
+    },
+    {
+     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+     "titre": "Des milliers d'iPhone infectés par un logiciel malveillant qui lit les adresses C2 cachées dans des logos de marques",
+     "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+     "source": "The Hacker News",
+     "resume": "Un logiciel malveillant baptisé P7 a infecté des milliers d'iPhone dans plus de 90 pays pour dérober des données sensibles. Les pirates dissimulent la liste de leurs serveurs de commande et de contrôle directement dans les pixels de logos de marques connus hébergés sur le cloud.",
+     "full": true
+    },
+    {
+     "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+     "titre": "Une faille de glibc de Linux âgée de 26 ans donne un accès root aux pirates sur la plupart des distributions",
+     "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+     "source": "BleepingComputer",
+     "resume": "Une vulnérabilité d'escalade de privilèges locale découverte dans la bibliothèque GNU C Library affecte les installations par défaut de plusieurs distributions Linux majeures. Des chercheurs ont exploité l'encodage des messages d'erreur pour obtenir les privilèges root sans mot de passe.",
+     "full": true
+    },
+    {
+     "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+     "titre": "Des pirates se faisant passer pour le support informatique ont transféré 44 Go de données vers le cloud en 80 minutes",
+     "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+     "source": "BleepingComputer",
+     "resume": "Des attaquants ont piégé des employés via des faux supports informatiques pour exécuter des outils de prise à distance et le programme malveillant SynkLoader. Ils ont ainsi exfiltré près de 44 Go de données sensibles vers un stockage cloud Azure en moins d'une heure et demie.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Les entreprises du luxe réagissent à des déclarations controversées sur leurs clientèles fortunées dans un contexte de ralentissement du marché, tandis que l'Égypte développe ses capacités en énergies renouvelables.",
+   "items": [
+    {
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "titre": "Le patron du propriétaire de Gucci s'excuse après avoir déclaré qu'ils « traient » les grands clients comme des vaches",
+     "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Luca de Meo, dirigeant de Kering, a présenté ses excuses après la diffusion d'une vidéo le montrant qualifier les clients fortunés de « fous » pouvant être traits « comme des vaches ». Ces propos interviennent alors que le groupe tente de redresser les ventes de ses marques de luxe face à la baisse de la demande.",
+     "full": true
+    },
+    {
+     "title": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
+     "titre": "L’Égypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "L'Égypte développe ses capacités en énergies renouvelables avec la mise en service de grands parcs éoliens comme Gulf of Suez II, codéveloppé notamment par Engie. Ces infrastructures visent à diversifier la production électrique du pays face aux tensions régionales.",
+     "full": true
+    },
+    {
+     "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+     "titre": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+     "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+     "source": "Le Monde Économie",
+     "resume": "Un décret publié au Journal officiel impose des quotas stricts de recyclage et de réduction des déchets textiles d'ici 2031 en France. Les fédérations professionnelles dénoncent des objectifs disproportionnés et déconnectés des capacités industrielles actuelles du secteur.",
+     "full": true
+    },
+    {
+     "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
+     "titre": "Adam Grogan, président et directeur général de l'exploitation de Maple Leaf Foods, est décédé subitement",
+     "link": "https://www.cbc.ca/news/business/maple-leaf-coo-adam-grogan-dies-9.7476579?cmp=rss",
+     "source": "CBC Business",
+     "resume": "Adam Grogan, qui occupait les fonctions de président et directeur général de l'exploitation de l'entreprise agroalimentaire Maple Leaf Foods, est mort soudainement. Le directeur général Curtis Frank assurera ses responsabilités par intérim.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les événements climatiques extrêmes liés au phénomène El Niño pèsent lourdement sur l'agriculture et l'approvisionnement dans la région pacifique, tandis que des tensions géopolitiques persistent au Moyen-Orient.",
+   "items": [
+    {
+     "title": "Bangladesh : après le retour avorté de l’ancienne dirigeante Sheikh Hasina, Dacca tente de reprendre la main",
+     "titre": "Bangladesh : après le retour avorté de l’ancienne dirigeante Sheikh Hasina, Dacca tente de reprendre la main",
+     "link": "https://www.lemonde.fr/international/article/2026/12/30/bangladesh-apres-le-retour-avorte-de-l-ancienne-dirigeante-sheikh-hasina-dacca-tente-de-reprendre-la-main_6826618_3210.html",
+     "source": "Le Monde International",
+     "resume": "Le gouvernement bangladais a lancé une vaste opération de sécurité pour rétablir l'ordre après des affrontements meurtriers liés à la tentative de retour de l'ancienne dirigeante Sheikh Hasina. Ces violences opposent les forces de l'ordre à des partisans de la Ligue Awami et à des groupes rivaux.",
+     "full": true
+    },
+    {
+     "title": "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria",
+     "titre": "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html",
+     "source": "Le Monde International",
+     "resume": "Des dizaines de milliers d'Arabes nomades mahamid fuient le sud-est du Niger pour se réfugier au Tchad et au Nigeria après avoir reçu l'ordre de quitter le territoire. Cette communauté, établie dans la région depuis les années 1970, fait face à des expulsions et à des destructions de logements.",
+     "full": true
+    },
+    {
+     "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+     "titre": "La hausse des températures mondiales reprend alors que le phénomène El Niño bat des records et sème le chaos",
+     "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+     "source": "The Guardian World",
+     "resume": "Un épisode El Niño d'une intensité record provoque des sécheresses sévères et des inondations meurtrières de part et d'autre de l'océan Pacifique. Cette situation perturbe l'agriculture, la production minière et l'approvisionnement en eau de nombreux pays, entraînant des efforts d'aide humanitaire internationaux.",
+     "full": true
+    },
+    {
+     "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+     "titre": "Quel est le degré de proximité de l'Irak avec le contrôle de Kataib Hezbollah, aligné sur l'Iran ?",
+     "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Le gouvernement irakien et le groupe armé Kataib Hezbollah progressent dans des pourparlers visant à placer les combattants et les armes de la milice sous le contrôle de l'État. Ces discussions interviennent après des tensions accrues et des frappes ciblées dans un contexte régional sous haute tension.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "La scène politique française s'anime autour des stratégies pour la présidentielle de 2027 et des prises de position de candidats remettant en cause les équilibres institutionnels.",
+   "items": [
+    {
+     "title": "La Turquie renonce aux systèmes russes de défense aérienne S-400",
+     "titre": "La Turquie renonce aux systèmes russes de défense aérienne S-400",
+     "link": "https://ici.radio-canada.ca/article/info/2310415/turquie-renonce-systemes-russes-defense-aerienne",
+     "source": "Radio-Canada",
+     "resume": "La Turquie a confirmé l'abandon de ses systèmes antimissiles russes S-400, levant ainsi un obstacle majeur pour réintégrer le programme américain d'avions de chasse F-35. Cette décision fait suite à des discussions entre les dirigeants américain et turc pour apaiser un différend de longue date.",
+     "full": true
+    },
+    {
+     "title": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+     "titre": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+     "link": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Le maire de Cannes David résident de l'Association des maires de France fait face à des critiques concernant ses propositions politiques jugées imprécises sur les retraites ou le port du voile. Ses récentes déclarations sur l'extrême droite et divers revirements interrogent les observateurs quant à sa stratégie.",
+     "full": true
+    },
+    {
+     "title": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+     "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
+     "source": "Le Monde Politique",
+     "resume": "Plusieurs candidats à l'élection présidentielle de 2027, notamment à droite et à l'extrême droite, multiplient les remises en cause de la Constitution et du Conseil constitutionnel. Ces attaques menacent les équilibres institutionnels et l'État de droit selon les critiques.",
+     "full": true
+    },
+    {
+     "title": "Les derniers vœux d'Emmanuel Macron aux Français",
+     "titre": "Les derniers vœux d'Emmanuel Macron aux Français",
+     "link": "https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Le chef de l'État s'apprête à prononcer ses derniers vœux télévisés aux Français pour dresser le bilan de ses deux mandats présidentiels. À 49 ans, cette allocution marque une transition vers la préparation de son avenir politique après l'Élysée.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
