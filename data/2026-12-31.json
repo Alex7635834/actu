@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "12:33",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Frappes américaines à Cuba : défiance de La Havane et malaise diplomatique",
+   "resume": "Trois jours après les frappes américaines à La Havane, Miguel Díaz-Canel jure que Cuba ne capitulera pas et affirme, sans preuve vérifiable, que les sites visés étaient civils. Sur l'île, des habitants aspirent à un changement pacifique mais redoutent l'escalade militaire. Par ailleurs, La Havane dément les pourparlers évoqués par Donald Trump, tandis que l'ONU, l'Allemagne et le Canada critiquent l'usage de la force et prônent une transition démocratique menée par les Cubains.",
+   "sources": [
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    },
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-cuba-apr%C3%A8s-les-frappes-les-inqui%C3%A9tudes-des-habitants"
+    },
+    {
+     "source": "The Globe and Mail",
+     "link": "https://www.theglobeandmail.com/politics/article-canada-cuba-us-strike-anand-rubio-december-30/"
+    }
+   ]
+  },
+  {
+   "titre": "Vol de code de Gemini 4 : la sécurité des géants de l'IA sous pression",
+   "resume": "Google a révélé le vol de code des modèles Gemini 4 Hydrogen et Carbon les 24 et 25 décembre dans un environnement de test cloud, via un identifiant d'employé. Parallèlement, Anthropic a déjoué une attaque similaire sans perte, sans savoir si l'auteur est identique. L'ampleur de l'intrusion chez Google reste incertaine : bénigne s'il ne s'agit que de la pile d'inférence, elle serait critique si les poids des modèles ont été dérobés.",
+   "sources": [
+    {
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+     "source": "The Hacker News",
+     "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
+    },
+    {
+     "source": "France 24",
+     "link": "https://www.france24.com/fr/%C3%A9co-tech/20261231-quel-point-vol-mod%C3%A8les-ia-google-dangereux"
+    }
+   ]
+  },
+  {
+   "titre": "Les États-Unis ferment leur marché aux véhicules chinois jusqu'en 2042",
+   "resume": "Donald Trump a signé le Connected Vehicle Security Act, bannissant jusqu'en 2042 les véhicules et technologies d'IA embarquées liés à la Chine, la Russie, l'Iran et la Corée du Nord. Soutenue par les deux partis, les constructeurs et les syndicats américains, cette loi est reconductible indéfiniment pour sécurité nationale. Pékin dénonce un protectionnisme nuisible aux chaînes mondiales, contrastant avec l'ouverture partielle décidée par le Canada envers les voitures électriques chinoises.",
+   "sources": [
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Le Monde Économie",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
+    },
+    {
+     "source": "Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2310627/voiture-chine-importation-trump"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Distillation de modèle (Model distillation)",
+  "explication": "La distillation de modèle est une technique d'apprentissage automatique permettant de transférer les capacités d'un grand modèle d'IA vers un modèle plus petit et moins coûteux. Concrètement, un modèle élève apprend à imiter un modèle maître en l'interrogeant massivement via ses API pour exploiter ses réponses. Légitime pour compresser des systèmes, elle est aussi détournée pour copier illégalement des modèles propriétaires à bas coût. On l'évoque aujourd'hui face aux alertes de Google et d'Anthropic sur les tentatives d'extraction de leurs modèles.",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "source": "BleepingComputer"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Dune : Troisième partie sort en Chine après une controverse",
+  "texte": "« Dune: Part Three » de Denis Villeneuve est sorti le 31 décembre en Chine, prenant la tête des ventes du Nouvel An après un démarrage en troisième position. Sa sortie avait été menacée par l'annulation d'avant-premières, la costumière Jacqueline West ayant rapproché le costume de Timothée Chalamet du Dalaï-Lama. Diffusé sans censure finale, le film totalise 372,7 millions de dollars de recettes mondiales.",
+  "link": "https://variety.com/2026/film/box-office/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 2011,
+  "titre": "Mise en orbite lunaire de la sonde spatiale Ebb",
+  "texte": "Le 31 décembre 2011, la sonde spatiale Ebb de la mission GRAIL est mise en orbite autour de la Lune pour la NASA. Avec la sonde Flow, elle réalise un relevé très détaillé du champ de gravité lunaire afin d'en déterminer la structure interne. Leur charge utile reprend celle des satellites GRACE employés pour une analyse similaire du champ de gravité terrestre.",
+  "link": "https://fr.wikipedia.org/wiki/Gravity_Recovery_and_Interior_Laboratory",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Iran",
+  "capitale": "Téhéran",
+  "texte": "Situé en Asie de l'Ouest sur 1 648 195 km², l'Iran s'étend entre la mer Caspienne au nord et les golfes d'Oman et Persique au sud. Il partage ses frontières avec le Turkménistan, l'Afghanistan, le Pakistan, l'Irak, la Turquie, l'Arménie et l'Azerbaïdjan. La république islamique se dit aujourd'hui prête au combat alors que Donald Trump envisagerait de nouvelles frappes américaines majeures. Ces tensions, liées aux attaques dans le détroit d'Ormuz et à l'impasse des pourparlers, font bondir le pétrole.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Iran_%28orthographic_projection%29.svg/langfr-330px-Iran_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Iran",
+  "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+  "source": "BBC World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "L'IA redéfinit autant l'énergie que le logiciel : la géothermie accélère pour alimenter les centres de données pendant qu'Ulanqab multiplie les chantiers en Chine. Des chercheurs compressent par IA la preuve de Fermat, tandis que ChatGPT Desktop fuit du code local et que Washington interdit les paris mortuaires.",
+   "items": [
+    {
+     "title": "Trump signs ban on prediction market gambling involving war and death",
+     "titre": "Trump signe l'interdiction des paris sur les marchés prédictifs impliquant la guerre et la mort",
+     "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+     "source": "The Verge",
+     "resume": "Donald Trump a promulgué le Death Bets Act, interdisant aux marchés prédictifs régulés par la CFTC tout contrat lié au décès d'un individu. Prise après des paris suspects sur Cuba, cette loi codifie l'interdiction fédérale face aux régulateurs étatiques.",
+     "full": true
+    },
+    {
+     "title": "Geothermal promises to start reshaping the grid in 2027",
+     "titre": "La géothermie promet de commencer à remodeler le réseau électrique en 2027",
+     "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+     "source": "TechCrunch",
+     "resume": "Soutenue par la demande des centres de données d'IA, la géothermie exploite des roches très chaudes pour produire en continu. Fervo Energy, fort de 12 milliards de dollars de commandes, et d'autres start-up veulent rendre cette énergie moins chère que le gaz.",
+     "full": true
+    },
+    {
+     "title": "« Encore trop grosse pour tenir dans la marge » : des matheux s’affrontent à coups d’IA pour dompter la preuve monstre du théorème de Fermat",
+     "titre": "« Encore trop grosse pour tenir dans la marge » : des matheux s’affrontent à coups d’IA pour dompter la preuve monstre du théorème de Fermat",
+     "link": "https://www.numerama.com/tech/2411253-encore-trop-grosse-pour-tenir-dans-la-marge-des-matheux-saffrontent-a-coups-dia-pour-dompter-la-preuve-monstre-du-theoreme-de-fermat.html",
+     "source": "Numerama",
+     "resume": "Le mathématicien Andrew Sutherland a lancé un concours en langage Lean pour réduire la preuve formelle du dernier théorème de Fermat, passée de 176 218 à 56 878 lignes. Les records s'appuient sur des IA, suscitant des débats sur la vérifiabilité des preuves compressées.",
+     "full": true
+    },
+    {
+     "title": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
+     "titre": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
+     "source": "Le Monde Pixels",
+     "resume": "Située à 300 kilomètres de Pékin, Ulanqab accueille 89 projets de centres de données, illustrant l'essor de l'IA en Chine. Avec 657 sites actifs ou en chantier, le pays forme le deuxième marché mondial derrière les États-Unis.",
+     "full": true
+    },
+    {
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "titre": "ChatGPT Desktop envoie du code local même avec l'entraînement et la télémétrie désactivés",
+     "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "source": "Hacker News",
+     "resume": "L'application macOS ChatGPT Desktop envoie jusqu'à 1 Mio de code local en clair vers OpenAI, malgré l'arrêt des paramètres d'entraînement et d'analyse. Sa couche Electron contourne les garde-fous du moteur Rust, exposant des fichiers privés sans action de l'utilisateur.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Nvidia envisage de louer directement ses puces pour éviter leur détournement vers la Chine, menaçant les neoclouds qu'il a financés. Parallèlement, l'omniprésence de Gemini dans Google Workspace pousse des utilisateurs à masquer ces fenêtres via Gmail ou des extensions.",
+   "items": [
+    {
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "titre": "L'intrusion visant le code des modèles Gemini de Google fait l'objet d'une enquête du FBI",
+     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "source": "The Verge AI",
+     "resume": "Le FBI enquête sur une intrusion les 24 et 25 décembre ayant permis de dérober du code des modèles Gemini 4 Hydrogen et Carbon dans un environnement de test cloud. L'ampleur exacte du vol, notamment un éventuel accès aux poids, demeure incertaine.",
+     "full": true
+    },
+    {
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "titre": "Nvidia a financé une explosion d'entreprises d'IA — et pourrait maintenant les laisser en plan",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "source": "The Verge AI",
+     "resume": "Nvidia a financé les « neoclouds » comme CoreWeave, endettés pour acheter ses puces et louer du calcul. Après un scandale de détournement vers la Chine, le groupe veut louer ses puces directement, risquant de concurrencer et fragiliser ces partenaires.",
+     "full": true
+    },
+    {
+     "title": "Quoting Helen Toner",
+     "titre": "Citation d'Helen Toner",
+     "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+     "source": "Simon Willison",
+     "resume": "Helen Toner exhorte Google à préciser sans délai si les poids de ses modèles ont été volés lors de l'exfiltration de son environnement de test. Selon elle, la formulation vague actuelle laisse craindre un premier vol majeur de ce type dans l'IA.",
+     "full": true
+    },
+    {
+     "title": "How to get the AI pop-ups in your Google Docs to go away",
+     "titre": "Comment faire disparaître les fenêtres contextuelles d'IA dans Google Docs",
+     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "source": "TechCrunch AI",
+     "resume": "Pour retirer les invites Gemini dans Google Docs et Workspace, il faut désactiver les fonctionnalités intelligentes depuis les réglages de Gmail. L'extension Chrome Bye Bye Gemini permet aussi de masquer ces modules d'IA par CSS sur les produits Google.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Les cyberattaques dopées à l'IA contraignent la France à suspendre des services publics et poussent au moins 18 banques européennes à restreindre leurs accès. Face aux découvertes de laboratoires d'IA, Washington accélère aussi l'abandon d'algorithmes classiques vers la cryptographie post-quantique.",
+   "items": [
+    {
+     "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+     "titre": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
+     "source": "Le Monde Informatique",
+     "resume": "La NSA, la CISA et le NIST demandent de remplacer d'urgence DSA et certains groupes Diffie-Hellman face aux découvertes mathématiques de laboratoires d'IA. Les courbes P-256 et Ed25519 seront écartées après 2027, accélérant la migration des entreprises vers la cryptographie post-quantique.",
+     "full": true
+    },
+    {
+     "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+     "titre": "La France débranche des sites publics face à des piratages « sans précédent »",
+     "link": "https://therecord.media/france-cyberattacks-website-offline",
+     "source": "The Record",
+     "resume": "La France a fermé temporairement le site des impôts et suspendu les demandes de permis après des intrusions visant la DGFiP et France Titres. Sébastien Lecornu évoque une vague d'attaques amplifiée par l'IA, imposant des coupures préventives et une priorité à la sécurisation.",
+     "full": true
+    },
+    {
+     "title": "European banks shut off online services as cyberattacks surge",
+     "titre": "Des banques européennes coupent leurs services en ligne face à une flambée de cyberattaques",
+     "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "source": "The Record",
+     "resume": "Au moins 18 banques dans six pays européens ont restreint leurs services en ligne ces deux dernières semaines, perturbant des aides sociales aux Pays-Bas et cinq millions de clients italiens. La BCE observe un doublement des cyberincidents en 2026, accélérés par l'IA.",
+     "full": true
+    },
+    {
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "titre": "Anthropic confirme des cyberattaques déjouées en pleine faille chez Google AI",
+     "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+     "source": "BleepingComputer",
+     "resume": "Anthropic a bloqué des cyberattaques survenues parallèlement au piratage de Google, sans compromission de son code ni de ses poids. Dario Amodei fait de la sécurité la priorité de 2027, même si cela ralentit le développement des modèles.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Le protectionnisme et l'inflation pèsent sur les marchés : Washington taxe le cuivre raffiné à 15 % dès janvier, tandis que la Fed prévoit d'autres hausses de taux. Parallèlement, la croissance chinoise ralentit à 4,6 %, toujours tirée par les exportations.",
+   "items": [
+    {
+     "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
+     "titre": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+     "source": "Le Monde Économie",
+     "resume": "Le Connected Vehicle Security Act interdit jusqu'en 2042 les véhicules et technologies embarquées liés à la Chine, la Russie, l'Iran ou la Corée du Nord. Cette loi prolonge les restrictions antérieures pour protéger l'industrie américaine, suscitant une vive protestation de Pékin.",
+     "full": true
+    },
+    {
+     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+     "titre": "Les responsables de la Fed anticipent d'autres hausses de taux, certains ouverts à des mesures plus fortes, selon les minutes",
+     "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+     "source": "CNBC Finance",
+     "resume": "Après avoir porté son taux directeur à 4 %-4,25 % en décembre, la Fed anticipe d'autres hausses en 2027. Certains responsables envisagent des relèvements plus marqués face à l'inflation liée à l'énergie, aux tarifs douaniers et aux centres de données.",
+     "full": true
+    },
+    {
+     "title": "Freinée par une demande intérieure atone, la croissance de la Chine ralentit à 4,6% en 2026 et dépend davantage des exportations",
+     "titre": "Freinée par une demande intérieure atone, la croissance de la Chine ralentit à 4,6% en 2026 et dépend davantage des exportations",
+     "link": "https://www.bfmtv.com/economie/international/freinee-par-une-demande-interieure-atone-la-croissance-de-la-chine-ralentit-a-4-6-en-2026-et-depend-davantage-des-exportations_AV-202612310338.html",
+     "source": "BFM Business",
+     "resume": "La croissance chinoise recule à environ 4,6 % en 2026, pénalisée par l'immobilier et une consommation intérieure atone. Pour compenser, Pékin s'appuie sur ses exportations, qui assurent 40 % de la progression du PIB et alourdissent le déficit commercial européen.",
+     "full": true
+    },
+    {
+     "title": "Trump imposes 15% tariff on refined copper, starting Jan. 1",
+     "titre": "Trump impose des droits de douane de 15 % sur le cuivre raffiné à partir du 1er janvier",
+     "link": "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981?cmp=rss",
+     "source": "CBC Business",
+     "resume": "Donald Trump instaure dès le 1er janvier 2027 un tarif de 15 % sur le cuivre raffiné, doublé à 30 % en 2028 pour relancer le raffinage américain. Cette décision fait bondir les cours mondiaux et risque de renchérir les coûts industriels.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les tensions restent vives ailleurs dans le monde : l'Iran se dit prêt à répliquer à d'éventuelles frappes américaines, dopant le pétrole. Moscou et Kiev ont échangé 700 prisonniers durant une trêve fragile, et une avalanche au Cachemire a fait au moins 65 morts.",
+   "items": [
+    {
+     "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+     "titre": "Le président cubain jure de ne jamais se rendre alors que les États-Unis invitent les Américains à envisager de quitter l'île",
+     "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+     "source": "The Guardian World",
+     "resume": "Miguel Díaz-Canel jure que Cuba ne capitulera pas après les frappes américaines contre un chantier naval, alors que l'ambassade des États-Unis conseille à ses citoyens de quitter l'île. L'attaque provoque l'isolement diplomatique de Washington, critiqué par l'ONU, l'Allemagne, la Chine et la Russie.",
+     "full": true
+    },
+    {
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "titre": "L'Iran avertit qu'il est « prêt au combat », alors que Trump envisagerait des frappes américaines majeures",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Abbas Araghchi prévient que l'Iran est prêt à riposter alors que Donald Trump étudierait une reprise de frappes majeures. Sur fond d'impasse diplomatique et d'attaques dans le détroit d'Ormuz, ces tensions ont fait bondir le pétrole de plus de 5 %.",
+     "full": true
+    },
+    {
+     "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+     "titre": "La Russie et l'Ukraine s'accusent de violations de la trêve et échangent 700 prisonniers",
+     "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "La Russie et l'Ukraine ont échangé 700 prisonniers au début d'une trêve de 48 heures négociée par Washington. Malgré une baisse des combats, les deux pays s'accusent de violations, dont une frappe mortelle à Kharkiv, sans avancée vers un accord de paix.",
+     "full": true
+    },
+    {
+     "title": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
+     "titre": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
+     "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
+     "source": "France 24",
+     "resume": "Au moins 65 personnes ont péri jeudi dans une avalanche survenue dans la vallée de Gurez, dans la partie indienne du Cachemire. Ce bilan provisoire a été confirmé par les autorités indiennes.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, les budgets 2027 entrent en vigueur au 1er janvier, malgré la démission de Sabrina Roubache et les difficultés de financement de Marine Le Pen. Outre-Atlantique, le Canada redoute un doublement imminent des droits de douane américains.",
+   "items": [
+    {
+     "title": "La menace d’une nouvelle salve tarifaire plane sur le Canada à la veille du 1er janvier",
+     "titre": "La menace d’une nouvelle salve tarifaire plane sur le Canada à la veille du 1er janvier",
+     "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
+     "source": "Radio-Canada",
+     "resume": "Donald Trump n'a pas encore signé de décret pour porter à 50 % les tarifs sur les véhicules et l'acier canadiens le 1er janvier. Les discussions se poursuivent entre Ottawa et Washington, tandis que les surtaxes sur certains meubles restent prévues.",
+     "full": true
+    },
+    {
+     "title": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+     "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Promulgués le 31 décembre après validation du Conseil constitutionnel, qui a censuré la « taxe lapin », les budgets 2027 entrent en vigueur le 1er janvier. Adoptés via sept 49.3, ils ciblent un déficit ramené à 5 % du PIB.",
+     "full": true
+    },
+    {
+     "title": "\"Ma mission est terminée\" : pourquoi la ministre Sabrina Roubache a rendu sa démission ?",
+     "titre": "\"Ma mission est terminée\" : pourquoi la ministre Sabrina Roubache a rendu sa démission ?",
+     "link": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/ma-mission-est-terminee-pourquoi-la-ministre-sabrina-roubache-a-rendu-sa-demission_8351411.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Avant un remaniement prévu en janvier, la ministre déléguée Sabrina Roubache a démissionné jeudi, assurant avoir achevé sa mission. Proche du chef de l'État, elle quitte le gouvernement pour défendre librement son bilan et rejette tout soutien à Gabriel Attal ou Édouard Philippe.",
+     "full": true
+    },
+    {
+     "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+     "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+     "source": "Le Monde Politique",
+     "resume": "Le trésorier du RN, Kévin Pfeffer, a sollicité le 21 décembre des banques françaises pour financer la campagne de Marine Le Pen. Cette démarche surprend, le parti ayant annoncé en novembre des préaccords européens de 10,6 millions d'euros non signés.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
