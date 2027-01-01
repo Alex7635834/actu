@@ -1,0 +1,330 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "12:47",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Tensions et zones d'ombre après les frappes américaines à Cuba",
+   "resume": "Après les frappes américaines à La Havane, Raúl Castro assure que Cuba surmontera les obstacles tandis que Donald Trump prédit le départ de sa famille. Les versions divergent sur la menace : Cuba reconnaît assembler des drones mais les dit strictement défensifs, et des évaluations du renseignement américain ne relèvent aucun danger imminent, contredisant la Maison-Blanche. Téhéran nie toute assistance militaire alors que Washington soupçonne la Chine. La Havane dénonce une agression mais évoque aussi un possible dialogue.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "titre": "Washington relève à 35 % les droits de douane sur l'automobile canadienne",
+   "resume": "Donald Trump porte de 25 % à 35 % les droits de douane sur les voitures et pièces automobiles canadiennes, épargnant les composants américains et restant sous la menace des 50 %. Mark Carney dénonce une violation de l'accord commercial nord-américain et brandit des représailles. Le calendrier demeure toutefois incertain : annoncé sous une semaine après publication officielle ou attendu d'ici deux semaines selon Ottawa, ce délai reflète des tractations encore ouvertes malgré l'impasse.",
+   "sources": [
+    {
+     "source": "CBC Business",
+     "link": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss"
+    },
+    {
+     "source": "BBC Business",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian World",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    }
+   ]
+  },
+  {
+   "titre": "Cyberattaques en série contre l'État : cellule de crise et doutes sur l'ANTS",
+   "resume": "Face aux cyberattaques frappant plusieurs services publics (France Titres, impôts, Antai, Parcoursup), Sébastien Lecornu présidera lundi une cellule de crise et charge l'Anssi de réévaluer le vote électronique. L'impact réel sur France Titres demeure contesté : le ministre de l'Intérieur nie toute exfiltration, alors que le pirate 0xRuby revendique 120 millions de lignes et diffuse un échantillon de 50 Mo. Toutefois, l'analyse de ces fichiers ne permet pas encore de confirmer s'ils proviennent d'une intrusion récente.",
+   "sources": [
+    {
+     "source": "Franceinfo Politique",
+     "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+     "source": "Next",
+     "link": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+    },
+    {
+     "source": "Le Monde Pixels",
+     "link": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Vulnérabilité de chaîne de format (Format string vulnerability)",
+  "explication": "Une vulnérabilité de chaîne de format survient en langage C lorsqu'une donnée non fiable sert directement de modèle d'affichage à une fonction telle que printf. En injectant des marqueurs comme %x ou %n, un attaquant pousse le programme à lire la mémoire ou à écrire à des adresses arbitraires. Ce mécanisme explique l'exploitation de la faille critique CVE-2026-136270 dans la bibliothèque Linux glibc. En détournant une conversion UTF-7 au sein d'un exécutable privilégié comme su, des chercheurs ont ainsi obtenu les droits root sans mot de passe.",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+  "source": "Le Monde Informatique"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Le triomphe d'Anne Hathaway au box-office",
+  "texte": "Anne Hathaway revient sur une année 2026 exceptionnelle portée par cinq films ayant rapporté près de trois milliards de dollars au box-office. Son rôle de Pénélope dans « The Odyssey » de Christopher Nolan lui vaut déjà des nominations aux Golden Globes et aux Critics Choice Awards. Prochainement à l'affiche de « Days of Thunder 2 » avec Tom Cruise, l'actrice évoque cette période avant une pause consacrée à son troisième enfant.",
+  "link": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 1880,
+  "titre": "Début du chantier du canal de Panama",
+  "texte": "En 1880, Ferdinand de Lesseps lance la construction du canal de Panama, une voie maritime de 80 kilomètres traversant l'isthme d'Amérique centrale. Ce chantier compte parmi les projets d'ingénierie les plus difficiles jamais entrepris pour relier les océans Pacifique et Atlantique. L'ouvrage a profondément transformé le commerce maritime en évitant aux navires de contourner le cap Horn et le passage de Drake à la pointe de l'Amérique du Sud.",
+  "link": "https://fr.wikipedia.org/wiki/Canal_de_Panama",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Israël",
+  "capitale": "Jérusalem",
+  "texte": "Situé au Proche-Orient sur la côte orientale de la Méditerranée, Israël appartient au Levant, en Asie de l'Ouest. Il est bordé par le Liban, la Syrie, la Jordanie, l'Égypte et la Palestine, formée de la Cisjordanie et de la bande de Gaza. Le pays fait l'actualité suite à des bombardements ayant tué 18 Palestiniens à Gaza début 2027. Sous le Premier ministre Gadi Eisenkot, ces frappes quasi quotidiennes fragilisent le cessez-le-feu alors que le désarmement du Hamas reste bloqué.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Israel_%28centered_orthographic_projection%29.svg/langfr-330px-Israel_%28centered_orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Isra%C3%ABl",
+  "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC World"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "Aux États-Unis comme en Europe, l'encadrement des plateformes pour les mineurs et de l'IA se renforce. Parallèlement, de jeunes pousses misent sur l'IA pour accélérer la fusion nucléaire, tandis qu'un téléphone jouet vendu sur Amazon dissimulait un code espion resté inactif faute de composants réseau.",
+   "items": [
+    {
+     "title": "Meet the new tech laws of 2027",
+     "titre": "Voici les nouvelles lois tech de 2027",
+     "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "source": "The Verge",
+     "resume": "Plusieurs lois entrent en vigueur en Californie et à New York en janvier concernant l'IA, les centres de données et la protection des mineurs. Elles imposent une transparence énergétique et sécuritaire accrue, tout en restreignant les flux algorithmiques destinés aux jeunes.",
+     "full": true
+    },
+    {
+     "title": "[Màj] Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées",
+     "titre": "[Màj] Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées",
+     "link": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+     "source": "Next",
+     "resume": "Le pirate 0xRuby revendique le vol de 120 millions de lignes de données à France Titres (ANTS) et publie un échantillon de 50 Mo, contredisant le ministère de l'Intérieur. Par précaution, les services d'immatriculation et de permis restent temporairement suspendus.",
+     "full": true
+    },
+    {
+     "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+     "titre": "La nouvelle vague de start-up de la fusion nucléaire promet de faire moins cher et plus vite",
+     "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "source": "TechCrunch",
+     "resume": "Starforge, Europa Fusion et Cambridge Heavy Industries misent sur des réacteurs compacts et l'IA pour multiplier les expériences à bas coût. Cette approche itérative pourrait réduire les milliards nécessaires à la première génération de start-up pour atteindre une centrale commerciale viable.",
+     "full": true
+    },
+    {
+     "title": "« Nous appelons Meta, TikTok, Snapchat, YouTube, X et les autres plateformes à appliquer pour les mineurs des protections “natives” »",
+     "titre": "« Nous appelons Meta, TikTok, Snapchat, YouTube, X et les autres plateformes à appliquer pour les mineurs des protections “natives” »",
+     "link": "https://www.lemonde.fr/idees/article/2027/01/01/nous-appelons-meta-tiktok-snapchat-youtube-x-et-les-autres-plateformes-a-appliquer-pour-les-mineurs-des-protections-natives_6827322_3232.html",
+     "source": "Le Monde Pixels",
+     "resume": "Après les accords signés par Meta et TikTok aux États-Unis sous pression judiciaire, une tribune dénonce l'inégalité de traitement des adolescents. Elle exhorte toutes les plateformes à activer par défaut ces protections en Europe, sans dépendre du lieu de vie ni des réglages.",
+     "full": true
+    },
+    {
+     "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+     "titre": "Un téléphone jouet vendu sur Amazon contenait un programme caché pour se signaler et envoyer des SMS",
+     "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+     "source": "Hacker News",
+     "resume": "L'analyse du téléphone jouet KOKODI PH05 vendu sur Amazon révèle un programme caché censé exfiltrer l'IMSI et envoyer des SMS. Dépourvu d'antenne et de lecteur SIM, le jouet reste inoffensif, mais le même code fonctionne sur quatre autres téléphones.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les sorties de Grok 5 et du modèle open-weight River-1-Base éclairent les besoins colossaux de calcul de l'IA, poussant des géants comme Meta et Google à devenir producteurs d'énergie. En parallèle, le projet unkernel compile un noyau Linux en WebAssembly pour exécuter des environnements isolés légers.",
+   "items": [
+    {
+     "title": "Grok 5 and River-1-Base",
+     "titre": "Grok 5 et River-1-Base",
+     "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+     "source": "Simon Willison",
+     "resume": "SpaceX Super Intelligence lance Grok 5 (1,8 T paramètres) entraîné sur 220 000 GPU NVIDIA, parallèlement à la sortie de River-1-Base (2,66 T paramètres, open-weight) par River. Ces deux annonces détaillent de manière inhabituelle l'infrastructure matérielle, les coûts et la puissance électrique mobilisés.",
+     "full": true
+    },
+    {
+     "title": "2026’s biggest power play",
+     "titre": "La plus grande manœuvre énergétique de 2026",
+     "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "source": "The Verge AI",
+     "resume": "Portés par l'IA, les géants technologiques stimulent la construction de centrales à gaz et la relance du nucléaire, comme le projet de 50 milliards de dollars de Meta en Louisiane. En rachetant Intersect, Google devient directement producteur d'énergie, assumant des risques industriels inédits.",
+     "full": true
+    },
+    {
+     "title": "unkernel",
+     "titre": "unkernel",
+     "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+     "source": "Simon Willison",
+     "resume": "unkernel compile un véritable noyau Linux en WebAssembly pour traiter directement les appels système sans émulation matérielle complète. Déjà exploité pour exécuter des micro-VM économiques dans les navigateurs ou sur Cloudflare, il promet un cloisonnement rapide côté client comme serveur.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "L'IA accélère les menaces, poussant la Virginie à décréter l'état d'urgence et facilitant le kit iOS d0wnp0ur, alors qu'une vieille faille glibc devient exploitable. Parallèlement, Anthropic et OpenAI admettent avoir transmis par erreur des données privées d'utilisateurs depuis leurs applications.",
+   "items": [
+    {
+     "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+     "titre": "La Virginie déclare l'état d'urgence face à l'escalade des cyberattaques par IA",
+     "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+     "source": "BleepingComputer",
+     "resume": "La Virginie déclare l'état d'urgence, débloque 12 millions de dollars et mobilise sa Garde nationale après des cyberattaques contre ses services publics. Cinquième État américain à réagir ainsi ce mois-ci, elle s'arme face à la vitesse des attaques automatisées par IA comme ARTEX.",
+     "full": true
+    },
+    {
+     "title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+     "titre": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+     "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+     "source": "Le Monde Informatique",
+     "resume": "Issue d'un défaut de filtrage vieux de 25 ans sur OUTPUT_CHARSET, la faille CVE-2026-136270 affecte glibc 2.2 à 2.44. Corrigée le 8 décembre, elle expose désormais les systèmes Linux non patchés à une élévation locale de privilèges root via un exploit public.",
+     "full": true
+    },
+    {
+     "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "titre": "Un nouveau kit d'exploitation iOS nommé « d0wnp0ur » cible les iPhone pour voler des cookies de session",
+     "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+     "source": "BleepingComputer",
+     "resume": "Le kit d'exploitation d0wnp0ur cible les iPhone sous iOS 27.0 à 27.2.1 via une faille WebKit corrigée mi-décembre, sans nécessiter d'interaction sur les sites compromis. Développé à grande vitesse probablement avec l'IA, il vise principalement à dérober des cookies Safari pour contourner l'authentification.",
+     "full": true
+    },
+    {
+     "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+     "titre": "Anthropic reconnaît avoir partagé les titres de discussions Claude avec une entreprise de détection de fraude pendant 2,5 ans",
+     "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+     "source": "The Hacker News",
+     "resume": "Anthropic reconnaît avoir transmis par erreur à Sift les titres de discussions Claude pendant plus de deux ans, peu après une polémique sur le pistage. Au même moment, OpenAI corrige un bug exfiltrant du code Git local depuis l'application Mac de ChatGPT.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Le protectionnisme et les tensions géopolitiques redessinent les échanges mondiaux : l'UE interdit désormais le GNL russe et Washington bannit les voitures chinoises jusqu'en 2042 tout en taxant le cuivre. En Chine, la crise immobilière s'aggrave avec la mise en faillite judiciaire de la principale filiale du groupe Evergrande.",
+   "items": [
+    {
+     "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+     "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+     "link": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+     "source": "Le Monde Économie",
+     "resume": "L'embargo total de l'Union européenne sur le gaz naturel liquéfié russe entre en vigueur ce 1er janvier dans le cadre de REPowerUE. Cette interdiction fait suite à une ruée de dernière minute des acheteurs européens et prive le terminal russe Yamal LNG de son principal débouché.",
+     "full": true
+    },
+    {
+     "title": "White House plans tariffs hike on Canadian automobiles, parts to 35%",
+     "titre": "La Maison-Blanche prévoit de porter à 35 % les droits de douane sur les automobiles et pièces canadiennes",
+     "link": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss",
+     "source": "CBC Business",
+     "resume": "Donald Trump a annoncé vouloir relever de 25 % à 35 % les droits de douane sur les voitures et pièces détachées canadiennes, vraisemblablement d'ici deux semaines. Ottawa dénonce une mesure injustifiée qui menace la compétitivité et la chaîne d'approvisionnement automobile nord-américaine.",
+     "full": true
+    },
+    {
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "titre": "Trump signe une loi interdisant les voitures chinoises sur le marché américain",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Donald Trump promulgue une loi interdisant les véhicules chinois aux États-Unis au moins jusqu'en 2042, tout en taxant à 15 % le cuivre raffiné importé. Pékin condamne cette politisation du commerce, tandis que les prix du cuivre grimpent fortement en Asie.",
+     "full": true
+    },
+    {
+     "title": "Une nouvelle étape dans la chute d'Evergrande: \"incapable de régler ses dettes\", la principale filiale du groupe immobilier chinois déclarée en faillite par la justice",
+     "titre": "Une nouvelle étape dans la chute d'Evergrande: \"incapable de régler ses dettes\", la principale filiale du groupe immobilier chinois déclarée en faillite par la justice",
+     "link": "https://www.bfmtv.com/economie/entreprises/une-nouvelle-etape-dans-la-chute-d-evergrande-incapable-de-regler-ses-dettes-la-principale-filiale-du-groupe-immobilier-chinois-declaree-en-faillite-par-la-justice_AD-202701010285.html",
+     "source": "BFM Business",
+     "resume": "Un tribunal de Canton a déclaré en faillite Hengda Real Estate Group, la principale filiale immobilière d'Evergrande, constatant son incapacité à couvrir ses dettes. Ce jugement entérine la chute du géant chinois après la condamnation de son fondateur, accentuant une crise immobilière qui pèse sur l'économie.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Les trêves demeurent précaires en ce début d'année : le cessez-le-feu tient globalement en Ukraine malgré des frappes meurtrières, tandis que 18 Palestiniens ont été tués à Gaza sur fond d'impasse diplomatique. En République démocratique du Congo, gouvernement et rebelles s'accordent sur une pause humanitaire d'un mois contre Ebola.",
+   "items": [
+    {
+     "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+     "titre": "Raúl Castro affirme que Cuba « surmontera les obstacles » tandis que Trump déclare que les Castro pourraient quitter le pays",
+     "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Après une frappe américaine à La Havane, Raúl Castro promet que Cuba surmontera les obstacles tandis que Donald Trump prédit le départ de la famille Castro. Des évaluations du renseignement américain et l'Iran contredisent pourtant l'allégation d'une menace offensive visant les États-Unis.",
+     "full": true
+    },
+    {
+     "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+     "titre": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+     "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
+     "source": "Le Monde International",
+     "resume": "La trêve du Nouvel An en Ukraine tient globalement malgré des frappes ayant fait six morts civils et des accusations mutuelles de violations du cessez-le-feu. Sur le plan diplomatique, la Lituanie prend la présidence du Conseil de l'UE en faisant de l'adhésion ukrainienne une priorité.",
+     "full": true
+    },
+    {
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "titre": "Des attaques israéliennes tuent 18 Palestiniens à Gaza, selon des secouristes et des témoins",
+     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "Des bombardements israéliens ont tué 18 Palestiniens à Gaza au début de l'année 2027, dont sept membres d'une même famille à Gaza City, l'armée affirmant viser des terroristes. Ces violences illustrent la fragilité du cessez-le-feu alors que les discussions sur le désarmement du Hamas restent bloquées.",
+     "full": true
+    },
+    {
+     "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+     "titre": "La RD Congo conclut un cessez-le-feu « humanitaire » d'un mois avec des groupes rebelles",
+     "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+     "source": "The Guardian World",
+     "resume": "Kinshasa et l'alliance rebelle FRN ont conclu un cessez-le-feu humanitaire d'un mois dans l'est de la RD Congo. Cette trêve doit faciliter l'aide médicale face à une épidémie d'Ebola dépassant 7 000 morts, dans un conflit marqué par le maintien de troupes rwandaises.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, Emmanuel Macron a prononcé ses derniers vœux en appelant à protéger le scrutin de 2027, tandis que Bercy ouvre une cellule de régularisation fiscale pour réduire le déficit. Outre-Atlantique, la Cour suprême de Californie rejette la demande du gouverneur Gavin Newsom de commuer 382 peines de mort.",
+   "items": [
+    {
+     "title": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
+     "titre": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Lors de ses derniers vœux présidentiels, Emmanuel Macron a défendu son bilan tout en reconnaissant certains échecs, comme le redressement des comptes publics. À l'approche de la présidentielle de 2027, il a promis de protéger le scrutin contre les ingérences et appelé à l'unité nationale.",
+     "full": true
+    },
+    {
+     "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+     "titre": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+     "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "Franceinfo Politique",
+     "resume": "Face aux cyberattaques visant plusieurs administrations françaises, le Premier ministre Sébastien Lecornu présidera lundi une cellule interministérielle de crise et a promis la transparence. Il demande également à l'Anssi de réévaluer la sécurité du vote électronique avant les élections présidentielle et législatives.",
+     "full": true
+    },
+    {
+     "title": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+     "titre": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+     "link": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Bercy ouvre le 1er janvier pour un an une cellule de régularisation fiscale permettant aux contribuables détenteurs d'avoirs ou de cryptomonnaies non déclarés de se mettre en règle avec des pénalités allégées. Ce dispositif instauré par circulaire doit aider à réduire le déficit public en 2027.",
+     "full": true
+    },
+    {
+     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "titre": "La Cour suprême de Californie rejette la demande du gouverneur de commuer des centaines de peines de mort",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+     "source": "NPR Politics",
+     "resume": "La Cour suprême de Californie a refusé par 3 voix contre 2 de recommander la commutation de 382 condamnations à mort demandée par Gavin Newsom avant la fin de son mandat. Le gouverneur entend toutefois commuer individuellement les peines des 166 autres détenus concernés.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
