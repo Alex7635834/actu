@@ -1,0 +1,302 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "11:39",
+ "ai": true,
+ "une": [
+  {
+   "titre": "Reprise massive des frappes en Iran et flambée du pétrole",
+   "resume": "Les États-Unis et Israël ont relancé le 2 janvier des bombardements massifs en Iran dans l'opération « Alliance véritable », en ciblant le guide suprême. Téhéran a riposté par des missiles et des drones contre Israël, le Golfe et des ambassades américaines, tout en menaçant les terminaux pétroliers, propulsant brièvement le brut à 100 dollars sur des plateformes offshore. Si Donald Trump promet une « victoire totale » rapide, l'issue des frappes sur le dirigeant iranien et la réaction des marchés officiels restent incertaines.",
+   "sources": [
+    {
+     "source": "Financial Times",
+     "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56"
+    },
+    {
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+    },
+    {
+     "source": "Le Monde International",
+     "link": "https://www.lemonde.fr/international/article/2027/01/02/iran-les-principaux-sites-touches-par-les-bombardements-israelo-americains-et-les-pays-vises-par-la-riposte-iranienne-en-infographie_6827496_3210.html"
+    }
+   ]
+  },
+  {
+   "titre": "Déclassement de la dette française sur les marchés européens",
+   "resume": "Depuis 2026, la France est devenue l'État de la zone euro qui emprunte au coût le plus élevé, reléguée au 21e et dernier rang derrière l'Italie et la Grèce. Les investisseurs lui imposent un taux de 4,73 % contre 3,29 % pour l'Allemagne, reflétant une prime de risque liée aux dérapages budgétaires répétés et au blocage institutionnel suivant la dissolution de 2024. L'ampleur future de cette sanction financière reste dépendante de la capacité du pays à redresser ses comptes publics.",
+   "sources": [
+    {
+     "source": "Le Monde Politique",
+     "link": "https://www.lemonde.fr/politique/article/2027/01/02/la-france-a-l-heure-du-declassement-les-finances-publiques-tricolores-inquietent-le-reste-de-l-europe_6827493_823448.html"
+    }
+   ]
+  },
+  {
+   "titre": "La tempête Éric paralyse le rail et prive d'électricité 550 000 foyers",
+   "resume": "Balayant la France au Nouvel An avec des rafales dépassant 130 km/h sur la côte atlantique, la tempête Éric a privé d'électricité 550 000 foyers vendredi et couché 500 à 700 arbres sur les voies ferrées. Le trafic ferroviaire s'est arrêté dans l'Ouest et les routes ont subi arbres et neige, tandis que l'aérien a repris plus vite. La réouverture totale des lignes reste incertaine selon l'avancée des vérifications, et la Corse est placée en vigilance orange.",
+   "sources": [
+    {
+     "source": "Numerama",
+     "link": "https://www.numerama.com/vroom/2411665-rails-bloques-vols-annules-routes-encombrees-le-bilan-de-la-tempete-eric-au-lendemain-du-nouvel-an.html"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "terme": "Jeton OAuth",
+  "explication": "Un jeton OAuth est un justificatif numérique permettant à une application tierce d'accéder à un service sans connaître le mot de passe de l'utilisateur. Après autorisation, le fournisseur d'identité délivre ce jeton aux droits restreints, que l'application présente aux API concernées. En cas de vol, un attaquant peut exploiter ce jeton tant qu'il reste valide et contourner l'authentification initiale. On en parle aujourd'hui dans la rétrospective cybersécurité 2026, marquée par les compromissions de Vercel et de LastPass via des jetons OAuth dérobés chez des partenaires.",
+  "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+  "source": "BleepingComputer"
+ },
+ "art": {
+  "rubrique": "Cinéma",
+  "titre": "Avengers: Doomsday domine le box-office du Nouvel An",
+  "texte": "« Avengers: Doomsday » conserve la tête du box-office nord-américain le 1er janvier avec 21 millions de dollars de recettes, visant 770,76 millions au total d'ici dimanche. Il devance « Jumanji: Open World » (12,25 millions) et « Dune: Part Three » (9,3 millions), devant « Werwulf » et « The Angry Birds Movie 3 ». Ce démarrage de 2027 confirme la solidité des suites et blockbusters déjà à l'affiche.",
+  "link": "https://variety.com/2027/film/box-office/box-office-avengers-doomsday-jumanji-3-new-years-day-1236987622/",
+  "source": "Variety"
+ },
+ "histoire": {
+  "annee": 1959,
+  "titre": "Lancement de la sonde soviétique Luna 1",
+  "texte": "Le 2 janvier 1959, l'Union soviétique lance Luna 1, le premier objet artificiel à échapper à l'attraction terrestre. Bien que la sonde manque son objectif de s'écraser sur le sol lunaire et passe à environ 6 000 kilomètres de la Lune, elle réussit le premier survol à proximité de notre satellite. Première sonde du programme Luna mené jusqu'en 1976, elle inaugure concrètement l'ère de l'exploration spatiale.",
+  "link": "https://fr.wikipedia.org/wiki/Luna_1",
+  "source": "Wikipédia"
+ },
+ "pays": {
+  "nom": "Birmanie",
+  "capitale": "Naypyidaw",
+  "texte": "Située en Asie du Sud-Est continentale, la Birmanie est bordée par la Chine, le Laos, la Thaïlande, le Bangladesh et l'Inde, avec environ 2 000 kilomètres de côtes. En guerre civile depuis le coup d'État militaire de 2021, le pays a été jugé responsable par la Cour internationale de justice d'un génocide contre les Rohingyas. Il fait aujourd'hui l'actualité après le concert controversé du chanteur K-pop Rain à Yangon le 31 décembre, maintenu malgré des appels de l'ONU.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Myanmar_%28orthographic_projection%29.svg/langfr-330px-Myanmar_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki": "https://fr.wikipedia.org/wiki/Birmanie",
+  "link": "https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/",
+  "source": "Variety"
+ },
+ "categories": [
+  {
+   "id": "tech",
+   "name": "Tech",
+   "bref": "La recherche fondamentale explore des mécanismes surprenants, entre modélisation de vortex quantiques sur film de savon et bactéries capables de réinitialiser les horloges cellulaires. Côté ingénierie et spatial, l'année 2027 s'annonce dense avec Artémis III et Plato, tandis que l'écosystème ouvert partage CoMaps et une coupe 3D de l'Enterprise.",
+   "items": [
+    {
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "titre": "Des vortex quantiques exotiques peuvent être modélisés avec des bulles de savon",
+     "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "source": "Ars Technica",
+     "resume": "Des chercheurs de l'université Tsinghua ont reproduit des motifs d'ondes quantiques de Bogoliubov-Čerenkov en projetant un laser sur un film d'eau savonneuse de 40 micromètres d'épaisseur. Cette expérience peu coûteuse permet d'étudier sur paillasse des comportements difficiles à observer près du zéro absolu.",
+     "full": true
+    },
+    {
+     "title": "CoMaps release 2026.12.27 – Indoor maps",
+     "titre": "Version 2026.12.27 de CoMaps – Cartes intérieures",
+     "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+     "source": "Hacker News",
+     "resume": "L'application CoMaps a publié sa mise à jour 2026.12.27 dédiée aux cartes intérieures sur App Store, F-Droid, Google Play, Flathub et Codeberg. Cette version intègre les contributions de nombreux traducteurs depuis la sortie de novembre.",
+     "full": true
+    },
+    {
+     "title": "Départ d’Artémis III, essai de ravitaillement du Starship, baptême du feu de la fusée Maia : le calendrier des 10 missions spatiales cruciales à suivre en 2027",
+     "titre": "Départ d’Artémis III, essai de ravitaillement du Starship, baptême du feu de la fusée Maia : le calendrier des 10 missions spatiales cruciales à suivre en 2027",
+     "link": "https://www.numerama.com/sciences/2409059-artemis-iii-starship-fusee-maia-le-calendrier-des-10-missions-spatiales-a-suivre-en-2027.html",
+     "source": "Numerama",
+     "resume": "L'année 2027 verra la répétition en orbite d'Artémis III, le lancement du télescope européen Plato en avril, les vols de Chang'e 7 et de la station privée Haven-1. Ces missions préparent les futurs séjours lunaires et commerciaux malgré des calendriers encore incertains.",
+     "full": true
+    },
+    {
+     "title": "Bacterial debris can reset cells' internal clocks",
+     "titre": "Des débris bactériens peuvent réinitialiser les horloges internes des cellules",
+     "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+     "source": "Ars Technica",
+     "resume": "Des biologistes des universités d'Édimbourg et de Californie à Santa Cruz ont montré que dix espèces de bactéries, même mortes, décalent jusqu'à 12 heures l'horloge de cellules de souris. Les microbes pourraient ainsi réguler directement les rythmes circadiens humains.",
+     "full": true
+    },
+    {
+     "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+     "titre": "Coupe 3D de l'USS Enterprise (NCC-1701-D)",
+     "link": "https://42-decks.vercel.app/",
+     "source": "Hacker News",
+     "resume": "Une modélisation en coupe en trois dimensions du vaisseau USS Enterprise (NCC-1701-D) est partagée sur Hacker News. Le projet offre une représentation visuelle de ce vaisseau.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "bref": "Les progrès rapides des grands modèles de langage rendent désormais banales de nombreuses tâches d'ingénierie logicielle. Mais leur déploiement industriel révèle aussi des angles morts de conformité : Anthropic a reconnu avoir transmis pendant deux ans et demi les titres de conversations de Claude au prestataire antifraude Sift.",
+   "items": [
+    {
+     "title": "No more trivial problems",
+     "titre": "Plus aucun problème trivial",
+     "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+     "source": "Simon Willison",
+     "resume": "Simon Willison estime que les modèles de langage récents rendent désormais « triviaux » presque tous les problèmes logiciels qu'un développeur sait résoudre. Cette évolution réduit l'écart pratique entre les tâches autrefois jugées simples et celles qui demandaient un travail d'ingénierie complexe.",
+     "full": true
+    },
+    {
+     "title": "Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude",
+     "titre": "Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude",
+     "link": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/",
+     "source": "ActuIA",
+     "resume": "De juin 2024 à décembre 2026, Anthropic a transmis par erreur des titres de conversations et des données techniques de Claude au prestataire antifraude Sift, sans toucher l'API ni Bedrock. Les entreprises clientes doivent évaluer une éventuelle notification à la CNIL sous 72 heures.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersécurité",
+   "bref": "Après une année 2026 marquée par les attaques par IA, les vols de jetons OAuth et les démantèlements policiers, l'actualité reste tendue sur la gestion des accès. Des failles critiques ont exposé des joueurs de Roblox, jusqu'à 5 000 clients de Foxit et des portefeuilles bitcoin chez Alby Cloud.",
+   "items": [
+    {
+     "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+     "titre": "Roblox met en garde contre des jeux malveillants capables de pirater les PC Windows des joueurs",
+     "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+     "source": "BleepingComputer",
+     "resume": "Entre le 26 et le 29 décembre 2026, des attaquants ont exploité des failles d'exécution de code à distance via des jeux Roblox malveillants pour compromettre des PC Windows et voler des identifiants. Roblox a déployé des correctifs et conseille de mettre à jour l'application.",
+     "full": true
+    },
+    {
+     "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+     "titre": "Une brèche chez Foxit pourrait avoir exposé les identifiants de fournisseurs d'identité de jusqu'à 5 000 organisations",
+     "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+     "source": "The Hacker News",
+     "resume": "L'exploitation d'une faille d'autorisation inter-locataires dans Foxit Admin Console a exposé des paramètres et identifiants d'intégration, touchant au moins 114 organisations signalant des accès non autorisés. Bien qu'un correctif ait été déployé le 30 décembre, les clients doivent révoquer leurs clés API et secrets.",
+     "full": true
+    },
+    {
+     "title": "The biggest cybersecurity and cyberattack stories of 2026",
+     "titre": "Les plus importantes affaires de cybersécurité et de cyberattaques de 2026",
+     "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+     "source": "BleepingComputer",
+     "resume": "L'année 2026 a été marquée par des cyberattaques autonomes assistées par IA, des compromissions via jetons OAuth chez Vercel et Klue, ainsi que des failles critiques du noyau Linux. En réponse, les forces de l'ordre ont démantelé plusieurs réseaux majeurs de rançongiciels et d'hameçonnage.",
+     "full": true
+    },
+    {
+     "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+     "titre": "Alby confirme des vols de bitcoins depuis ses portefeuilles cloud et demande l'arrêt des nœuds auto-hébergés liés",
+     "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+     "source": "The Hacker News",
+     "resume": "Des pirates ont compromis l'infrastructure d'Alby Cloud et drainé des fonds en bitcoins, une analyse reliant environ 3,23 BTC à l'incident. Par précaution, l'entreprise a suspendu ses services et demandé aux utilisateurs de nœuds Alby Hub liés d'éteindre temporairement leur portefeuille.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "bref": "Les tensions géopolitiques et commerciales pèsent lourdement sur la conjoncture : les économistes craignent un choc inflationniste et récessif, tandis que le plafond des factures d'énergie bondit de 26 % au Royaume-Uni. Dans l'automobile, Tesla retrouve un record de ventes mais reste devancé à l'export par le chinois BYD.",
+   "items": [
+    {
+     "title": "Middle East conflict could tip world closer to recession, economist warns",
+     "titre": "Le conflit au Moyen-Orient pourrait rapprocher le monde d'une récession, avertit un économiste",
+     "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Selon Mohamed El-Erian, l'escalade entre les États-Unis, Israël et l'Iran crée un troisième choc énergétique en six ans, s'ajoutant aux droits de douane et taux élevés. Ce conflit risque d'aggraver l'inflation et de rapprocher l'économie mondiale de la récession.",
+     "full": true
+    },
+    {
+     "title": "Tesla se rapproche des 2 millions de voitures vendues: l'entreprise a battu son record de ventes en 2026 (mais reste très loin du Chinois BYD)",
+     "titre": "Tesla se rapproche des 2 millions de voitures vendues: l'entreprise a battu son record de ventes en 2026 (mais reste très loin du Chinois BYD)",
+     "link": "https://www.bfmtv.com/economie/entreprises/tesla-se-rapproche-des-2-millions-de-voitures-vendues-l-entreprise-a-battu-son-record-de-ventes-en-2026-mais-reste-tres-loin-du-chinois-byd_AD-202701020234.html",
+     "source": "BFM Business",
+     "resume": "Tesla a vendu 1,83 million de véhicules en 2026, un record en hausse de plus de 12 % après deux années de repli. Le constructeur reste toutefois devancé par le chinois BYD, qui a écoulé 1,85 million de voitures sur le seul marché international.",
+     "full": true
+    },
+    {
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "titre": "Les factures d'énergie augmentent pour des millions de foyers avec un plafond tarifaire en hausse de 26 %",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "resume": "Le régulateur Ofgem a relevé de 26 % le plafond des tarifs énergétiques en Grande-Bretagne suite à la hausse du gaz liée à la guerre en Iran. Malgré une aide de 100 livres sterling, les associations craignent une hausse de l'endettement des ménages.",
+     "full": true
+    },
+    {
+     "title": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
+     "titre": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
+     "link": "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html",
+     "source": "Le Monde Économie",
+     "resume": "L'économiste Joseph Stiglitz attribue la victoire démocrate aux élections de mi-mandat de novembre 2026 au rejet des guerres contre l'Iran et Cuba ainsi que de la hausse des prix. Le nouveau Congrès démocrate dispose désormais d'un mandat pour contrôler le pouvoir exécutif de Donald Trump.",
+     "full": true
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "name": "International",
+   "bref": "Alors que Washington justifie son offensive contre l'Iran par l'échec diplomatique, des analystes doutent de l'efficacité stratégique de frappes ciblant les dirigeants sans plan d'ensemble. La crise embrase déjà les pays voisins, avec des attaques meurtrières en Irak faisant au moins 42 morts et 165 blessés dans dix provinces.",
+   "items": [
+    {
+     "title": "Iran : les principaux sites touchés par les bombardements israélo-américains et les pays visés par la riposte iranienne, en infographie",
+     "titre": "Iran : les principaux sites touchés par les bombardements israélo-américains et les pays visés par la riposte iranienne, en infographie",
+     "link": "https://www.lemonde.fr/international/article/2027/01/02/iran-les-principaux-sites-touches-par-les-bombardements-israelo-americains-et-les-pays-vises-par-la-riposte-iranienne-en-infographie_6827496_3210.html",
+     "source": "Le Monde International",
+     "resume": "Les États-Unis et Israël ont relancé le 2 janvier l'opération conjointe « Alliance véritable » par des bombardements massifs en Iran, Donald Trump promettant une victoire totale. Téhéran a riposté par des missiles et des drones contre plusieurs pays, ciblant notamment des ambassades américaines.",
+     "full": true
+    },
+    {
+     "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+     "titre": "Jeremy Bowen : Les guerres réussies ont des objectifs stratégiques clairs — celle-ci n'en a pas",
+     "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "resume": "L'assaut américano-israélien contre l'Iran, qui a tué le dirigeant Saeed Jalili et visé le guide suprême Mojtaba Khamenei, manque selon Jeremy Bowen d'objectif stratégique défini. Malgré ces succès tactiques, les frappes n'ont pas provoqué l'effondrement du régime et risquent d'ouvrir une guerre prolongée.",
+     "full": true
+    },
+    {
+     "title": "Rubio says US resumed strikes after Iran rejected diplomacy",
+     "titre": "Rubio affirme que les États-Unis ont repris les frappes après le rejet de la diplomatie par l'Iran",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Le secrétaire d'État américain Marco Rubio a déclaré que les États-Unis avaient lancé de nouvelles frappes contre l'Iran après que Téhéran a rejeté des efforts diplomatiques répétés. Cette déclaration justifie officiellement la reprise des opérations militaires américaines.",
+     "full": false
+    },
+    {
+     "title": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+     "titre": "Des frappes meurtrières touchent l'Irak sur fond de reprise des attaques américano-israéliennes contre l'Iran",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+     "source": "Al Jazeera",
+     "resume": "Des frappes ont touché des positions des Forces de mobilisation populaire et des zones civiles dans dix provinces irakiennes, tuant au moins 42 personnes et en blessant 165. Ces attaques surviennent en plein regain d'offensive américano-israélienne contre l'Iran.",
+     "full": false
+    }
+   ]
+  },
+  {
+   "id": "politique",
+   "name": "Politique",
+   "bref": "En France, l'adoption du budget 2027 via le 49.3 et la retenue du RN offre un répit institutionnel précaire avant la présidentielle. À l'étranger, les démocrates américains peinent à freiner les droits de douane présidentiels sur l'automobile canadienne, tandis que le Royaume-Uni interdit le tabac aux générations post-2008.",
+   "items": [
+    {
+     "title": "La France à l’heure du déclassement : les finances publiques tricolores inquiètent le reste de l’Europe",
+     "titre": "La France à l’heure du déclassement : les finances publiques tricolores inquiètent le reste de l’Europe",
+     "link": "https://www.lemonde.fr/politique/article/2027/01/02/la-france-a-l-heure-du-declassement-les-finances-publiques-tricolores-inquietent-le-reste-de-l-europe_6827493_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "En 2026, la France a rétrogradé au 21e et dernier rang de la zone euro en termes de coûts d'emprunt, empruntant à 4,73 % contre 3,29 % pour l'Allemagne. Les investisseurs exigent une prime de risque face aux dérapages budgétaires répétés et à l'instabilité politique.",
+     "full": true
+    },
+    {
+     "title": "Royaume-Uni : les personnes nées après 2008 ne pourront plus acheter de cigarettes",
+     "titre": "Royaume-Uni : les personnes nées après 2008 ne pourront plus acheter de cigarettes",
+     "link": "https://ici.radio-canada.ca/article/info/2310833/cigarettes-jeunes-royaume-uni-tabac-interdiction",
+     "source": "Radio-Canada",
+     "resume": "Le Royaume-Uni applique au Nouvel An une loi interdisant à vie l'achat de cigarettes aux personnes nées à compter du 1er janvier 2009. Au Canada, des experts débattent de cette mesure, entre craintes d'un marché de contrebande et montée du vapotage chez les jeunes.",
+     "full": true
+    },
+    {
+     "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
+     "titre": "Les démocrates vont combattre les droits de douane au Congrès, mais ont une prise limitée sur les hausses visant l'automobile",
+     "link": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss",
+     "source": "CBC Politics",
+     "resume": "Devenus majoritaires au Congrès le 3 janvier, les démocrates veulent bloquer les droits de douane visant le Canada, mais sont limités face à la hausse à 35 % sur l'automobile. Donald Trump contourne le Parlement en invoquant la section 232 sur la sécurité nationale.",
+     "full": true
+    },
+    {
+     "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+     "titre": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+     "link": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+     "source": "Le Monde Politique",
+     "resume": "Pour la première fois depuis 2024, la France entame l'année avec un budget, validé le 30 décembre par le Conseil constitutionnel. Ce texte repose toutefois sur des recours répétés au 49.3 et sur la non-censure du Rassemblement national envers le gouvernement Lecornu.",
+     "full": true
+    }
+   ]
+  }
+ ]
+}
